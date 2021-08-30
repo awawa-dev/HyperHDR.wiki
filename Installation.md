@@ -68,17 +68,17 @@ SSH and SPI are enabled on default.
 ````$sudo apt remove hyperhdr````
 
 - Download the package from HyperHDR github release repo to the current directory.
-    - Raspberry Pi Zero,1,2: choose v6l suffix.  \
-      For example: HyperHDR-17.0.0.0-Linux-armv6l.deb
+    - Raspberry Pi Zero,1,2: choose ````v6l```` suffix.  \
+      For example: ````HyperHDR-17.0.0.0-Linux-armv6l.deb````
 
-    - Raspberry Pi 3 and 4 (32bits OS): choose v7l suffix.  \
-      For example: HyperHDR-17.0.0.0-Linux-armv7l.deb
+    - Raspberry Pi 3 and 4 (32bits OS): choose ````v7l```` suffix.  \
+      For example: ````HyperHDR-17.0.0.0-Linux-armv7l.deb````
 
-    - Raspberry Pi 3 and 4 (faster, 64bits OS): choose aarch64 suffix.  \
-      For example: HyperHDR-17.0.0.0-Linux-aarch64.deb
+    - Raspberry Pi 3 and 4 (faster, 64bits OS): choose ````aarch64```` suffix.  \
+      For example: ````HyperHDR-17.0.0.0-Linux-aarch64.deb````
 
-    - Generic x86 Linux: choose x86_64 suffix.  \
-      For example: HyperHDR-17.0.0.0-Linux-x86_64.deb
+    - Generic x86 Linux: choose ````x86_64```` suffix.  \
+      For example: ````HyperHDR-17.0.0.0-Linux-x86_64.deb````
   
 - Install the package that you have downloaded from the current directory.  \
      For example:  \
