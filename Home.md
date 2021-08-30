@@ -5,7 +5,7 @@ Before you begin... things that you should have:
 - Power supply for the LED strip
 - Modern video grabber
 - Voltage (3.3V to 5V) level shifter, for example: SN74AHCT125N
-- Common ground between your LED strip ground and LED driver (Raspberry Pi or ESP8266/ESP32)
+- Common ground between your LED strip ground and LED driver (usually Raspberry Pi or ESP8266/ESP32)
 - LED driver
 - Unit running HyperHDR  
   
