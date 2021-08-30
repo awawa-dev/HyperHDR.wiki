@@ -1,6 +1,6 @@
-Welcome to the HyperHDR wiki!
+Welcome to the HyperHDR wiki (under construction)!
 
-Before you begin..things that you should have:
+Before you begin... things that you should have:
 - LED strip or other supported light source like Philips Hue
 - Power supply for the LED strip
 - Modern video grabber
