@@ -91,3 +91,23 @@ SSH and SPI are enabled on default.
 
 - To start/stop HyperHDR service on Raspberry Pi execute:  \
 ````$sudo systemctl start/stop hyperhdr@pi.service````
+  
+## macOS
+
+Since version 16 HyperHDR offers direct support for USB grabbers for macOS (native x64 application, runs on Apple M1 in emulation also) and provides very friendly DMG installation container.
+
+- Download and run DMG container. Setup installation process will start:
+
+- After setup is finished you will have mounted volume with HyperHDR application. 
+
+- Drag HyperHDR application from DMG container to your applications folder. Next run it.
+
+- It will take some time (up to one minute) for a first run. HyperHDR icon will be "jumping" in the lower-right corner. Wait until it finishes:
+
+- After the application starts macOS will ask you about granting camera permission for hyperhdr application. It's required. If you missed the request you can always redo your choice in the macOS' system options. Similar dialog about granting microphone permission shows up when you use the sound effect for the first time (the application restart is required here).  
+
+- HyperHDR application is running now. Click HyperHDR icon ('H') in the upper-right corner to bring the menu and then click the settings item. It opens the browser with HyperHDR configuration panel.  
+
+- Now it's time to go through the typical HyperHDR configuration process. Below you have a screenshot with HyperHDR running video capturing and communicating with the LED strip using HyperSerialWLED connected to the USB port.  
+    - macOS Catalina:
+    - macOS Big Sur:
