@@ -76,12 +76,9 @@ and the flickering issue is resolved on the same video source with new anti-flic
 On the same section there is a 'Color calibration' panel:
 
 Most important options are: 3 gamma's, 'Backlight threshold' and 'Colored backlight'.
-
-    - 'Red/green/blue gamma' decides about intensity/gain of each color channel.
-
-    - 'Backlight threshold' is minimal gray backlit of your led strip so it won't turn OFF causing flickering.
-
-    - 'Colored backlight' tries to preserve a part of original color to set backlit instead of gray.
+- 'Red/green/blue gamma' decides about intensity/gain of each color channel.
+- 'Backlight threshold' is minimal gray backlit of your led strip so it won't turn OFF causing flickering.
+- 'Colored backlight' tries to preserve a part of original color to set backlit instead of gray.
 
 Probably you want to have backlight enabled as 'Smoothing/Anti-flickering filter' works best with 'Colored backlight' enabled and 'Backlight threshold' set to 2-3 depending on your LED setup and needs.
 
