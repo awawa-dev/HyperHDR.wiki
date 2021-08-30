@@ -16,5 +16,5 @@ I strongly advice to purchase Esp8266/ESP32 even if you don't have such plan for
   
 For the LED strip I recommend SK6812 RGBW. It provides very balanced colors even in dark scenes, which is beyond the reach of the RGB LED strip even after calibration. 
 
-After some experiments my current, personal choice is SK6812 RGBW 'cold white' 96 LEDS/meter with 100W power supply. Mounted on the wooden frame at 45 angle towards the wall. 'Cold white' provides very balanced white channel, 'neutral white' is a bit yellow. It should be your personal choice. To use a 96 LED / meter strip, place it very close to the wall (up to ~ 6-8 cm), otherwise the colors will start to mix and maybe 60 LED / meter would be the better choice.  
+After some experiments my current, personal choice is SK6812 RGBW 'cold white' 96 LEDs/meter with 100W power supply. Mounted on the wooden frame at 45 angle towards the wall. 'Cold white' provides very balanced white channel, 'neutral white' is a bit yellow. It should be your personal choice. To use a 96 LEDs / meter strip, place it very close to the wall (up to ~ 6-8 cm), otherwise the colors will start to mix and maybe 60 LEDs / meter would be the better choice.  
 
