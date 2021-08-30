@@ -17,7 +17,7 @@ For example: ````HyperHDR-16.0.0.1-Windows-AMD64.exe````
 
 - Click it the right button. The menu will show up. Then select 'Settings'. The browser will open HyperHDR www panel.
 
-## RaspberryPi OS (SD image installation)
+## RaspberryPi OS (SD card image installation)
 
 - Download and extract the SD image from HyperHDR github release repository.
 
@@ -42,17 +42,17 @@ For example: ````HyperHDR-16.0.0.1-Windows-AMD64.exe````
 - After the image is written successfully probably you want to configure the Wifi connection for Raspberry Pi.
 
 - Create file named wpa_supplicant.conf in the boot folder on the SD card and edit its content.\
-  For example:
+  For example (edit your network and password):
 
-    ````ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+````ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
     update_config=1
     country=PL
 
     network={
      ssid="Name of your wifi LAN"
      psk="Password for your wifi LAN"
-    }````
-
+    }
+````
 
 - Take the SD out of the card reader and put it into the Raspberry Pi.
 - It is recommended to reboot the system after first boot because the user (pi) is just created then and the service may be unavailable during that session.
