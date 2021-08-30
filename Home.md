@@ -12,5 +12,7 @@ Because HyperHDR supports now most major systems and very fast external LED driv
 
 I strongly advice to purchase also Esp8266/ESP32 even if you don't have such plan for now. In case of problems, it will greatly facilitate the diagnosis. Also it is a must for ws281x and sk6822 LED strips. Make sure that you make a purchase from proven seller and you ESP board should have CH340G or CP2104 chip on the board (beware of counterfeits). 
   
-For the LED strip I strongly recommend SK6812 RGBW. After some experiments my current, personal choice is SK6812 RGBW 'cold white' 96 LEDS/meter with 100W power supply. Mounted on the wooden frame at 45 angle towards the wall. 'Cold white' provides very balanced white channel, 'neutral white' is a bit yellow. It should be your personal choice. To use 96 LEDS/meter strip you must put it very close to the wall (up to ~8cm), otherwise colors start to blend and maybe a better choice could be 60 LEDS/meter. 
+For the LED strip I strongly recommend SK6812 RGBW. It provides very balanced colors even in dark scenes, which is beyond the reach of the RGB LED strip even after calibration. 
+
+After some experiments my current, personal choice is SK6812 RGBW 'cold white' 96 LEDS/meter with 100W power supply. Mounted on the wooden frame at 45 angle towards the wall. 'Cold white' provides very balanced white channel, 'neutral white' is a bit yellow. It should be your personal choice. To use a 96 LED / meter strip, place it very close to the wall (up to ~ 6-8 cm), otherwise the colors will start to mix and maybe 60 LED / meter would be the better choice.  
 
