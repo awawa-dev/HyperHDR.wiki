@@ -1,4 +1,4 @@
-Introduction
+## Introduction
 
 For the tutorial in this chapter I connect to HyperHDR installed on Raspberry Pi 4 from Apple macOS. But the steps are almost the same for other OS. From version 16 you can have HyperHDR installed on the macOS as an alternative if you are interested. Ezcap 269 is used as a grabber.
 
@@ -56,13 +56,13 @@ We have set up our LED layout but something is still wrong as on the above scree
 
 That's better. If you have setup opposite to the clock, set 'Reversed direction' option enabled.
 
-Configuring smoothing and color calibration
+## Configuring smoothing and color calibration
 
 One of most important option in HyperHDR is Smoothing because almost no one likes sudden burst of light from the LED strip. It's available in the 'Image processing' tab.
 
 Default options should be proper for most users. But if you are using not recommended and slow LED strip driver like Arduino then 80Hz refresh rate from the screen above is probably a way too much. For example typical 60 led/meter led strip for a 55" TV that it's driven by the Arduino has only just over 20Hz pathetic refresh rate.
 
-WLED 0.12 (and HyperSerialWLED/HyperSerial8266) has a built-in benchmark so you can test the real performance on your own but first enable 'continues output' and set high refresh rate to measure it on device. For everyday usage you should disable 'continues output'.
+WLED 0.12 (and HyperSerialWLED/HyperSerialEsp8266/HyperSerialESP32) has a built-in benchmark so you can test the real performance on your own but first enable 'continues output' and set high refresh rate to measure it on device. For everyday usage you should disable 'continues output'.
 
 From version 16 there is important anti-flickering filter. Without it you may experience disturbing subtle flickering on the dark scenes. It's caused by the video source or video player aggressive dithering with a combination of high refresh rate on the LED strip. It's detailed described on the configuration page.
 
@@ -81,7 +81,7 @@ Most important options are: 3 gamma's, 'Backlight threshold' and 'Colored backli
 
 Probably you want to have backlight enabled as 'Smoothing/Anti-flickering filter' works best with 'Colored backlight' enabled and 'Backlight threshold' set to 2-3 depending on your LED setup and needs.
 
-Creating an additional instance for other light source
+## Creating an additional instance for other light source
 
 We have finished configuration of our primary instance. Now we'll create a secondary instance for our other light source. Go to the 'General' tab, provide 'New instance name' and click the button to create new instance.
 
@@ -92,7 +92,7 @@ Now you have to start it.
 This is a very important step:
 you must switch to the new instance in the upper-right corner before proceeding further. Otherwise you will just override your primary instance with new settings.
 
-Setting up the Philips Hue device
+## Setting up the Philips Hue device
 
 Go to the 'LED hardware' and select 'philipshue' from the list.
 
@@ -110,7 +110,7 @@ Proceed with clicking the 'use group...' button.
 
 Now you can assign area of the TV to single, selected lamp in the entertainment group. Because I have 2 lamps on the floor (one just on the right of the TV and second to the left) I selected following options.
 
-Configuring and enabling sound visualization effects
+## Configuring and enabling sound visualization effects
 
 One of unique HyperHDR feature is sound visualization on your ambient ecosystem. Digital capture devices are preferred as there is no analog sound filter at input available in the current version. To make it work you must make sure that the grabber receive audio stream. Be aware that some amplifiers like Denon can block it in typical configuration (use of ARC/EARC is necessary then).
 
