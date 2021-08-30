@@ -56,8 +56,8 @@ network={
 - Take the SD out of the card reader and put it into the Raspberry Pi.
 - It is recommended to reboot the system after first boot because the user (pi) is just created then and the service may be unavailable during that session.
   
-After boot default host name is: HyperHDR  
+After boot default host name is: **HyperHDR**  
 Connect to the www panel using port 8090 (HTTP) or 8092 (HTTPS).  
-Default user is: pi  
-Default password is: raspberry  
+Default user is: ````pi```` 
+Default password is: ````raspberry````  
 SSH and SPI are enabled on default.  
