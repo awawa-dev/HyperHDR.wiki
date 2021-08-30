@@ -5,8 +5,8 @@ Before you begin... things that you should have:
 - Power supply for the LED strip
 - Modern video grabber
 - Voltage (3.3V to 5V) level shifter, for example: SN74AHCT125N
-- Common ground between your LED strip ground and LED driver (usually Raspberry Pi or ESP8266/ESP32)
-- LED driver
+- Common ground between your LED strip ground and LED driver
+- LED driver (usually Raspberry Pi or ESP8266/ESP32)
 - Unit running HyperHDR  
   
 Because HyperHDR supports now most major systems and very fast external LED drivers exist (HyperSerial8266, HyperSerialESP32) classic choice with Raspberry Pi is not so obvious. Still, Raspberry Pi can be considered as fully independent solution which could driver SPI LED strip directly or use fastest external cable solution for generic Esp8266/ESP32: HyperSPI.  
