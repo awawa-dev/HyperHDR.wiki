@@ -24,7 +24,7 @@ Success! We've captured video stream from the grabber. But something is wrong...
 
 First select a video device from a list. Then you can set up resolution and refresh rate. I think max useful resolution is 720p. For most setups 480p is sufficient (only when no decimation/image size reduction is applied).
 
-You need decent LED strip controller to have any use of 60 frames per seconds from the grabber such as direct SPI connection from Rpi or USB driver like HyperSerialWLED/HyperSerialEsp8266/HyperSerialEsp8266 or HyperSPI. If you plan to use it only for a network/WiFi controller instance or for an Arduino with over 150 leds in the led strip then you can let it go: it won't work well.
+You need decent LED strip controller to have any use of 60 frames per seconds from the grabber such as direct SPI connection from Rpi or USB driver like HyperSerialWLED/HyperSerialEsp8266/HyperSerialESP32 or HyperSPI. If you plan to use it only for a network/WiFi controller instance or for an Arduino with over 150 leds in the led strip then you can let it go: it won't work well.
 
 Let's fix our broken HDR video stream now. Click on the 'HDR to SDR tone mapping' button and save it. We have our colors back :-)
 
