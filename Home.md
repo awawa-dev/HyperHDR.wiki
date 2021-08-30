@@ -12,7 +12,7 @@ Because HyperHDR supports now most major systems and very fast external LED driv
 
 For a grabber I recommend MS2109 clone or Ezcap 320. Remember that grabbers with a loop (HDMI pass-through) are usually much more problematic and limited than solution like: MS2109 grabber + FeinTech VSP01201 splitter.
 
-I strongly advice to purchase Esp8266/ESP32 even if you don't have such plan for now. In case of problems, it will greatly facilitate the diagnosis. Also it is a must for ws281x and sk6822 LED strips. Make sure that you make a purchase from proven seller and you ESP board should have CH340G or CP2104 chip on the board (beware of counterfeits). 
+I strongly advice to purchase Esp8266/ESP32 even if you don't have such plan for now. In case of problems, it will greatly facilitate the diagnosis. Also it is a must for ws281x and sk6822 LED strips. Make sure that you order from proven seller and your ESP8266/ESP32 should have CH340G or CP2104 chip on the board (beware of counterfeits). 
   
 For the LED strip I recommend SK6812 RGBW. It provides very balanced colors even in dark scenes, which is beyond the reach of the RGB LED strip even after calibration. 
 
