@@ -1,7 +1,7 @@
 Welcome to the HyperHDR wiki (under construction)!
 
 Before you begin... things that you should have:
-- LED strip or other supported light source like Philips Hue
+- LED strip or other supported light sources like Philips Hue
 - Power supply for the LED strip
 - Modern video grabber
 - Voltage (3.3V to 5V) level shifter, for example: SN74AHCT125N
