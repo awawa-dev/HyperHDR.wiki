@@ -61,3 +61,34 @@ Connect to the www panel using port 8090 (HTTP) or 8092 (HTTPS).
 Default user is: ````pi````  
 Default password is: ````raspberry````  
 SSH and SPI are enabled on default.  
+  
+## Linux
+
+You must remember to enable SPI on your own in the ````raspi-config```` and reboot the system if you plan to use it.  
+  
+First please get rid off of the previous version of HyperHDR (if applied):  
+
+````$sudo apt remove hyperhdr````
+
+- Download the package from HyperHDR github release repo to the current directory.
+
+    - Raspberry Pi Zero,1,2: choose v6l suffix.  \
+      For example: HyperHDR-12.0.0.0-Linux-armv6l.deb
+
+    - Raspberry Pi 3 and 4: choose v7l suffix.  \
+      For example: HyperHDR-12.0.0.0-Linux-armv7l.deb
+
+- Install the package that you have downloaded from the current directory.  \
+     For example:  
+
+````$sudo apt install ./HyperHDR-12.0.0.0-Linux-armv7l.deb````
+
+- HyperHDR should be up and running on the 8090 (HTTP) or 8092 (HTTPS) port.
+
+- If the WWW panel is out of reach then run the following command to check what's happening:
+
+````$/usr/bin/hyperhdr -d````  
+
+- To start/stop HyperHDR service on Raspberry Pi execute:
+
+````$sudo systemctl start/stop hyperhdr@pi.service````
