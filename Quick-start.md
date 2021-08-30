@@ -36,7 +36,7 @@ Other most import options are:
 
 - "Force encoding format on the grabber" most grabbers like popular MS2109 are capable of providing at least 2 or more video encoders. MS2109 provides MJPEG and YUV for lower resolutions and refresh rates and only MJPEG for higher resolutions like 1080p. The settings allows you to set desired format for a grabber. MJPEG has a higher CPU demand so you should avoid it especially on Raspberry Pi 1 or Zero. YUV has greater demand for a USB bandwidth so higher resolutions will work only for grabbers with real (not just with connectors painted in blue) USB3.0/3.1 port & hardware interface.  
 
-Configuring USB adalight LED strip on the primary instance
+## Configuring USB adalight LED strip on the primary instance
 
 Now it's time to set up our primary instance for our LED strip behind the TV.
 
