@@ -13,7 +13,7 @@ sudo apt-get install build-essential cmake git nasm libasound2-dev libavahi-core
 sudo apt-get install libx11-dev
 ```
 
-### For Linux CEC support library
+### For Raspberry Pi CEC support
 
 ```
 sudo apt-get install libp8-platform-dev
