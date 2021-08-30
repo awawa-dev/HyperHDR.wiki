@@ -9,7 +9,7 @@ Before you begin... things that you should have:
 - LED driver (usually Raspberry Pi or ESP8266/ESP32)
 - Unit running HyperHDR  
   
-Because HyperHDR supports now most major systems and very fast external LED drivers exist (HyperSerial8266, HyperSerialESP32) classic choice with Raspberry Pi is not so obvious. Still, Raspberry Pi can be considered as fully independent solution which could driver SPI LED strip directly or use fastest external cable solution for generic Esp8266/ESP32: HyperSPI.  
+Because HyperHDR supports now most major systems and very fast external LED drivers exist (HyperSerial8266, HyperSerialESP32) classic choice with Raspberry Pi is not so obvious anymore. Still, Raspberry Pi can be considered as fully independent solution which could driver SPI LED strip directly or use fastest external cable solution for generic Esp8266/ESP32: HyperSPI.  
 
 For a grabber I recommend MS2109 clone or Ezcap 320. Remember that grabbers with a loop (HDMI pass-through) are usually much more problematic and limited than solution like: MS2109 grabber + FeinTech VSP01201 splitter.
 
