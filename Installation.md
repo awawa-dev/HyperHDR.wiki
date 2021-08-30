@@ -58,6 +58,6 @@ network={
   
 After boot default host name is: **HyperHDR**  
 Connect to the www panel using port 8090 (HTTP) or 8092 (HTTPS).  
-Default user is: ````pi```` 
+Default user is: ````pi````  
 Default password is: ````raspberry````  
 SSH and SPI are enabled on default.  
