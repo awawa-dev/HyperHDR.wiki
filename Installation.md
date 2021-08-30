@@ -21,11 +21,11 @@ For example: ````HyperHDR-16.0.0.1-Windows-AMD64.exe````
 
 - Download and extract the SD image from HyperHDR github release repository.
 
-    - For Raspberry Pi Zero,1,2 choose: SD-card-image-rpi012-armv6.zip
+    - For Raspberry Pi Zero,1,2 choose: ````SD-card-image-rpi012-armv6.zip````
 
-    - For Raspberry Pi 3 and 4 (32bit) choose: SD-card-image-rpi34-armv7.zip
+    - For Raspberry Pi 3 and 4 (32bit) choose: ````SD-card-image-rpi34-armv7.zip````
 
-    - For Raspberry Pi 3 and 4 (faster, 64bit) choose: SD-card-image-rpi34-aarch64.zip
+    - For Raspberry Pi 3 and 4 (faster, 64bit) choose: ````SD-card-image-rpi34-aarch64.zip````
 
 - Download and install Win32 Disk Imager
 
@@ -33,25 +33,24 @@ For example: ````HyperHDR-16.0.0.1-Windows-AMD64.exe````
 
 - Run Win32DiskImager
 
-        -Verify that the program selected correct SD card drive's letter
-
-        -Select the img file that you extracted from the downloaded archive.
-
-        -Click 'Save' to begin the process of writing
+    - Verify that the program selected correct SD card drive's letter
+    - Select the img file that you extracted from the downloaded archive.
+    - Click 'Save' to begin the process of writing
 
 - After the image is written successfully probably you want to configure the Wifi connection for Raspberry Pi.
 
 - Create file named wpa_supplicant.conf in the boot folder on the SD card and edit its content.\
   For example (edit your network and password):
 
-````ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-    update_config=1
-    country=PL
+````
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+country=PL
 
-    network={
+network={
      ssid="Name of your wifi LAN"
      psk="Password for your wifi LAN"
-    }
+}
 ````
 
 - Take the SD out of the card reader and put it into the Raspberry Pi.
