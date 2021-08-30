@@ -82,7 +82,7 @@ SSH and SPI are enabled on default.
   
 - Install the package that you have downloaded from the current directory.  \
      For example:  \
-````$sudo apt install ./HyperHDR-12.0.0.0-Linux-armv7l.deb````
+````$sudo apt install ./HyperHDR-17.0.0.0-Linux-armv7l.deb````
 
 - HyperHDR should be up and running on the 8090 (HTTP) or 8092 (HTTPS) port.
 
