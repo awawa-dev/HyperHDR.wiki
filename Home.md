@@ -19,7 +19,7 @@ The voltage level shifter like SN74AHCT125N is also necessary because Raspberry 
   
 For the LED strip I recommend SK6812 RGBW. It provides very balanced colors even in dark scenes, which is beyond the reach of the RGB LED strip even after calibration. 
 
-Avoid using standard Adalight drivers with speed ~500Kb or below. It was designed in time,s where low density (30LEDS per meter) RGB LED strip were popular. For larger setup, RGBW LED strips (more data to sent) or if you are using 60 LEDS/meter that driver's data bandwidth is not enough. Choose HyperSPI, HyperSerialEsp8266, HyperSerialESP32 or HyperSerialWLED instead.
+Avoid using standard Adalight drivers with speed ~500Kb or below. It was designed in times, where low density (30LEDS per meter) RGB LED strip were popular. For larger setup, RGBW LED strips (more data to sent) or if you are using 60 LEDS/meter that driver's data bandwidth is not enough. Choose HyperSPI, HyperSerialEsp8266, HyperSerialESP32 or HyperSerialWLED instead.
 
 After some experiments my current, personal choice is SK6812 RGBW 'cold white' 96 LEDs/meter with a 100W power supply. Mounted on the wooden frame at 45 angle towards the wall. 'Cold white' provides very balanced white channel, 'neutral white' is a bit yellow. To use a 96 LEDs / meter strip, place it very close to the wall (up to ~ 6-8 cm), otherwise the colors will start to mix and maybe 60 LEDs / meter would be the better choice.  
 
