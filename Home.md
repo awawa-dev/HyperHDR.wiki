@@ -15,7 +15,7 @@ For a grabber I recommend very popular MS2109 clone or Ezcap 320. Remember that 
 
 I strongly advice to purchase Esp8266/ESP32 even if you don't have such plan for now. In case of problems, it will greatly facilitate the diagnosis. Also it is a must for ws281x and sk6822 LED strips. Make sure that you order from proven seller and your ESP8266/ESP32 should have CH340G or CP2104 chip on the board (beware of counterfeits).  
 
-The voltage level shifter like SN74AHCT125N is also necessary because Raspberry Pi or Esp8266/Esp32 are using 3.3V GPIO and the LED strip usually needs 5V with lower limit around 3.5V. In some cases it could work without a voltage level shifter, but if your data cable is longer than power supply cables then the voltage drop will reduce the chances. Anyway it's not recommended and could lead to occasionally burst of light when the transmission is disrupted due to the voltage instability because the setup is operating at the limit already.
+The voltage level shifter like SN74AHCT125N is also necessary because Raspberry Pi or Esp8266/Esp32 are using 3.3V GPIO and the LED strip usually needs 5V with lower limit around 3.5V. In some cases it could work without a voltage level shifter, but if your data cable is longer than power supply cables then the voltage drop will reduce the chances. Anyway it's not recommended and could lead to occasionally bursts of light when the transmission is disrupted due to the voltage instability because the setup is operating at the limit already.
   
 For the LED strip I recommend SK6812 RGBW. It provides very balanced colors even in dark scenes, which is beyond the reach of the RGB LED strip even after calibration. 
 
