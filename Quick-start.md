@@ -1,117 +1,72 @@
+![Screen Shot 2021-09-12 at 3 51 32 PM](https://user-images.githubusercontent.com/69086569/133064495-eab45ca5-f23e-4b7d-803b-fcc6e1b54e36.jpg)
+![Screen Shot 2021-09-12 at 3 51 32 PM](https://user-images.githubusercontent.com/69086569/133064543-94a381b7-bbe7-46c1-8ef4-a27b077e978e.jpg)
 ## Introduction
-
-For the tutorial in this chapter I connect to HyperHDR installed on Raspberry Pi 4 from Apple macOS. But the steps are almost the same for other OS. From version 16 you can have HyperHDR installed on the macOS as an alternative if you are interested. Ezcap 269 is used as a grabber.
-
-To make this tutorial a bit more challenging I will configure two instances of leds: classic sk6812 LED strip on the back of TV and remote instance of Philips Hue lamps. Both will be used at the same time to make deeper ambient lighting immersion. Of course you may use just one instance with a LED strip and skip a part for the second instance.
-
-OK, let's start. Connect with the HyperHDR with the address:
-
+  
+In the tutorial, I will configure two instances of light sources: a classic LED strip on the back of the TV (highspeed AWA adalight USB) and a remote instance of Philips Hue lamps. Both will be used at the same time to get a deeper immersion in the ambient lighting. Of course, you can only use one instance with LED strip and skip the part for the second instance. HyperHDR is installed on Apple macOS. But the steps are pretty much the same for other operating systems as the LED drivers used are independent of the operating system. The Ezcap 321 USB grabber serves as a video source.
+  
+Ok let's get started. Connect to HyperHDR using the address:
 ````http://IP_OF_HYPERHDR:8090````
 
-For the configuration phase please DO NOT USE https instance available at port 8092 because some WWW wizards won't work (the browser security protection for https channel blocks non-encrypted communication with other devices).
-You can use https later when everything is set up.
+![Screen Shot 2021-09-12 at 3 25 16 PM](https://user-images.githubusercontent.com/69086569/133034578-1449c0f9-90ae-4b46-93f0-b25e3ee489f4.jpg)
+  
+Main menu is located on the left part of the page:
 
-As you can see there is warning about setting new password so it's good to do it now or later.
+![menu](https://user-images.githubusercontent.com/69086569/133036282-ef70e8f8-1810-414c-a23d-ef02ee3a043e.jpg)
 
-You grabber should be available now with default settings.
-Click TV icon in the upper right corner to turn on video preview.
+The instance switch button is disabled for now because there is only one instance at the beginning. There is a warning about setting a new password, so it's a good idea to do it now. Go to the "Advanced" section:
+  
+  ![newPassword](https://user-images.githubusercontent.com/69086569/133037446-68fc8b99-b30e-489d-85a9-ff8818444cd0.jpg)
+  
+## Configuring the LED strip
 
+First give a friendly name for our instance:  
 
-Now turn on video stream clicking on the 'Live video' button.
+![Screen Shot 2021-09-12 at 3 25 52 PM](https://user-images.githubusercontent.com/69086569/133042711-e3624f33-f240-4c8c-a4fe-e61c063b674d.jpg)
 
+  
+  The LED strip is controlled by USB high-speed HyperSerialWLED/HyperSerial8266/HyperSerialESP32. So go to the LED devices and select 'LED hardware' tab then adalight from the list.
 
-Success! We've captured video stream from the grabber. But something is wrong...You have noticed that the colors are washed-out and overall luminescence is low? That's because we have captured a HDR10 video stream and almost none of USB grabbers can process HDR metadata so important part of information about the image is lost. But we can do something about it later. Go to the Capturing hardware tab.
+![Screen Shot 2021-09-12 at 3 26 33 PM](https://user-images.githubusercontent.com/69086569/133044149-7208189a-b2f9-4c74-b0de-7ce95edeae9c.jpg)
 
-First select a video device from a list. Then you can set up resolution and refresh rate. I think max useful resolution is 720p. For most setups 480p is sufficient (only when no decimation/image size reduction is applied).
+  On Raspberry Pi the COM list could be different. Remember that Rpi 3 & 4 has available Bluetooth device that is enabled on default.
+  
+  ![adalight](https://user-images.githubusercontent.com/69086569/133046533-d46c71b3-2c09-4e8a-a328-2abc903c5565.jpg)
 
-You need decent LED strip controller to have any use of 60 frames per seconds from the grabber such as direct SPI connection from Rpi or USB driver like HyperSerialWLED/HyperSerialEsp8266/HyperSerialESP32 or HyperSPI. If you plan to use it only for a network/WiFi controller instance or for an Arduino with over 150 leds in the led strip then you can let it go: it won't work well.
+  Because we use non-standard highspeed AWA protocol @2Mb we need to configure two more things:  
 
-Let's fix our broken HDR video stream now. Click on the 'HDR to SDR tone mapping' button and save it. We have our colors back :-)
+![Screen Shot 2021-09-12 at 3 26 55 PM](https://user-images.githubusercontent.com/69086569/133044960-a5a8ad1c-378e-4644-8c4c-6d3e517f7f34.jpg)
 
-Other most import options are:
+  Now we need to set geometry of the LED strip. For example let's assume we have: input in the middle of the bottom, 50 LEDs at the top, 25 LEDs on the left/right.
+ At the bottom we 40 LEDs and a gap of 10 LEDs so you must put 50 LEDs (40 + 10) as bottom and set gap as 10. 
 
-- "Quarter of frame mode" it scales the video stream to (1/2 width x 1/2 height) size. Useful on slower devices and for a grabber that doesn't allow changing resolution like Rullz Navy U3 that sticks to the 1080p capture resolution (which we don't need) for most time.  
+![Screen Shot 2021-09-12 at 3 30 12 PM](https://user-images.githubusercontent.com/69086569/133050660-29d02ee0-2dd2-454e-b218-4903d1811aa0.jpg)
 
-- "Software frame skipping" if the grabber minimal 30 FPS is too much for you or your hardware then you can reduce the refresh rate in the software. If you set it to n then every n-th frame from 30FPS will be processed. For example set it to 5 and as a result final refresh rate (for a grabber 30FPS) will be 30/5 = 6 FPS.  
+Still there is a problem with the input position. Set gap & input position to 95 (top 50 + right 25 + one of bottom part 20)
 
-- "Force encoding format on the grabber" most grabbers like popular MS2109 are capable of providing at least 2 or more video encoders. MS2109 provides MJPEG and YUV for lower resolutions and refresh rates and only MJPEG for higher resolutions like 1080p. The settings allows you to set desired format for a grabber. MJPEG has a higher CPU demand so you should avoid it especially on Raspberry Pi 1 or Zero. YUV has greater demand for a USB bandwidth so higher resolutions will work only for grabbers with real (not just with connectors painted in blue) USB3.0/3.1 port & hardware interface.  
+![Screen Shot 2021-09-12 at 3 30 55 PM](https://user-images.githubusercontent.com/69086569/133050079-9a3d73f6-13ab-479f-9295-ef22e7be4103.jpg)
 
-## Configuring USB adalight LED strip on the primary instance
+## Second instance with Philips Hue
+  
+  First create new instance for our Philips Hue lamp:  
+  
+![Screen Shot 2021-09-12 at 3 50 33 PM](https://user-images.githubusercontent.com/69086569/133062949-34d4352a-eea6-41be-a038-9729b5eb9e06.jpg)
 
-Now it's time to set up our primary instance for our LED strip behind the TV.
+  Now switch to the new instance:  
+  
+![Screen Shot 2021-09-12 at 3 50 47 PM](https://user-images.githubusercontent.com/69086569/133063131-f1cbd4f0-a961-4021-80a0-e5990b6704a6.jpg)
 
-The LED strip is controlled by USB high-speed HyperSerialWLED/HyperSerial8266/HyperSerialESP32. So go to the LED devices and select 'LED hardware' tab then adalight from the list.
+  Then add Philips Hue light source and run the wizard:  
+  
+![Screen Shot 2021-09-12 at 3 51 14 PM](https://user-images.githubusercontent.com/69086569/133063351-521aa65c-1167-4881-8b8a-d8695194d2ca.jpg)
 
-For HyperSerialWLED/HyperSerial8266/HyperSerialESP32 enable AWA protocol and set 2000000 speed.
+  The wizard should find the Philips Hue bridge in the same subnetwork:  
+  
+![Screen Shot 2021-09-12 at 3 51 26 PM](https://user-images.githubusercontent.com/69086569/133063546-6189bb04-7710-4b22-853a-68fe67cd4f33.jpg)
 
-If you are using classic USB Adalight driver like legacy Arduino sketch (not recommended!) set AWA protocol OFF and speed can be 500000 max depending on the Arduino sketch and capability. Above that speed you will meet serious troubles from time to time.
+![Screen Shot 2021-09-12 at 3 51 32 PM](https://user-images.githubusercontent.com/69086569/133064575-f7842a34-b5ef-4853-83ee-de6aa339cd53.jpg)
 
-Proceed to the LED strip geometry definition. Switch to 'LED Layout' tab in the same window.
-
-Let's assume that we have 50 leds on the top, 20 leds on both sides and 40 leds on the bottom because there is a 10 led gap for TV stand. Like on the following picture. 
-
-So set it up in the following dialog. Even if you have less than 50 leds at the bottom segment set it to 50 as the gap takes the missing rest.
-
-We have set up our LED layout but something is still wrong as on the above screenshot. The input in the HyperHDR doesn't match the real one at the bottom and the gap is at wrong place. You must set also gap & input position to make it right. They are equal to: top+left or right+A segment (diagram) so: 50 + 20 + 20 = 90.
-
-That's better. If you have setup opposite to the clock, set 'Reversed direction' option enabled.
-
-## Configuring smoothing and color calibration
-
-One of most important option in HyperHDR is Smoothing because almost no one likes sudden burst of light from the LED strip. It's available in the 'Image processing' tab.
-
-Default options should be proper for most users. But if you are using not recommended and slow LED strip driver like Arduino then 80Hz refresh rate from the screen above is probably a way too much. For example typical 60 led/meter led strip for a 55" TV that it's driven by the Arduino has only just over 20Hz pathetic refresh rate.
-
-WLED 0.12 (and HyperSerialWLED/HyperSerialEsp8266/HyperSerialESP32) has a built-in benchmark so you can test the real performance on your own but first enable 'continues output' and set high refresh rate to measure it on device. For everyday usage you should disable 'continues output'.
-
-From version 16 there is important anti-flickering filter. Without it you may experience disturbing subtle flickering on the dark scenes. It's caused by the video source or video player aggressive dithering with a combination of high refresh rate on the LED strip. It's detailed described on the configuration page.
-
-You can see how the problem manifests on the following clip and how is resolved on the second one when anti-flickering filter is enabled with relaxed settings: threshold = 32 and minimal step = 2 (you may need to increase it on your system) . Capturing video at such conditions is a difficult task for the phone camera to maintain colors but at least luminescence's changes are visible on these samples. New smoothing algorithm 'Alternative Linear' was used. It was introduced in v16 and it is similar to the standard 'Linear' but at the end of transition the decay effect is reduced.
-Flickering appears at 00:07 and at the 00:18
-
-and the flickering issue is resolved on the same video source with new anti-flickering filter:
+![Screen Shot 2021-09-12 at 3 52 37 PM](https://user-images.githubusercontent.com/69086569/133064632-912c7d59-83ac-4cd9-8af7-a64ac835bf53.jpg)
 
 
-On the same section there is a 'Color calibration' panel:
-
-Most important options are: 3 gamma's, 'Backlight threshold' and 'Colored backlight'.
-- 'Red/green/blue gamma' decides about intensity/gain of each color channel.
-- 'Backlight threshold' is minimal gray backlit of your led strip so it won't turn OFF causing flickering.
-- 'Colored backlight' tries to preserve a part of original color to set backlit instead of gray.
-
-Probably you want to have backlight enabled as 'Smoothing/Anti-flickering filter' works best with 'Colored backlight' enabled and 'Backlight threshold' set to 2-3 depending on your LED setup and needs.
-
-## Creating an additional instance for other light source
-
-We have finished configuration of our primary instance. Now we'll create a secondary instance for our other light source. Go to the 'General' tab, provide 'New instance name' and click the button to create new instance.
-
-New instance for our Philips Hue lamps is created.
-
-Now you have to start it.
-
-This is a very important step:
-you must switch to the new instance in the upper-right corner before proceeding further. Otherwise you will just override your primary instance with new settings.
-
-## Setting up the Philips Hue device
-
-Go to the 'LED hardware' and select 'philipshue' from the list.
-
-Before proceeding you must create an 'Entertainment group' for your lamps in the Philips Android or IOS mobile application. Don't even try without doing it first. Your Hue Bridge should also to be working for at least 2-3 minutes to avoid connection problems during configuration at startup. You should try first to send a color from the Philips mobile app to make sure it's working and your 'Entertainment group' is created.
-
-Then start a wizard in HyperHDR.
-
-HyperHDR should find the Philips Hue bridge in the same sub-network. Some custom router's firewall rules or enabling WiFi isolation can cause the process to fail.
-
-Click the 'Create new user and and clientkey' button.
-
-Now it's time to click a large hardware button located on your Hue bridge. It allows to authorize the HyperHDR's access. If everything goes OK you should have the Username and Clientkey filled in automatically. Identifier of 'Entertainment group' should also be found automatically.
-
-Proceed with clicking the 'use group...' button.
-
-Now you can assign area of the TV to single, selected lamp in the entertainment group. Because I have 2 lamps on the floor (one just on the right of the TV and second to the left) I selected following options.
-
-## Logs are your best friend
-
-In case of any trouble first refer to the log journal.
-
-For example on the following screenshot you can find information about misconfiguration in the adalight device section (serious errors are mostly in red) and video performance stat in the last line. Performance statistics are refreshed every one minute and it provides you important information about how your system performs and if it's necessary to reduce video capturing resolution.
+![Screen Shot 2021-09-12 at 3 52 58 PM](https://user-images.githubusercontent.com/69086569/133064711-bd3f2f4a-7a3b-41be-8fb9-afcd67deb5b5.jpg)
+![Screen Shot 2021-09-12 at 3 53 07 PM](https://user-images.githubusercontent.com/69086569/133064713-4a1f9071-5d95-4e01-9c5e-1c1335e357bf.jpg)
