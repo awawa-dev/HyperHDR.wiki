@@ -1,5 +1,3 @@
-![Screen Shot 2021-09-12 at 3 51 32 PM](https://user-images.githubusercontent.com/69086569/133064495-eab45ca5-f23e-4b7d-803b-fcc6e1b54e36.jpg)
-![Screen Shot 2021-09-12 at 3 51 32 PM](https://user-images.githubusercontent.com/69086569/133064543-94a381b7-bbe7-46c1-8ef4-a27b077e978e.jpg)
 ## Introduction
   
 In the tutorial, I will configure two instances of light sources: a classic LED strip on the back of the TV (highspeed AWA adalight USB) and a remote instance of Philips Hue lamps. Both will be used at the same time to get a deeper immersion in the ambient lighting. Of course, you can only use one instance with LED strip and skip the part for the second instance. HyperHDR is installed on Apple macOS. But the steps are pretty much the same for other operating systems as the LED drivers used are independent of the operating system. The Ezcap 321 USB grabber serves as a video source.
