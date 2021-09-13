@@ -11,7 +11,7 @@ Before you begin... things that you should have:
   
 Since HyperHDR supports now most major systems and very fast external LED drivers exist (HyperSerial8266, HyperSerialESP32) classic choice with Raspberry Pi is not so obvious anymore. Still, Raspberry Pi can be considered as fully independent solution which could drive SPI LED strip directly or use fastest external cable solution for generic Esp8266/ESP32: HyperSPI.  
 
-For a grabber I recommend very popular MS2109 clone (or Ezcap 321/322 as much better and more expensive alternatives) or Ezcap 320. Remember that grabbers with a loop (HDMI pass-through) are usually much more problematic and limited than solutions using external HDMI splitter like: MS2109 grabber + FeinTech VSP01201. If you need all in one solution then recommend Ezcap 320 with powerful splitter capable of 4K HDR pass-through and dedicated HyperHDR's LUT table for HDR correction.
+For a grabber I recommend very popular MS2109 clone (or Ezcap 321/322 as much better and more expensive alternatives) or Ezcap 320. Remember that grabbers with a loop (HDMI pass-through) are usually much more problematic and limited than solutions using external HDMI splitter like: MS2109 grabber + FeinTech VSP01201. If you need all in one solution then consider Ezcap 320 with powerful splitter capable of 4K HDR pass-through and dedicated HyperHDR's LUT table for HDR correction.
 
 I strongly advice to purchase Esp8266/ESP32 even if you don't have such plan for now. In case of problems, it will greatly facilitate the diagnosis. Also it is a must for ws281x and sk6812 LED strips. Make sure that you order from proven seller and your ESP8266/ESP32 should have CH340G or CP2104 chip on the board (beware of counterfeits).  
 
