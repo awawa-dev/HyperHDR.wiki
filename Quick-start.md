@@ -43,7 +43,7 @@ Still there is a problem with the input position. Set gap & input position to 95
 
 ![Screen Shot 2021-09-12 at 3 30 55 PM](https://user-images.githubusercontent.com/69086569/133050079-9a3d73f6-13ab-479f-9295-ef22e7be4103.jpg)
 
-## Second instance with Philips Hue
+## Second instance (Philips Hue lamps)
   
   First create new instance for our Philips Hue lamp:  
   
@@ -53,18 +53,48 @@ Still there is a problem with the input position. Set gap & input position to 95
   
 ![Screen Shot 2021-09-12 at 3 50 47 PM](https://user-images.githubusercontent.com/69086569/133063131-f1cbd4f0-a961-4021-80a0-e5990b6704a6.jpg)
 
+  Before proceeding you must create an 'Entertainment group' for your lamps in the Philips Android or IOS mobile application. Don't even try without doing it first. Your Hue Bridge should also to be working for at least 2-3 minutes to avoid connection problems during configuration at startup. You should try first to send a color from the Philips mobile app to make sure it's working and your 'Entertainment group' is created.
+
   Then add Philips Hue light source and run the wizard:  
   
 ![Screen Shot 2021-09-12 at 3 51 14 PM](https://user-images.githubusercontent.com/69086569/133063351-521aa65c-1167-4881-8b8a-d8695194d2ca.jpg)
 
-  The wizard should find the Philips Hue bridge in the same subnetwork:  
+  HyperHDR should find the Philips Hue bridge in the same sub-network. Some custom router's firewall rules or enabling WiFi isolation can cause the process to fail.
   
 ![Screen Shot 2021-09-12 at 3 51 26 PM](https://user-images.githubusercontent.com/69086569/133063546-6189bb04-7710-4b22-853a-68fe67cd4f33.jpg)
-
+  
+  Click the 'Create new user and and clientkey' button. Now it's time to click a large hardware button located on your Hue bridge. It allows to authorize the HyperHDR's access. If everything goes OK you should have the Username and Clientkey filled in automatically. Identificator of 'Entertainment group' should also be found automatically.
+  
 ![Screen Shot 2021-09-12 at 3 51 32 PM](https://user-images.githubusercontent.com/69086569/133064575-f7842a34-b5ef-4853-83ee-de6aa339cd53.jpg)
-
+  
+  Proceed with clicking the 'use group...' button.
+  
 ![Screen Shot 2021-09-12 at 3 52 37 PM](https://user-images.githubusercontent.com/69086569/133064632-912c7d59-83ac-4cd9-8af7-a64ac835bf53.jpg)
-
+  
+  Now you can assign area of the TV to single, selected lamp in the entertainment group. Because I have 2 lamps on the floor (one just on the right of the TV and second to the left) I selected following options.
 
 ![Screen Shot 2021-09-12 at 3 52 58 PM](https://user-images.githubusercontent.com/69086569/133064711-bd3f2f4a-7a3b-41be-8fb9-afcd67deb5b5.jpg)
 ![Screen Shot 2021-09-12 at 3 53 07 PM](https://user-images.githubusercontent.com/69086569/133064713-4a1f9071-5d95-4e01-9c5e-1c1335e357bf.jpg)
+
+## Configuring video & system grabber
+
+  Now we configure the video source for HyperHDR: it can be an USB grabber or system screen capture. Go to the 'Video capturing tab' and select your USB grabber.
+  
+  ![Screen Shot 2021-09-12 at 3 45 36 PM](https://user-images.githubusercontent.com/69086569/133199842-c37951ea-1668-41ec-8202-7bd43096d756.jpg)
+  
+  The yellow 'Info' button will appear after you select the grabber. Click it to open the dialog. Ezcap 321 offers very high capturing modes. I choose the lowest NV12. You should not go above 720p, because it causes drain of CPU resources & introduces video processing lag and gives very little to our ambilight effect.
+  
+  ![Screen Shot 2021-09-12 at 3 45 46 PM](https://user-images.githubusercontent.com/69086569/133200143-7836a12e-72b8-439c-a520-4000e9922677.jpg)
+  
+  Next I check 'Quarter to frame mode' option. It will reduce the frame dimensions (50%) & size (25%) but will not reduce color's data due to NV12 codec properties.
+  
+  ![Screen Shot 2021-09-12 at 3 45 54 PM](https://user-images.githubusercontent.com/69086569/133202001-4065d619-30a9-438b-9704-697de965bea4.jpg)
+
+  Click the 'Video preview & LED visualization' button in the upper left corner:
+
+  ![Screen Shot 2021-09-12 at 3 45 21 PM](https://user-images.githubusercontent.com/69086569/133202548-21dfea25-c545-4232-a6d2-aace2bb51499.jpg)
+
+  The video stream colors are washed-out and overall luminescence is low. That's because we have captured a HDR10 video stream and almost none of USB grabbers can process HDR metadata so important part of information about the image is lost. Let's back to the Capturing hardware tab and enable 'HDR to SDR tone mapping'.
+  
+  ![Screen Shot 2021-09-12 at 3 48 54 PM](https://user-images.githubusercontent.com/69086569/133210055-5039f12d-d1cd-4ff6-889b-d7a223edcc07.jpg)
+ 
