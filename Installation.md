@@ -101,13 +101,20 @@ Since version 16 HyperHDR offers direct support for USB grabbers for macOS (nati
 - After setup is finished you will have mounted volume with HyperHDR application. 
 
 - Drag HyperHDR application from DMG container to your applications folder. Next run it.
+  
+![Screen Shot 2021-09-12 at 3 22 37 PM](https://user-images.githubusercontent.com/69086569/133220379-2d063d48-e02c-459c-8b3b-06fec6a4df0e.jpg)
 
 - It will take some time (up to one minute) for a first run. HyperHDR icon will be "jumping" in the lower-right corner. Wait until it finishes:
 
 - After the application starts macOS will ask you about granting camera permission for hyperhdr application. It's required. If you missed the request you can always redo your choice in the macOS' system options. Similar dialog about granting microphone permission shows up when you use the sound effect or system software screen grabber for the first time (the application restart is required here).  
 
+  ![Screen Shot 2021-09-12 at 3 23 16 PM](https://user-images.githubusercontent.com/69086569/133221414-d7bcfd4a-2f4f-4b0b-8ac7-0c3e9a6bf41f.jpg)
+
 - HyperHDR application is running now. Click HyperHDR icon ('H') in the upper-right corner to bring the menu and then click the settings item. It opens the browser with HyperHDR configuration panel.  
 
-- Now it's time to go through the typical HyperHDR configuration process. Below you have a screenshot with HyperHDR running video capturing and communicating with the LED strip using HyperSerialWLED connected to the USB port.  
-    - macOS Catalina:
-    - macOS Big Sur:
+  ![image](https://user-images.githubusercontent.com/69086569/133222218-b43ba544-fe54-4983-a504-780b5cd7bb6d.png)
+
+- Now it's time to go through the typical HyperHDR configuration process.  
+
+  ![Screen Shot 2021-09-12 at 3 39 33 PM](https://user-images.githubusercontent.com/69086569/133223966-8f271a2c-6720-4a6a-8446-942489b95e71.jpg)
+
