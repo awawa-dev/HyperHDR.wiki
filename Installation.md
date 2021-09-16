@@ -1,7 +1,7 @@
 ## Windows
 
 - Download HyperHDR installer for Windows from HyperHDR github project. \
-For example: ````HyperHDR-16.0.0.1-Windows-AMD64.exe````
+For example: ````HyperHDR-17.0.0.0-Windows-AMD64.exe````
 
 - Uninstall previous version of HyperHDR (if applied). 
 
