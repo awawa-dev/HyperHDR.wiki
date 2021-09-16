@@ -25,7 +25,7 @@ For example: ````HyperHDR-16.0.0.1-Windows-AMD64.exe````
 
     - For Raspberry Pi 3 and 4 (32bit) choose: ````SD-card-image-rpi34-armv7.zip````
 
-    - For Raspberry Pi 2 (rev. 1.2), 3 and 4 (faster, 64bit) choose: ````SD-card-image-rpi234-aarch64.zip````
+    - For Raspberry Pi 2 (rev. 1.2), 3 and 4 choose faster, 64bit: ````SD-card-image-rpi234-aarch64.zip````
 
 - Download Rufus
 
