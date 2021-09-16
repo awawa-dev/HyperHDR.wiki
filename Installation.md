@@ -27,15 +27,17 @@ For example: ````HyperHDR-16.0.0.1-Windows-AMD64.exe````
 
     - For Raspberry Pi 3 and 4 (faster, 64bit) choose: ````SD-card-image-rpi34-aarch64.zip````
 
-- Download and install Win32 Disk Imager
+- Download Rufus
 
 - Insert prepared SD to the reader. Check the reader's letter assigned in Windows.
 
-- Run Win32DiskImager
-
+- Run Rufus
+  
+![obraz](https://user-images.githubusercontent.com/69086569/133665333-e168b579-aadd-43a3-ac29-825baeecf259.png)
+  
     - Verify that the program selected correct SD card drive's letter
     - Select the img file that you extracted from the downloaded archive.
-    - Click 'Save' to begin the process of writing
+    - Click 'Start' to begin the process of writing
 
 - After the image is written successfully probably you want to configure the Wifi connection for Raspberry Pi.
 
