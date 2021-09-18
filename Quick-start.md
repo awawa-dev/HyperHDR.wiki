@@ -12,8 +12,8 @@ In the tutorial, I will configure two instances of light sources: a classic LED 
       then you probably want to lower it down. Lower your capturing resolution or use 'Quarter of frame mode'.
     - If your CPU usage is near 100% for single core unit (or 400% for 4 cores Rpi 2/3/4) then consider
       reducing the frame-rate. It the grabber doesn't offer lower rate use 'Software frame skipping' in the grabber panel.
-    - Keep your 'Smoothing' processing settings realistic. Don't use for example 80Hz refresh rate if your 
-      old Adalight driver can output only 20Hz. 
+    - Keep your 'Smoothing' processing settings realistic. Don't use 80Hz Smoothing refresh rate if your 
+      old Adalight LED driver can output only 20Hz. 
     - If your are not sure your 'Smoothing' configuration then disable that module. If it helps 
       then turn it on again and start carefully experimenting with your settings starting with
       delay around 50ms and refresh rate ~20Hz.
