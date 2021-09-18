@@ -86,7 +86,7 @@ Still there is a problem with the input position. Set gap & input position to 95
   
   ![Screen Shot 2021-09-12 at 3 45 46 PM](https://user-images.githubusercontent.com/69086569/133200143-7836a12e-72b8-439c-a520-4000e9922677.jpg)
   
-  Next I check 'Quarter to frame mode' option. It will reduce the frame dimensions (50%) & size (25%) but will not reduce color's data due to NV12 codec properties.
+  Next I check 'Quarter to frame mode' option. It will reduce the frame dimensions (to 50%) & size (to 25%) but will not reduce color's data due to NV12 codec properties.
   
   ![Screen Shot 2021-09-12 at 3 45 54 PM](https://user-images.githubusercontent.com/69086569/133202001-4065d619-30a9-438b-9704-697de965bea4.jpg)
 
