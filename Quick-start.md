@@ -82,7 +82,7 @@ Still there is a problem with the input position. Set gap & input position to 95
   
   ![Screen Shot 2021-09-12 at 3 45 36 PM](https://user-images.githubusercontent.com/69086569/133199842-c37951ea-1668-41ec-8202-7bd43096d756.jpg)
   
-  The yellow 'Info' button will appear after you select the grabber. Click it to open the dialog. Ezcap 321 offers very high capturing modes. I choose the lowest NV12. You should not go above 720p, because it causes drain of CPU resources & introduces video processing lag and gives very little to our ambilight effect.
+  The yellow 'Info' button will appear after you select the grabber. Click it to open the dialog. Ezcap 321 offers very high capturing modes. I choose the lowest NV12. You should not go above 720p, because it causes drain of CPU resources & introduces video processing lag and gives very little to our ambient effect.
   
   ![Screen Shot 2021-09-12 at 3 45 46 PM](https://user-images.githubusercontent.com/69086569/133200143-7836a12e-72b8-439c-a520-4000e9922677.jpg)
   
