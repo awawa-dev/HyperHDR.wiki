@@ -7,7 +7,7 @@ In the tutorial, I will configure two instances of light sources: a classic LED 
     - Choose YUV/NV12/RGB codec for your grabber instead of MJPEG
     - Do not set high capturing resolutions like 1080p: they have little effect for your ambient lightning but they
       drain resources. Avoid grabbers without a scaler offering only very high capturing resolution or MJPEG only codec.
-    - Check your video processing logs updated every minute: if the video processing latency exceeds ~10ms
+    - Check your video processing logs updated every minute: if the video processing latency exceeds ~10-20ms
       then you probably want to lower it down. Lower your capturing resolution or use 'Quarter of frame mode'.
     - If your CPU usage is near 100% for single core unit (or 400% for 4 cores Rpi 2/3/4) then consider
       reducing the frame-rate. It the grabber doesn't offer lower rate use 'Software frame skipping' in the grabber panel.
