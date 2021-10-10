@@ -1,6 +1,6 @@
 ## Make your Raspberry Pi system read-only
   
-Raspberry Pi OS system have a nice tool that you can use to enable/disable the read-only mode.
+Raspberry Pi OS system has a very nice tool that you can use to enable/disable the read-only mode at will.
 
 ````sudo raspi-config````
   
