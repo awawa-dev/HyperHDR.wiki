@@ -70,9 +70,8 @@ sudo make uninstall
 cpack
 # or compile and build the package using one command
 cmake --build . --target package --config Release
-```
-
 # install the package in the normal way
+```
 
 ### Download
  Creates hyperhdr directory and checkout the code from github
@@ -123,14 +122,4 @@ Maintainer: To build installer, install [NSIS](https://nsis.sourceforge.io/Main_
 
 ### Install HyperHDR into your system
 
-Copy all necessary files to ``/usr/local/share/hyperhdr``
-```bash
-sudo make install/strip
-```
-
-If you want to install into another location call this before installing
-
-```bash
-cmake -DCMAKE_INSTALL_PREFIX=/home/pi/apps ..
-```
-This will install to ``/home/pi/apps/share/hyperhdr``
+Build the package using for example using ```cpack``` (it's described above) and then install the package.
