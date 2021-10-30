@@ -71,6 +71,7 @@ cpack
 # or compile and build the package using one command
 cmake --build . --target package --config Release
 ```
+
 # install the package in the normal way
 
 ### Download
