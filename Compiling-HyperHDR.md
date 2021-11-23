@@ -18,6 +18,11 @@ sudo apt-get install libx11-dev
 ```
 sudo apt-get install libp8-platform-dev
 ```
+### For legacy Protobuf server
+
+```
+sudo apt-get install libprotobuf-dev protobuf-compiler
+```
 
 ## Windows
 We assume a 64bit Windows 10. Install the following;
