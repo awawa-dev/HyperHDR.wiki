@@ -11,13 +11,7 @@ sudo pacman -S base-devel qt5-base openssl cmake git nasm alsa-lib avahi libglvn
 
 ```
 sudo apt-get update
-sudo apt-get install build-essential cmake git nasm libasound2-dev libavahi-core-dev libavahi-compat-libdnssd-dev libglvnd-dev libqt5serialport5-dev libqt5sql5-sqlite libqt5svg5-dev libqt5x11extras5-dev libusb-1.0-0-dev python3-minimal qtbase5-dev
-```
-
-### For X11 screen grabber
-
-```
-sudo apt-get install libx11-dev
+sudo apt-get install build-essential cmake git nasm libasound2-dev libavahi-core-dev libavahi-compat-libdnssd-dev libglvnd-dev libqt5serialport5-dev libqt5sql5-sqlite libqt5svg5-dev libqt5x11extras5-dev libusb-1.0-0-dev python3-minimal qtbase5-dev libx11-dev
 ```
 
 ### For Raspberry Pi CEC support
