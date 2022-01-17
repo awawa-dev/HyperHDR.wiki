@@ -29,9 +29,9 @@ sudo apt-get install libprotobuf-dev protobuf-compiler
 We assume a 64bit Windows 10. Install the following;
 - [Git](https://git-scm.com/downloads) (Check during installation: Add to PATH)
 - [CMake (Windows win64-x64 Installer)](https://cmake.org/download/) (Check during installation: Add to PATH)
-- [Visual Studio 2022 Community Edition](https://visualstudio.microsoft.com/downloads/)
+- [Visual Studio 2019 Community Edition](https://visualstudio.microsoft.com/downloads/)
   - Select 'Desktop development with C++'
-  - On the right, just select `MSVC v142 VS 2022 C++ x64/x86-Buildtools` and latest `Windows 10 SDK`. Everything else is not needed.
+  - On the right, just select `MSVC v142 VS 2019 C++ x64/x86-Buildtools` and latest `Windows 10 SDK`. Everything else is not needed, but you can stay with default selection.
 - [nasm (win64)](https://www.nasm.us/)
 - [Python 3 (Windows x86-64 executable installer)](https://www.python.org/downloads/windows/) (Check during installation: Add to PATH and Debug Symbols)
   - Open a console window and execute `pip install aqtinstall`.
