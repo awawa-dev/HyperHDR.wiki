@@ -42,13 +42,13 @@ We assume a 64bit Windows 10. Install the following;
 ## MacOs
 First install brew manager.
 Next:
-- brew install qt@5
+- brew install qt@6
 - brew install cmake
 - brew install xz
 
 # Compiling and installing HyperHDR
 
-### The general quick way (without big comments)
+### The general quick way
 
 ```bash
 git clone --recursive https://github.com/awawa-dev/HyperHDR.git hyperhdr
@@ -106,8 +106,8 @@ Platform should be auto detected. For Windows, you can also force following sett
 
 ```sh
 # You might need to setup MSVC env first
-call "C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\VC\Auxiliary\Build\vcvars64.bat"
-cmake -DPLATFORM=windows -G "Visual Studio 16 2019" ..
+call "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvars64.bat"
+cmake -DPLATFORM=windows -G "Visual Studio 17 2022" -DCMAKE_BUILD_TYPE=Release ..
 ```
 
 In Visual Studio select _hyperhdr_ project as default for the solution to run it after compilation.
