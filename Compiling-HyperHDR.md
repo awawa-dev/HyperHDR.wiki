@@ -4,14 +4,14 @@
 
 ```
 sudo pacman -Syy
-sudo pacman -S base-devel qt5-base openssl cmake git nasm alsa-lib avahi libglvnd qt5-serialport qt5-svg qt5-x11extras wayland qt5-tools libx11 freetds libfbclient mariadb-libs postgresql-libs
+sudo pacman -S base-devel qt5-base openssl cmake git nasm alsa-lib avahi libglvnd qt5-serialport qt5-svg qt5-x11extras wayland qt5-tools libx11 freetds libfbclient mariadb-libs postgresql-libs pipewire
 ```
 
 ## Debian/Ubuntu
 
 ```
 sudo apt-get update
-sudo apt-get install build-essential cmake git nasm libasound2-dev libavahi-core-dev libavahi-compat-libdnssd-dev libglvnd-dev libqt5serialport5-dev libqt5sql5-sqlite libqt5svg5-dev libqt5x11extras5-dev libusb-1.0-0-dev python3-minimal qtbase5-dev libx11-dev
+sudo apt-get install build-essential cmake git nasm libasound2-dev libavahi-core-dev libavahi-compat-libdnssd-dev libglvnd-dev libqt5serialport5-dev libqt5sql5-sqlite libqt5svg5-dev libqt5x11extras5-dev libusb-1.0-0-dev python3-minimal qtbase5-dev libx11-dev qdbus-qt5 libpipewire-0.3-dev
 ```
 
 ### For Raspberry Pi CEC support
@@ -29,9 +29,9 @@ sudo apt-get install libprotobuf-dev protobuf-compiler
 We assume a 64bit Windows 10. Install the following;
 - [Git](https://git-scm.com/downloads) (Check during installation: Add to PATH)
 - [CMake (Windows win64-x64 Installer)](https://cmake.org/download/) (Check during installation: Add to PATH)
-- [Visual Studio 2019 Community Edition](https://visualstudio.microsoft.com/downloads/)
+- [Visual Studio 2022 Community Edition](https://visualstudio.microsoft.com/downloads/)
   - Select 'Desktop development with C++'
-  - On the right, just select `MSVC v142 VS 2019 C++ x64/x86-Buildtools` and latest `Windows 10 SDK`. Everything else is not needed, but you can stay with default selection.
+  - On the right, just select `MSVC v143 VS 2022 C++ x64/x86-Buildtools` and latest `Windows 10 SDK`. Everything else is not needed, but you can stay with default selection.
 - [nasm (win64)](https://www.nasm.us/)
 - [Python 3 (Windows x86-64 executable installer)](https://www.python.org/downloads/windows/) (Check during installation: Add to PATH and Debug Symbols)
   - Open a console window and execute `pip install aqtinstall`.
