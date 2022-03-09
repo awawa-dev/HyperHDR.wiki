@@ -4,14 +4,14 @@
 
 ```
 sudo pacman -Syy
-sudo pacman -S base-devel qt5-base openssl cmake git nasm alsa-lib avahi libglvnd qt5-serialport qt5-svg qt5-x11extras wayland qt5-tools libx11 freetds libfbclient mariadb-libs postgresql-libs pipewire
+sudo pacman -S base-devel qt5-base openssl cmake git nasm alsa-lib avahi libglvnd libjpeg-turbo qt5-serialport qt5-svg qt5-x11extras wayland qt5-tools libx11 freetds libfbclient mariadb-libs postgresql-libs pipewire
 ```
 
 ## Debian/Ubuntu
 
 ```
 sudo apt-get update
-sudo apt-get install build-essential cmake git nasm libasound2-dev libavahi-core-dev libavahi-compat-libdnssd-dev libglvnd-dev libqt5serialport5-dev libqt5sql5-sqlite libqt5svg5-dev libqt5x11extras5-dev libusb-1.0-0-dev python3-minimal qtbase5-dev libx11-dev qdbus-qt5 libpipewire-0.3-dev
+sudo apt-get install build-essential cmake git nasm libasound2-dev libavahi-core-dev libavahi-compat-libdnssd-dev libglvnd-dev libjpeg-turbo libqt5serialport5-dev libqt5sql5-sqlite libqt5svg5-dev libqt5x11extras5-dev libusb-1.0-0-dev python3-minimal qtbase5-dev libx11-dev qdbus-qt5 libpipewire-0.3-dev
 ```
 
 ### For Raspberry Pi CEC support
