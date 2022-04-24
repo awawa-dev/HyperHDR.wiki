@@ -4,7 +4,7 @@
 
 ```
 sudo pacman -Syy
-sudo pacman -S base-devel qt5-base openssl cmake git nasm alsa-lib avahi libglvnd libjpeg-turbo qt5-serialport qt5-svg qt5-x11extras wayland qt5-tools libx11 freetds libfbclient mariadb-libs postgresql-libs pipewire
+sudo pacman -S base-devel qt5-base openssl cmake git nasm alsa-lib avahi libglvnd libjpeg-turbo qt5-serialport qt5-svg qt5-x11extras wayland qt5-tools libx11 freetds libfbclient mariadb-libs postgresql-libs pipewire python
 ```
 
 ## Debian/Ubuntu
