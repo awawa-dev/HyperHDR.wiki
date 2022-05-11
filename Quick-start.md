@@ -5,7 +5,7 @@ In the tutorial, I will configure two instances of light sources: a classic LED 
 ## Performance pro-tips:
   
     - Choose YUV/NV12/RGB codec for your grabber instead of MJPEG.  
-      Note: some low quality USB3.0 OS drivers (Rpi4 is not affected) can cause higher CPU usage when using YUV/NV12/RGB.  
+      Note: some low quality USB3.0 OS drivers (Rpi4 is not affected) can cause higher CPU usage for YUV/NV12/RGB.  
       In that case try to switch to MJPEG and monitor the performance.
     - Do not set high capturing resolutions like 1080p: they have little effect for your ambient lightning but they
       drain resources. Avoid grabbers without a scaler offering only very high capturing resolution or MJPEG only codec.
