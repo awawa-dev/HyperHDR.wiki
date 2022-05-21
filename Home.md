@@ -5,7 +5,7 @@ Before you begin... things that you should have:
 - Power supply for the LED strip
 - Modern video grabber (reviews: [LATENCY TEST](https://www.hyperhdr.eu/2021/10/usb-grabbers-grand-latency-test-part-i.html), 
 [HDR2SDR QUALITY TEST](https://www.hyperhdr.eu/2022/04/usb-grabbers-hdr-to-sdr-quality-test.html) )
-- Voltage (3.3V to 5V) level shifter, for example: SN74AHCT125N
+- Voltage (3.3V to 5V) level shifter, for example: [SN74AHCT125N](https://github.com/awawa-dev/HyperHDR/wiki/Level-Shifter)
 - Common ground between your LED strip ground and LED driver
 - LED driver (usually Raspberry Pi or ESP8266/ESP32)
 - Unit running HyperHDR  
