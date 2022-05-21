@@ -1,5 +1,6 @@
-### Basics	
-- [Installation](https://github.com/awawa-dev/HyperHDR/wiki/Installation)
+### Basics
+- [SN74AHCT125N 3.3V to 5V level shifter diagrams](https://github.com/awawa-dev/HyperHDR/wiki/Level-Shifter)
+- [Software installation](https://github.com/awawa-dev/HyperHDR/wiki/Installation)
     - [Windows](https://github.com/awawa-dev/HyperHDR/wiki/Installation#Windows)
     - [Linux/RaspberryPi SD card](https://github.com/awawa-dev/HyperHDR/wiki/Installation#raspberrypi-os-sd-card-image-installation)
     - [Linux/general](https://github.com/awawa-dev/HyperHDR/wiki/Installation#Linux)
