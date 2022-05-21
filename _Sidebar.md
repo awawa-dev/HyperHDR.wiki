@@ -7,4 +7,4 @@
     - [macOS](https://github.com/awawa-dev/HyperHDR/wiki/Installation#MacOS)
 - [Compiling HyperHDR](https://github.com/awawa-dev/HyperHDR/wiki/Compiling-HyperHDR)
 - [Quick start](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start)
-- [Advanced options](https://github.com/awawa-dev/HyperHDR/wiki/Advanced)
+- [Raspberry Pi OS read-only mode](https://github.com/awawa-dev/HyperHDR/wiki/Raspberry-Pi-OS-read-only-mode)
