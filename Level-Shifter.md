@@ -1,4 +1,4 @@
-The diagram of the board including ESP32/ESP8266 and the SN74AHCT125N 74AHCT125 Level-Shifter.  
+The diagram of the board for WS2812b/SK6812 including ESP32/ESP8266 and the SN74AHCT125N 74AHCT125 level shifter.  
 Thanks [@wilhelmthorpe](https://github.com/wilhelmthorpe)
 
 ![giagram](https://user-images.githubusercontent.com/69086569/169654166-cb73d257-633f-403c-8205-3f0532653003.jpg)  
