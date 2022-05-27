@@ -19,11 +19,6 @@ sudo apt-get install build-essential cmake git nasm libasound2-dev libavahi-core
 ```
 sudo apt-get install libp8-platform-dev
 ```
-### For legacy Protobuf server
-
-```
-sudo apt-get install libprotobuf-dev protobuf-compiler
-```
 
 ## Windows
 We assume a 64bit Windows 10. Install the following;
