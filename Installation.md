@@ -23,11 +23,11 @@ For example: ````HyperHDR-17.0.0.0-Windows-AMD64.exe````
 
     For example for current 18.0.0.0beta3
 
-    - Raspberry Pi Zero (not Zero 2 W), 1, 2 choose: ````SD-card-image-18.0.0.0beta3-armv6l.img.xz````
+    - Raspberry Pi Zero (not Zero 2 W), RPi 1, 2 choose: ````SD-card-image-18.0.0.0beta3-armv6l.img.xz````
 
     - Raspberry Pi 3 and 4 (32bit) choose: ````SD-card-image-18.0.0.0beta3-armv7l.img.xz````
 
-    - Raspberry Pi Zero 2 W, 2 (rev. 1.2), 3 and 4 choose faster, 64bit: ````SD-card-image-18.0.0.0beta3-aarch64.img.xz````
+    - Raspberry Pi Zero 2 W, RPi 2 (rev. 1.2), 3 and 4 choose faster, 64bit: ````SD-card-image-18.0.0.0beta3-aarch64.img.xz````
 
 - Download Rufus
 
