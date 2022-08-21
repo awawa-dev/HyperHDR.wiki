@@ -104,13 +104,13 @@ Since version 16 HyperHDR offers direct support for USB grabbers for macOS (nati
 
 - After setup is finished you will have mounted volume with HyperHDR application. 
 
-- Drag HyperHDR application from DMG container to your applications folder. Next run it.
+- Drag HyperHDR icon to your applications folder. Next run it.
   
 ![Screen Shot 2022-08-21 at 6 37 49 PM](https://user-images.githubusercontent.com/69086569/185809648-211c406a-9c4e-49bb-ab6b-13040d456059.png)
 
 - It will take some time (up to one minute) for a first run. HyperHDR icon will be "jumping" in the lower-right corner. Wait until it finishes:
 
-- After the application starts macOS will ask you about granting camera permission for hyperhdr application. It's required. If you missed the request you can always redo your choice in the macOS' system options. Similar dialog about granting microphone permission shows up when you use the sound effect or system software screen grabber for the first time (the application restart is required here).  
+- After the application starts macOS will ask you about granting camera permission for HyperHDR application. It's required. If you missed the request you can always redo your choice in the macOS' system options. Similar dialog about granting microphone permission shows up when you use the sound effect or system software screen grabber for the first time (the application restart is required here).  
 
   ![Screen Shot 2021-09-12 at 3 23 16 PM](https://user-images.githubusercontent.com/69086569/133221414-d7bcfd4a-2f4f-4b0b-8ac7-0c3e9a6bf41f.jpg)
 
