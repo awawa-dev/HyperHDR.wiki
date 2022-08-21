@@ -106,7 +106,7 @@ Since version 16 HyperHDR offers direct support for USB grabbers for macOS (nati
 
 - Drag HyperHDR application from DMG container to your applications folder. Next run it.
   
-![Screen Shot 2021-09-12 at 3 22 37 PM](https://user-images.githubusercontent.com/69086569/133220379-2d063d48-e02c-459c-8b3b-06fec6a4df0e.jpg)
+![Screen Shot 2022-08-21 at 6 37 49 PM](https://user-images.githubusercontent.com/69086569/185809648-211c406a-9c4e-49bb-ab6b-13040d456059.png)
 
 - It will take some time (up to one minute) for a first run. HyperHDR icon will be "jumping" in the lower-right corner. Wait until it finishes:
 
