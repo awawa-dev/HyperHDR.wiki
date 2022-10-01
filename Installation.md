@@ -68,25 +68,29 @@ SSH and SPI are enabled on default.
   
 ## Linux
 
-- First please get rid off of the previous version of HyperHDR (if applied):  \
+- Connect to your Linux OS using SSH client (putty) or using keyboard/monitor. Log in with your default user.  
+
+- First uninstall of the previous version of HyperHDR (if applied):  \
 ````$sudo apt remove hyperhdr````
 
-- Download the package from HyperHDR github release repo to the current directory.
+- Go to the tmp directory :  \
+````$cd /tmp````
+
+- Download the package from HyperHDR Github release section to the current ```tmp``` directory.
     - Raspberry Pi Zero,1,2: choose ````v6l```` suffix.  \
-      For example: ````HyperHDR-17.0.0.0-Linux-armv6l.deb````
+      For example: ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v18.0.0.0/HyperHDR-18.0.0.0-Linux-armv6l.deb````
 
     - Raspberry Pi 3 and 4 (32bits OS): choose ````v7l```` suffix.  \
-      For example: ````HyperHDR-17.0.0.0-Linux-armv7l.deb````
+      For example: ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v18.0.0.0/HyperHDR-18.0.0.0-Linux-armv7l.deb````
 
-    - Raspberry Pi 3 and 4 (faster, 64bits OS): choose ````aarch64```` suffix.  \
-      For example: ````HyperHDR-17.0.0.0-Linux-aarch64.deb````
+    - Raspberry Pi 3 and 4 (faster, for 64bits OS, **highly recommended over v7l**): choose ````aarch64```` suffix.  \
+      For example: ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v18.0.0.0/HyperHDR-18.0.0.0-Linux-aarch64.deb````
 
     - Generic x86 Linux: choose ````x86_64```` suffix.  \
-      For example: ````HyperHDR-17.0.0.0-Linux-x86_64.deb````
+      For example: ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v18.0.0.0/HyperHDR-18.0.0.0-Linux-x86_64.deb````
   
 - Install the package that you have downloaded from the current directory.  \
-     For example:  \
-````$sudo apt install ./HyperHDR-17.0.0.0-Linux-armv7l.deb````
+     For example: ````$sudo apt install ./HyperHDR-18.0.0.0-Linux-aarch64.deb````
 
 - HyperHDR should be up and running on the 8090 (HTTP) or 8092 (HTTPS) port.
 
