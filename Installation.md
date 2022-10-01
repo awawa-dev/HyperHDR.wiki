@@ -77,7 +77,7 @@ SSH and SPI are enabled on default.
 ````$cd /tmp````
 
 - Download the package from HyperHDR Github release section to the current ```tmp``` directory.
-    - Raspberry Pi Zero,1,2: choose ````v6l```` suffix. For example:  \
+    - Raspberry Pi Zero,1,2: choose ````v6l```` suffix. For Rpi Zero 2 W choose ````aarch64```` instead! For example:  \
       ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v18.0.0.0/HyperHDR-18.0.0.0-Linux-armv6l.deb````
 
     - Raspberry Pi 3 and 4 (32bits OS): choose ````v7l```` suffix. For example:  \
