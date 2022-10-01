@@ -70,24 +70,24 @@ SSH and SPI are enabled on default.
 
 - Connect to your Linux OS using SSH client (putty) or using keyboard/monitor. Log in with your default user.  
 
-- First uninstall of the previous version of HyperHDR (if applied):  \
+- First uninstall the previous version of HyperHDR (if applied):  \
 ````$sudo apt remove hyperhdr````
 
 - Go to the tmp directory :  \
 ````$cd /tmp````
 
 - Download the package from HyperHDR Github release section to the current ```tmp``` directory.
-    - Raspberry Pi Zero,1,2: choose ````v6l```` suffix.  \
-      For example: ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v18.0.0.0/HyperHDR-18.0.0.0-Linux-armv6l.deb````
+    - Raspberry Pi Zero,1,2: choose ````v6l```` suffix. For example:  \
+      ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v18.0.0.0/HyperHDR-18.0.0.0-Linux-armv6l.deb````
 
-    - Raspberry Pi 3 and 4 (32bits OS): choose ````v7l```` suffix.  \
-      For example: ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v18.0.0.0/HyperHDR-18.0.0.0-Linux-armv7l.deb````
+    - Raspberry Pi 3 and 4 (32bits OS): choose ````v7l```` suffix. For example:  \
+      ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v18.0.0.0/HyperHDR-18.0.0.0-Linux-armv7l.deb````
 
-    - Raspberry Pi 3 and 4 (faster, for 64bits OS, **highly recommended over v7l**): choose ````aarch64```` suffix.  \
-      For example: ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v18.0.0.0/HyperHDR-18.0.0.0-Linux-aarch64.deb````
+    - Raspberry Pi 3 and 4 (faster, for 64bits OS, **highly recommended over v7l**): choose ````aarch64```` suffix. For example:  \
+      ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v18.0.0.0/HyperHDR-18.0.0.0-Linux-aarch64.deb````
 
-    - Generic x86 Linux: choose ````x86_64```` suffix.  \
-      For example: ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v18.0.0.0/HyperHDR-18.0.0.0-Linux-x86_64.deb````
+    - Generic x86 Linux: choose ````x86_64```` suffix. For example:  \
+      ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v18.0.0.0/HyperHDR-18.0.0.0-Linux-x86_64.deb````
   
 - Install the package that you have downloaded from the current directory.  \
      For example: ````$sudo apt install ./HyperHDR-18.0.0.0-Linux-aarch64.deb````
