@@ -8,7 +8,7 @@ sudo pacman -S base-devel qt5-base openssl cmake git nasm alsa-lib avahi libglvn
 
 or using QT6.2 and above:
 
-sudo pacman -S base-devel qt6-base openssl cmake git nasm alsa-lib avahi libglvnd libjpeg-turbo qt6-serialport qt6-svg qt6-x11extras wayland qt6-tools libx11 freetds libfbclient mariadb-libs postgresql-libs pipewire python
+sudo pacman -S base-devel qt6-base openssl cmake git nasm alsa-lib avahi libglvnd libjpeg-turbo qt6-serialport qt6-svg wayland qt6-tools libx11 freetds libfbclient mariadb-libs postgresql-libs pipewire python
 ```
 
 ## Debian/Ubuntu
