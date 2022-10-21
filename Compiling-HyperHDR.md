@@ -62,17 +62,12 @@ make -j 2
 bin/hyperhdr -d
 # webui is located on http://localhost:8090 or 8091 and https on 8092
 
-# optional: install into your system (not very well tested, please keep that in mind)
-sudo make install/strip
-# optional: to uninstall (not very well tested, please keep that in mind)
-sudo make uninstall
-
 # BUILD INSTALLERS (recommended method to install HyperHDR)
 # build the installer after the compilation 
 cpack
 # or compile and build the package using one command
 cmake --build . --target package --config Release
-# install the package in the normal way
+# install the package in the normal way using "sudo apt install <the package you built>"
 ```
 
 ### Download
