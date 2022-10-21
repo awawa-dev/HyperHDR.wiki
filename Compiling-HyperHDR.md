@@ -67,7 +67,7 @@ bin/hyperhdr -d
 cpack
 # or compile and build the package using one command
 cmake --build . --target package --config Release
-# install the package in the normal way using "sudo apt install <the package you built>"
+# install the package in the normal way using e.g. for Linux "sudo apt install <the package you built>"
 ```
 
 ### Download
