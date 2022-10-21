@@ -45,7 +45,7 @@ Next:
 
 # Compiling and installing HyperHDR
 
-### The general quick way
+### The general quick & recommended way
 
 ```bash
 git clone --recursive https://github.com/awawa-dev/HyperHDR.git hyperhdr
