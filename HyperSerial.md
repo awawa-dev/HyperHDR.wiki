@@ -1,6 +1,6 @@
 Esp8266/ESP32 handshake option:  
 
-![obraz](https://user-images.githubusercontent.com/69086569/205159682-cc6f661f-16d5-4eaf-8183-cbf71fd48183.png)
+![obraz](https://user-images.githubusercontent.com/69086569/205314894-d4f2d176-4984-41e4-a3f3-0d8f64ae5b9d.png)
 
 that allows:
 - reset the ESP32/Esp8266 board at the beginning
