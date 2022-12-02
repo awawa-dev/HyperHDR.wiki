@@ -21,4 +21,4 @@ that allows:
 
 Also please check out other new feature added in the previous commit, that shows how many frames were dropped due to slow LED device or too high refresh rate set in the smoothing:
 
-![obraz](https://user-images.githubusercontent.com/69086569/205162581-b6258af3-0636-4e41-a7aa-59235c3ab034.png)
+![obraz](https://user-images.githubusercontent.com/69086569/205317630-78013485-1f92-45a8-8fbc-160bb8b5211b.png)
