@@ -4,7 +4,7 @@
     - [Windows](https://github.com/awawa-dev/HyperHDR/wiki/Installation#Windows)
     - [Linux/RaspberryPi SD card](https://github.com/awawa-dev/HyperHDR/wiki/Installation#raspberrypi-os-sd-card-image-installation)
     - [Linux/general](https://github.com/awawa-dev/HyperHDR/wiki/Installation#Linux)
-    - [Linux/update script](https://github.com/awawa-dev/HyperHDR/wiki/LinuxUpdateScript)
+    - [Linux/install&update script](https://github.com/awawa-dev/HyperHDR/wiki/LinuxUpdateScript)
     - [macOS](https://github.com/awawa-dev/HyperHDR/wiki/Installation#MacOS)
 - [Compiling HyperHDR](https://github.com/awawa-dev/HyperHDR/wiki/Compiling-HyperHDR)
 - [Quick start](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start)
