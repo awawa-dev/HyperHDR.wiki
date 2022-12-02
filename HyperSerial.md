@@ -5,7 +5,7 @@ Esp8266/ESP32 handshake option:
 that allows:
 - reset the ESP32/Esp8266 board at the beginning
 - after the reset is performed, we read the initial HyperSerialEsp8266/HyperSerialESP32 boot message and check it
-![obraz](https://user-images.githubusercontent.com/69086569/205159989-b6550c5f-52f7-4608-800d-ece7f497e799.png)
+![obraz](https://user-images.githubusercontent.com/69086569/205317344-ce16d068-86c8-44c0-8c75-81eeef3d50ab.png)
 
 - if the board is not capable of the 2Mb speed (or any other speed set in HyperHDR) the user will see a warning 
 ![obraz](https://user-images.githubusercontent.com/69086569/205162012-1de8fa07-9029-43a3-8a65-c5970f21fb4b.png)
