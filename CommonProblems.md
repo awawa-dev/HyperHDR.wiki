@@ -1,0 +1,1 @@
+[LED strip flickering in random area](https://github.com/awawa-dev/HyperHDR/discussions/488)
