@@ -1,4 +1,4 @@
-Advanced configuration & diagnostics for ESP board with uploaded HyperSerialEsp8266 and HyperSerialESP32 firmware.  
+Advanced configuration & diagnostic for ESP board with uploaded HyperSerialEsp8266 and HyperSerialESP32 firmware.  
 Find out more here: 
 - https://github.com/awawa-dev/HyperSerialESP32
 - https://github.com/awawa-dev/HyperSerialEsp8266
