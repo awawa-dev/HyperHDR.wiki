@@ -1,3 +1,8 @@
+Advanced configuration & diagnostics for ESP board with uploaded HyperSerialEsp8266 and HyperSerialESP32 firmware.
+Find out more here: 
+- https://github.com/awawa-dev/HyperSerialESP32
+- https://github.com/awawa-dev/HyperSerialEsp8266
+
 Esp8266/ESP32 handshake option:  
 
 ![obraz](https://user-images.githubusercontent.com/69086569/205315134-baf62299-88d3-4cae-95b1-c968a052a7b9.png)
