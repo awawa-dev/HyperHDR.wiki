@@ -19,8 +19,8 @@ In the tutorial, I will configure two instances of light sources: a classic LED 
       then turn it on again and start carefully experimenting with your settings starting with
       delay around 50ms and refresh rate ~20Hz.
 
-![single_scheme](https://user-images.githubusercontent.com/69086569/218273755-9cb14edf-bfdb-4254-bb3e-32dcda522af4.png)
-  
+![single_scheme](https://user-images.githubusercontent.com/69086569/218279859-14ec558e-24b9-4e16-b6a6-3587d68a8619.png)
+
 ## First steps
 
 Ok let's get started. Connect to HyperHDR using the address:
