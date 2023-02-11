@@ -18,6 +18,8 @@ In the tutorial, I will configure two instances of light sources: a classic LED 
     - If your are not sure about your 'Smoothing' configuration then disable that module. If it helps 
       then turn it on again and start carefully experimenting with your settings starting with
       delay around 50ms and refresh rate ~20Hz.
+
+![single_scheme](https://user-images.githubusercontent.com/69086569/218273755-9cb14edf-bfdb-4254-bb3e-32dcda522af4.png)
   
 ## First steps
 
