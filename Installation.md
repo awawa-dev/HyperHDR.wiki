@@ -22,14 +22,10 @@ For example: ````HyperHDR-17.0.0.0-Windows-AMD64.exe````
 ## RaspberryPi OS (SD card image installation)
 
 - Download and extract the SD image from HyperHDR github release repository. 7-zip is recommended.  
+    
+    - Raspberry Pi Zero (not Zero 2 W), RPi 1, 2 can run only 32bit version: ````SD-card-image-32bits-armv6l.img.xz````    
 
-    For example for current 18.0.0.0beta3
-
-    - Raspberry Pi Zero (not Zero 2 W), RPi 1, 2 choose: ````SD-card-image-18.0.0.0beta3-armv6l.img.xz````
-
-    - Raspberry Pi 3 and 4 (32bit) choose: ````SD-card-image-18.0.0.0beta3-armv7l.img.xz````
-
-    - Raspberry Pi Zero 2 W, RPi 2 (rev. 1.2), 3 and 4 choose faster, 64bit: ````SD-card-image-18.0.0.0beta3-aarch64.img.xz````
+    - Raspberry Pi Zero 2 W, RPi 2 (rev. 1.2), 3 and 4 choose faster 64bit version: ````SD-card-image-64bits-aarch64.img.xz````
 
 - Download Rufus
 
