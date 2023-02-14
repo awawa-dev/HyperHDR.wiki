@@ -142,7 +142,9 @@ And if you dont use parallel multi-segment setup:
 
   Many thanks for <a href="https://github.com/pavel-ponomarev">@pavel-ponomarev</a> for help with the diagrams. Connections between Rpi pinout and ESP pinout are needed only if you use HyperSPI. For HyperSerialESP32 only full USB connection between ESP and Rpi is neccesery.<br><br>
 
-<div class="separator" style="clear: both;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglZwPUxmp0INSnMRpT0VLdCbmPrIFdAgoveADiBnUCZ39S8wz1m1CH9OVgL1oTIgT8haXcinDrjuLlb6gvMafV4sIk2b-8fPCTx1bz6Wgx2rENnVSW7lv3S3C5qWYaLO7cBhiH4jcYur73oT0T9q2774OMoimY9slYGCwDl3Z_xFdqjb5Z9WNaGHiPKQ/s6521/single_segment.png" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" width="600" data-original-height="2305" data-original-width="6521" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglZwPUxmp0INSnMRpT0VLdCbmPrIFdAgoveADiBnUCZ39S8wz1m1CH9OVgL1oTIgT8haXcinDrjuLlb6gvMafV4sIk2b-8fPCTx1bz6Wgx2rENnVSW7lv3S3C5qWYaLO7cBhiH4jcYur73oT0T9q2774OMoimY9slYGCwDl3Z_xFdqjb5Z9WNaGHiPKQ/s600/single_segment.png"/></a></div><br>
+<a href="https://user-images.githubusercontent.com/69086569/218808738-8ff3393b-d5c6-4dce-8809-98bab492ac9c.png"><img width="800px" src="https://user-images.githubusercontent.com/69086569/218808738-8ff3393b-d5c6-4dce-8809-98bab492ac9c.png"></a>
+
+<br>
 The above Fritzing sketch is available <a href="https://disk.yandex.com/d/xpOkXHE68ZZabQ">here for download.</a><br><br>
   
 You only need the already built firmware from the HyperSerialESP32/HyperSPI <i>Releases</i> section. Upload it to the ESP device and configure it according to the instructions you will find on the project homepages. For general HyperHDR setup instructions, see the <a href="https://github.com/awawa-dev/HyperHDR/wiki/Quick-start">HyperHDR wiki</a>. Then skip to <a href="https://www.hyperhdr.eu/2023/02/ultimate-guide-on-how-to-build-led.html#chapter9">"Optimizing HyperSerialESP32/HyperSPI chapter"</a>.<br /><br />
