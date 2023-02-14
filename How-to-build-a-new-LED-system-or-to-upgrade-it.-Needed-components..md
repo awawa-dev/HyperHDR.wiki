@@ -68,7 +68,7 @@ Since the cost of transport is quite a large part of the total and takes a long 
 ### E) 3.3V to 5V level shifter  
 
 As it has been explained many times, the logic of the ESP32/ESP8266/ESP32-S2/Raspberry pi uses a voltage of up to 3.3V, while the driver in the LEDs works with a voltage of up to 5V. If we don't use 3.3V to 5V level shifter our solution will be out of technical specification and you can expect all sorts of problems: from LEDs not working at all, to occasional flashes or a complete "disco" effect. Similar symptoms can occur if you do not provide "common ground" between the driver/level-shifter and the LEDs. We recommend using a multi-channel level shifter: SN74AHCT125N/74AHCT125 with a socket which allows you to replace the chip if needed. You can find more here: <a href="https://github.com/awawa-dev/HyperHDR/wiki/Level-Shifter">link</a><br /><br />
-![level1](https://user-images.githubusercontent.com/69086569/218763347-04ab8d09-f0ff-409c-a1c9-44c83f42f62b.png)
+<img width="400px" src="https://user-images.githubusercontent.com/69086569/218763347-04ab8d09-f0ff-409c-a1c9-44c83f42f62b.png">
 
 <br />
   
@@ -76,25 +76,14 @@ As it has been explained many times, the logic of the ESP32/ESP8266/ESP32-S2/Ras
 ### F) Case for Raspberry Pi, ESP32 and two power supplies  
 
 If you use a modular power supply, you must take special precautions and ensure that all high-voltage cables are securely fastened and insulated. The whole thing should be enclosed in a case while ensuring at least passive ventilation (ventilation holes). Never open it when the power cord is connected. In my project I used a Kradex Z17W case, screw-in copper sockets to attach the ESP32 and Raspberry Pi, screws to attach Mean-Well LRS-150F-5 power supply, IEC 320 3-pin 10A 250V sockets C14 input male plug with 1A fuse and a molex for the LED strip output (for higher currents you will need, for example, an XT60 connector or its equivalent). Raspberry Pi is using dedicated 2A USB power supply, not Mean-Well.<br><br>
-<table style="border-collapse: collapse; border: 1px solid; font-family: Verdana; font-size: small;">
-<tr>
-<td>
-  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEja7LvO13f9gndW3tW-KgH_V2RUQY_KYnpnSkv1E5GwwnouR8r-uey0ojkQC9D2_97u3Z9RXdvhDh20AUegTTMilFd1P1KCrSKaOcpHIvqueZ1rxLWCKiBOMXObgrdLOdm26CBFCOe9TOj_mulKQSfS4z3k5c6tCCZZMOiMFL68ynKGdNGaOv9E8Z2dhQ/s1824/mounting.jpg" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" width="400" data-original-height="1368" data-original-width="1824" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEja7LvO13f9gndW3tW-KgH_V2RUQY_KYnpnSkv1E5GwwnouR8r-uey0ojkQC9D2_97u3Z9RXdvhDh20AUegTTMilFd1P1KCrSKaOcpHIvqueZ1rxLWCKiBOMXObgrdLOdm26CBFCOe9TOj_mulKQSfS4z3k5c6tCCZZMOiMFL68ynKGdNGaOv9E8Z2dhQ/s400/mounting.jpg"/></a>
-</td>  
-<td>  
-<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkIYx77BVmudvzGnG4y6EvWPOtQVk6zT4jcIu0TiPUxVCDP0bX9-Y7Oj_9yOe1l7Kwqss6ZofxP_1Y4yCutPQfs0GvM-HYpS34QmT1XxTUmYqqEMIRUwDMYfJCY6VjUnIdQO2RPDXf3M7prrxeZP9NFnaLkqzOAyhLduiA2qqo0_2SKBJpbuwiRVMwvw/s1824/boards.jpg" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" width="400" data-original-height="1368" data-original-width="1824" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkIYx77BVmudvzGnG4y6EvWPOtQVk6zT4jcIu0TiPUxVCDP0bX9-Y7Oj_9yOe1l7Kwqss6ZofxP_1Y4yCutPQfs0GvM-HYpS34QmT1XxTUmYqqEMIRUwDMYfJCY6VjUnIdQO2RPDXf3M7prrxeZP9NFnaLkqzOAyhLduiA2qqo0_2SKBJpbuwiRVMwvw/s400/boards.jpg"/></a>
-</td>  
-  </tr>
-  <tr>
-    <td>
-    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjKwtoPgH48F3n1WYKGC8WOQO92OkEdmVvhBlPP7fJIhjOK3tMQVFlgCTi9-hvCxiSyAo6fMmOHILET2KrmCTmwrk8Aq0Yx8dtVSHEtqMVGPrm7MAyK_dYwjYHJu3JfjuLZv8sR-FyvG-Nm0e1zDbbLDQvAv_Y_iCLEn8tbZY2H7vIuhDvu5KtwTaYTQ/s1824/backplate.jpg" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" width="400" data-original-height="1368" data-original-width="1824" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjKwtoPgH48F3n1WYKGC8WOQO92OkEdmVvhBlPP7fJIhjOK3tMQVFlgCTi9-hvCxiSyAo6fMmOHILET2KrmCTmwrk8Aq0Yx8dtVSHEtqMVGPrm7MAyK_dYwjYHJu3JfjuLZv8sR-FyvG-Nm0e1zDbbLDQvAv_Y_iCLEn8tbZY2H7vIuhDvu5KtwTaYTQ/s400/backplate.jpg"/></a>  
-    </td>
-    <td>
-      <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOJtpBn2CtQVSJGtkuC1gZgRbOrdXUXPT-JwruLWHcNbXDj8eCi9-qFZIHlmyfow-4aX4zZtq9BxxDchMbAXhwBtidJASJ0a6tKm-VPE3JCTrdi3yXPFcwlKI7xypJzTRY6VmM6QbeRlEJXV3WaFutYdPpPANbr6-7J2gUbXOc4RqYruSF_H2OELvaWg/s1824/final.jpg" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" width="400" data-original-height="1368" data-original-width="1824" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOJtpBn2CtQVSJGtkuC1gZgRbOrdXUXPT-JwruLWHcNbXDj8eCi9-qFZIHlmyfow-4aX4zZtq9BxxDchMbAXhwBtidJASJ0a6tKm-VPE3JCTrdi3yXPFcwlKI7xypJzTRY6VmM6QbeRlEJXV3WaFutYdPpPANbr6-7J2gUbXOc4RqYruSF_H2OELvaWg/s400/final.jpg"/></a>
-    </td>
-  </tr>
-  </table><br><br>
-<div class="separator" style="clear: both;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFq2wtyeF8O8pifUsxgLPYIRiDzftJQiTuP_jNw2ql8jYKgrOL-gU-Dv63oMHePVWbcjusjfC6XXdJFer6TWjWfFCJzuiIudALA7Nxr11dcB1d3EGOLHo8d-3KueV0YdY_MgGfG6PrlkVCVp19Z7d2GWwvnrntCkVKi6TEJTsZ2fKIDs4DDnoVliJEOA/s3648/all.jpg" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" width="600" data-original-height="2736" data-original-width="3648" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFq2wtyeF8O8pifUsxgLPYIRiDzftJQiTuP_jNw2ql8jYKgrOL-gU-Dv63oMHePVWbcjusjfC6XXdJFer6TWjWfFCJzuiIudALA7Nxr11dcB1d3EGOLHo8d-3KueV0YdY_MgGfG6PrlkVCVp19Z7d2GWwvnrntCkVKi6TEJTsZ2fKIDs4DDnoVliJEOA/s600/all.jpg"/></a></div><br><br>  
+
+| <img width="400px" src="https://user-images.githubusercontent.com/69086569/218791783-af024501-8982-4fa1-8a6e-c1d53eb7d5d6.jpg"> | <img width="400px" src="https://user-images.githubusercontent.com/69086569/218791772-00ab0674-e782-40a0-ab2d-ea3aad2a0188.jpg"> |
+|-----------|:------------:|
+| <img width="400px" src="https://user-images.githubusercontent.com/69086569/218791732-573831f7-c44f-4101-9516-be6a426e9142.jpg"> | <img width="400px" src="https://user-images.githubusercontent.com/69086569/218791716-2b8def7d-f4ed-4adc-b94b-adcb78448b94.jpg">
+
+<img width="800px" src="https://user-images.githubusercontent.com/69086569/218791687-0d1eb9ab-e28c-4997-80d5-c2f3b5e3ee3c.jpg" >
+
+<br><br>  
   
 <a name="chapter3"></a>
 ## 3) Challenges in designing a new sk6812/ws2812b system
