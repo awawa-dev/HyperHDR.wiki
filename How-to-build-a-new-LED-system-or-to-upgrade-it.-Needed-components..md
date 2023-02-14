@@ -154,12 +154,16 @@ You only need the already built firmware from the HyperSerialESP32/HyperSPI <i>R
 
 Upgrading your current setup to parallel multi-segment: depending on how it's built, you'll need to carefully physically separate the data lines in the middle of the LED strip to get two equal smaller segments. You don't need to break the existing +5V and ground lines, although it may give you more room to firmly attach the new data line. Connect a new data line cable at the beginning of the segment that no longer has a data input. After soldering, secure it mechanically permanently using e.g. hot glue. Make sure it is not touching/shorting adjacent ground or +5V lines. You don't use the SECOND_SEGMENT_REVERSED option described later when compiling your firmware for ESP driver. Remember that both data lines from the ESP/level-shifter to the LED strip should be fairly even and short.<br /><br />
 
-<div class="separator" style="clear: both;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1uF6hePLRCnXx-adhXWYtRoZrQYXzCPjUiA-5jLdUB21U_ejsqNoFeL52BSvCXxZX_HFcZsU8K4OGmEATm5xg5RSq_UkPHxVuSGYg-dtIS3-ye57_buu59khqkm9fjR9-BK3DEnpW9twKbe9272JhaNyk6v5o2Yz-hxHe-qhqUA_olV9B2lA3CkkvxA/s4056/multi_upgrade.png" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" width="600" data-original-height="1828" data-original-width="4056" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1uF6hePLRCnXx-adhXWYtRoZrQYXzCPjUiA-5jLdUB21U_ejsqNoFeL52BSvCXxZX_HFcZsU8K4OGmEATm5xg5RSq_UkPHxVuSGYg-dtIS3-ye57_buu59khqkm9fjR9-BK3DEnpW9twKbe9272JhaNyk6v5o2Yz-hxHe-qhqUA_olV9B2lA3CkkvxA/s600/multi_upgrade.png"/></a></div><br>
+<a href="https://user-images.githubusercontent.com/69086569/218809466-eea1e053-4fec-497e-b9ef-2a6d5530634d.png"><img width="800px" src="https://user-images.githubusercontent.com/69086569/218809466-eea1e053-4fec-497e-b9ef-2a6d5530634d.png"></a>
+<br>
 The above Fritzing sketch is available <a href="https://disk.yandex.com/d/WCqD77zB6SUs_g">here for download.</a><br><br>  
 
 The construction of the new system is much simpler: from the LED strips you build two segments facing in opposite directions. The data lines cannot connect between them. One picture will replace many words (thank you <a href="https://github.com/awawa-dev/HyperSPI/discussions/12#discussioncomment-4874339">@pavel-ponomarev</a>).<br /><br />
+
   
-<div class="separator" style="clear: both;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgd2jR6f-x94D93tZlu6pNYr74bZ4jtOm7YbN0mV0Z4o1toj7lw6EWPytgjWeQJXhIK4ebDs5jXbJjKepslWw48MQpcHuBESU47vz3pYb5DsF-2-t-Ms2PR4gP4QowFpWGgfN1P6TQXOcdUL97jVKJrk872R3-5u_ik-nnSkjoElua4MT-dutB_JfbHTQ/s2100/Clipboard04.jpg" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" width="600" data-original-height="2025" data-original-width="2100" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgd2jR6f-x94D93tZlu6pNYr74bZ4jtOm7YbN0mV0Z4o1toj7lw6EWPytgjWeQJXhIK4ebDs5jXbJjKepslWw48MQpcHuBESU47vz3pYb5DsF-2-t-Ms2PR4gP4QowFpWGgfN1P6TQXOcdUL97jVKJrk872R3-5u_ik-nnSkjoElua4MT-dutB_JfbHTQ/s600/Clipboard04.jpg"/></a></div><br><br>
+<a href="https://user-images.githubusercontent.com/69086569/218809530-d67224d5-91f1-46aa-8940-80a4487c2289.jpg"><img width="800px" src="https://user-images.githubusercontent.com/69086569/218809530-d67224d5-91f1-46aa-8940-80a4487c2289.jpg"></a>
+
+<br><br>
 
 <a name="chapter8"></a>
 ## 8) Multi-segment HyperSerialESP32/HyperSPI firmware and HyperHDR configuration  
