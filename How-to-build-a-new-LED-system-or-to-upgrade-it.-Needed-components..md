@@ -81,7 +81,7 @@ If you use a modular power supply, you must take special precautions and ensure 
 |-----------|:------------:|
 | <a href="https://user-images.githubusercontent.com/69086569/218791732-573831f7-c44f-4101-9516-be6a426e9142.jpg"><img width="400px" src="https://user-images.githubusercontent.com/69086569/218791732-573831f7-c44f-4101-9516-be6a426e9142.jpg"></a> | <a href="https://user-images.githubusercontent.com/69086569/218791716-2b8def7d-f4ed-4adc-b94b-adcb78448b94.jpg"><img width="400px" src="https://user-images.githubusercontent.com/69086569/218791716-2b8def7d-f4ed-4adc-b94b-adcb78448b94.jpg"></a>
 
-<img width="800px" src="https://user-images.githubusercontent.com/69086569/218791687-0d1eb9ab-e28c-4997-80d5-c2f3b5e3ee3c.jpg" >
+<a href="https://user-images.githubusercontent.com/69086569/218791687-0d1eb9ab-e28c-4997-80d5-c2f3b5e3ee3c.jpg"><img width="800px" src="https://user-images.githubusercontent.com/69086569/218791687-0d1eb9ab-e28c-4997-80d5-c2f3b5e3ee3c.jpg" ></a>
 
 <br><br>  
   
