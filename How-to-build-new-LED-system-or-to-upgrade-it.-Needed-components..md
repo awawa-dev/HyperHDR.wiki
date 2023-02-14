@@ -1,4 +1,4 @@
-1)<a href="https://www.hyperhdr.eu/2023/02/ultimate-guide-on-how-to-build-led.html">&nbsp;Full of the tutorial version can be found on my blog</a><br />
+1)<a href="https://www.hyperhdr.eu/2023/02/ultimate-guide-on-how-to-build-led.html">&nbsp;Full version of this tutorial can be found on my blog</a><br />
 2)<a href="https://www.hyperhdr.eu/2023/02/ultimate-guide-on-how-to-build-led.html#chapter2">&nbsp;Required hardware components</a><br />
 a)<a href="https://www.hyperhdr.eu/2023/02/ultimate-guide-on-how-to-build-led.html#chapter2a">&nbsp;Device for hosting HyperHDR</a><br />
 b)<a href="https://www.hyperhdr.eu/2023/02/ultimate-guide-on-how-to-build-led.html#chapter2b">&nbsp;Video components</a><br /> 
