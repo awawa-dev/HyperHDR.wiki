@@ -8,7 +8,7 @@
 [&nbsp;e) 3.3V to 5V level shifter](chapter2e)  
 [&nbsp;f) Case for Raspberry Pi, ESP32 and two power supplies](chapter2f)  
 
-[3) Challenges in designing a new sk6812/ws2812b system](chapter3)  
+[3) Challenges in designing a new sk6812/ws2812b system](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter3)  
 [4) Proposed solution: parallel multi-segment](chapter4)  
 [5) Things to consider for single or multi-segment](chapter5)  
 [6) Single-segment scheme for new LED system](chapter6)  
