@@ -1,4 +1,5 @@
 ### Basics
+- [Needed hardware](https://github.com/awawa-dev/HyperHDR/wiki/hardware)
 - [Software installation](https://github.com/awawa-dev/HyperHDR/wiki/Installation)
     - [Windows](https://github.com/awawa-dev/HyperHDR/wiki/Installation#Windows)
     - [Linux/RaspberryPi SD card](https://github.com/awawa-dev/HyperHDR/wiki/Installation#raspberrypi-os-sd-card-image-installation)
