@@ -16,6 +16,10 @@
 [8) Multi-segment HyperSerialESP32/HyperSPI firmware and HyperHDR configuration](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter8)  
 [9) Important! Optimization of HyperSerialESP32/HyperSPI settings in HyperHDR](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter9)  
 
+<a name="chapter1"></a>
+## 1) Full version of the tutorial  
+The tutorial was originally posted on my blog and it can be found here: https://www.hyperhdr.eu/2023/02/ultimate-guide-on-how-to-build-led.html
+
 <a name="chapter2"></a>
 ## 2) Required hardware components
   
