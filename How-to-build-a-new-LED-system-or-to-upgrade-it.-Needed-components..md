@@ -183,7 +183,7 @@ We find in the edited file sections suitable for our ESP (ESP32 and ESP32-S2 hav
 <code style="background-color:LightGray;font-size: 0.68em;">build_flags = ... ${env.build_flags} <span style="background-color:LightGreen;">-DSECOND_SEGMENT_START_INDEX=170 -DSECOND_SEGMENT_DATA_PIN=4 -DSECOND_SEGMENT_REVERSED</span></code><br>
 
 ![sk](https://user-images.githubusercontent.com/69086569/218813118-ff6d4409-d412-4f70-916f-11f71da302cd.png)
-<br><br>  
+<br><br>
 Another example, I have an WS2812B RGB segment of 500 LEDs split into two 250 segments in same direction (upgraded setup). I'm using ESP32-S2 mini and HyperSerialESP32 and the LED output for the second segment is GPIO4. My setup would look like this: locate <code style="background-color:LightGray;">[env:s2_mini_WS281x_RGB]</code> section for ESP32-S2 and WS2812B. Append to build_flags my configuration:<br>
 <code style="background-color:LightGray;font-size: 0.8em;">build_flags = ... ${env.build_flags} <span style="background-color:LightGreen;">-DSECOND_SEGMENT_START_INDEX=250 -DSECOND_SEGMENT_DATA_PIN=4</span></code><br>
 
