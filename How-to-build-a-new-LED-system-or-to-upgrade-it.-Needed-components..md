@@ -181,7 +181,7 @@ There are 3 options (append <code style="background-color:LightGray;">-D</code> 
 </ul><br>
 We find in the edited file sections suitable for our ESP (ESP32 and ESP32-S2 have separate sections) and the type of LEDs and define the second segment there.<br><br>For example, I have an SK6812 RGBW Cold White segment of 340 LEDs split into two 170 segments in opposite directions (new setup). I'm using ESP32 and HyperSerialESP32 and the LED output for the second segment is GPIO4.My setup would look like this: locate <code style="background-color:LightGray;">[env:SK6812_RGBW_COLD]</code> section for ESP32 and SK6812 RGBW Cold white. Append to build_flags my configuration:<br>
 <code style="background-color:LightGray;font-size: 0.68em;">build_flags = ... ${env.build_flags} <span style="background-color:LightGreen;">-DSECOND_SEGMENT_START_INDEX=170 -DSECOND_SEGMENT_DATA_PIN=4 -DSECOND_SEGMENT_REVERSED</span></code><br>
-
+  
 ![sk](https://user-images.githubusercontent.com/69086569/218813118-ff6d4409-d412-4f70-916f-11f71da302cd.png)
 <br><br>
 Another example, I have an WS2812B RGB segment of 500 LEDs split into two 250 segments in same direction (upgraded setup). I'm using ESP32-S2 mini and HyperSerialESP32 and the LED output for the second segment is GPIO4. My setup would look like this: locate <code style="background-color:LightGray;">[env:s2_mini_WS281x_RGB]</code> section for ESP32-S2 and WS2812B. Append to build_flags my configuration:<br>
