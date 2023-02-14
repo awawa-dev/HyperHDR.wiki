@@ -200,11 +200,15 @@ To do so, follow the instructions at <a href="https://github.com/awawa-dev/Hyper
   
 I will show on the example of HyperSerialESP32 how to do it. I have defined a single segment of 400 RGBW LEDs in HyperHDR. I enabled the 'Continues output' option in <i>Smoothing</i> configuration and run the color as an active effect according to the manual mentioned earlier. From the benchmarks in the table that can be found in <a href="https://www.hyperhdr.eu/2023/02/ultimate-guide-on-how-to-build-led.html#chapter5">this section</a>, I know that the expected maximum refresh rate is between 83Hz and 42Hz. So I set it now to the highest value for testing: 83Hz.<br><br>
 
-<div class="separator" style="clear: both;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilHg9jk3OWOxt3IP3JrwPwpK3J1-_LWKDceTpbWmVkhH-mYbt-RFNhS-cMRZfW3ZntrgSrMtpQlVnRW1Ec8OAfcMZoQmsjs4sZ2mlCuOzN3Xr9CT18St0RQGE0HxTZWTufXlI6aVCDRkzuI02Ss1uFOffUSSvonwXI83SwsJmmFm2trYg677o5RFO62Q/s1600/test1.png" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" data-original-height="458" data-original-width="800" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilHg9jk3OWOxt3IP3JrwPwpK3J1-_LWKDceTpbWmVkhH-mYbt-RFNhS-cMRZfW3ZntrgSrMtpQlVnRW1Ec8OAfcMZoQmsjs4sZ2mlCuOzN3Xr9CT18St0RQGE0HxTZWTufXlI6aVCDRkzuI02Ss1uFOffUSSvonwXI83SwsJmmFm2trYg677o5RFO62Q/s1600/test1.png"/></a></div><br><br>  
+![test1](https://user-images.githubusercontent.com/69086569/218810159-6c993854-5ac6-4c11-90f7-79973b4ba5ff.png)
+
+<br><br>  
   
 After a few seconds, I stop the LED device in the Remote section and find the actual refresh rate in the logs. The test should be carried out several times (enable and disable the LED strip again) to eliminate possible interference.<br><br>
 
-<div class="separator" style="clear: both;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg75usL25qVEVp7btvkpleJOUXBc1ef4YwrDOWKP9KFM8DbyRcfIiiUFZjcSzQQXChTzyU_Kq8QnKXSncRXlLQCgXPoAcA1cvvfRfoFAtUvjPiYqfPQJ2kUEK7ddhgFxTu38lLl8u6dgIo6TVh687Ig2UJ7TcxqeIFMJXHvrNtTFRjaXbtlvG2m9DvHpg/s1600/test2.png" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" data-original-height="256" data-original-width="900" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg75usL25qVEVp7btvkpleJOUXBc1ef4YwrDOWKP9KFM8DbyRcfIiiUFZjcSzQQXChTzyU_Kq8QnKXSncRXlLQCgXPoAcA1cvvfRfoFAtUvjPiYqfPQJ2kUEK7ddhgFxTu38lLl8u6dgIo6TVh687Ig2UJ7TcxqeIFMJXHvrNtTFRjaXbtlvG2m9DvHpg/s1600/test2.png"/></a></div><br><br>  
+![test2](https://user-images.githubusercontent.com/69086569/218810168-63a8adb8-d611-40ef-bd5c-28fdedc8499f.png)
+
+<br><br>  
   
 So I know that my LEDs can be refreshed with a maximum of 62Hz. If the value is greater than 100 for smaller configurations, it usually doesn't make sense to set it so high. I go back to the <i>Smoothing</i> settings and set the refresh according to the result. Then I disable the 'Continues output' option. That's it. The same procedure applies to a multi-segment setup, although of course you can expect a higher refresh rate.<br><br>
 
