@@ -68,7 +68,9 @@ Since the cost of transport is quite a large part of the total and takes a long 
 ### E) 3.3V to 5V level shifter  
 
 As it has been explained many times, the logic of the ESP32/ESP8266/ESP32-S2/Raspberry pi uses a voltage of up to 3.3V, while the driver in the LEDs works with a voltage of up to 5V. If we don't use 3.3V to 5V level shifter our solution will be out of technical specification and you can expect all sorts of problems: from LEDs not working at all, to occasional flashes or a complete "disco" effect. Similar symptoms can occur if you do not provide "common ground" between the driver/level-shifter and the LEDs. We recommend using a multi-channel level shifter: SN74AHCT125N/74AHCT125 with a socket which allows you to replace the chip if needed. You can find more here: <a href="https://github.com/awawa-dev/HyperHDR/wiki/Level-Shifter">link</a><br /><br />
-<div class="separator" style="clear: both;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWWRMPFiLru7t51DVv9hPaLUbHs9MvjDlh__VO2ZIyDLoj2l0qEJnlip0X4bzWqOmOTf0IOQqMUebBE_nw04VwsznzTftG8Ab2828BnU_Fv5dhBUT1SlBC4jEXvqg7zu4YvC7mpa-zqdr7v5OrKvWChNsJdjFRRTIqiqE_lWDb_0199hKuyQ_3lpj_BQ/s835/level1.png" style="display: block; padding: 1em 0px; text-align: center;"><img alt="" border="0" data-original-height="835" data-original-width="631" height="400" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWWRMPFiLru7t51DVv9hPaLUbHs9MvjDlh__VO2ZIyDLoj2l0qEJnlip0X4bzWqOmOTf0IOQqMUebBE_nw04VwsznzTftG8Ab2828BnU_Fv5dhBUT1SlBC4jEXvqg7zu4YvC7mpa-zqdr7v5OrKvWChNsJdjFRRTIqiqE_lWDb_0199hKuyQ_3lpj_BQ/s400/level1.png" /></a></div><br>
+![level1](https://user-images.githubusercontent.com/69086569/218763347-04ab8d09-f0ff-409c-a1c9-44c83f42f62b.png)
+
+<br />
   
 <a name="chapter2f"></a>
 ### F) Case for Raspberry Pi, ESP32 and two power supplies  
