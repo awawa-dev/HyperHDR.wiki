@@ -7,7 +7,8 @@
 [&nbsp;d) LED driver](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2d)  
 [&nbsp;e) 3.3V to 5V level shifter](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2e)  
 [&nbsp;f) Case for Raspberry Pi, ESP32 and two power supplies](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2f)  
-
+[&nbsp;g) HyperSPI vs HyperSerialESP32 :new:](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2g)   
+  
 [3) Challenges in designing a new sk6812/ws2812b system](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter3)  
 [4) Proposed solution: parallel multi-segment](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter4)  
 [5) Things to consider for single or multi-segment](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter5)  
@@ -82,8 +83,13 @@ If you use a modular power supply, you must take special precautions and ensure 
 | <a href="https://user-images.githubusercontent.com/69086569/218791732-573831f7-c44f-4101-9516-be6a426e9142.jpg"><img width="400px" src="https://user-images.githubusercontent.com/69086569/218791732-573831f7-c44f-4101-9516-be6a426e9142.jpg"></a> | <a href="https://user-images.githubusercontent.com/69086569/218791716-2b8def7d-f4ed-4adc-b94b-adcb78448b94.jpg"><img width="400px" src="https://user-images.githubusercontent.com/69086569/218791716-2b8def7d-f4ed-4adc-b94b-adcb78448b94.jpg"></a>
 
 <a href="https://user-images.githubusercontent.com/69086569/218791687-0d1eb9ab-e28c-4997-80d5-c2f3b5e3ee3c.jpg"><img width="800px" src="https://user-images.githubusercontent.com/69086569/218791687-0d1eb9ab-e28c-4997-80d5-c2f3b5e3ee3c.jpg" ></a>
+  
+  
+<a name="chapter2g"></a>
+### G) HyperSPI vs HyperSerialESP32 :new:  
 
-<br><br>  
+HyperSPI is by far the optimal solution: the SPI protocol is hardware accelerated and is much faster, so consumes much less system resources and provides lower latency than HyperSerialESP32, which involves the use of USB serial port drivers to communicate. Contrary to appearances, it is also very easy to build because it requires the use of only 3-4 short 15-20cm dupont wires to connect the SPI interfaces and <b>the grounds</b>. But it can only be used if the device offers an SPI interface and is supported by the operating system. In practice, this limits its use to the Raspberry Pi (and OrangePi as users report). An additional limitation is the distance: it can only be used on very short distances of 15-20 cm. Of course, if you have a supported device and the distance between it and the ESP will be short, you can use it with either <a href="https://github.com/awawa-dev/HyperSPI">HyperSPI</a> or <a href="https://github.com/awawa-dev/HyperSerialESP32">HyperSerialESP32.  
+  
   
 <a name="chapter3"></a>
 ## 3) Challenges in designing a new sk6812/ws2812b system
