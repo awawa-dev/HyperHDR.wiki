@@ -7,7 +7,7 @@
 [&nbsp;d) LED driver](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2d)  
 [&nbsp;e) 3.3V to 5V level shifter](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2e)  
 [&nbsp;f) Case for Raspberry Pi, ESP32 and two power supplies](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2f)  
-[&nbsp;g) HyperSPI vs HyperSerialESP32 :new:](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2g)   
+[&nbsp;g) HyperSPI vs HyperSerialESP32](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2g)   
   
 [3) Challenges in designing a new sk6812/ws2812b system](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter3)  
 [4) Proposed solution: parallel multi-segment](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter4)  
