@@ -148,6 +148,15 @@ And if you dont use parallel multi-segment setup:
 </tbody>
 </table><br /><br />
 
+**And few words about Neopixel data line latency (milliseconds).**  
+
+Single segment, sk6812 300RGBW LEDs:<br>
+<pre><code class="language-bash hljs">300RGBW => 300 * 4 bytes => 300 * 4 * 8 bits => 9600 bits => 9600 / 800 000 => 12 ms</code></pre><br>
+Multi-segment segment, sk6812 300RGBW LEDs divided into two 150 LEDs segments:<br>
+<pre><code class="language-bash hljs">150RGBW => 150 * 4 bytes => 150 * 4 * 8 bits => 4800 bits => 4800 / 800 000 => 6 ms</code></pre>
+So the latency is also two times smaller for the multi-segment. Neopixel LEDs render immediately upon receiving a reset pulse, which is a nice feature compared to SPI LEDs. 
+<br><br>
+
 <a name="chapter6"></a>
 ## 6) Single-segment scheme for new LED system  
 
