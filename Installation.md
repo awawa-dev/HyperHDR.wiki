@@ -5,12 +5,12 @@ For example: ````HyperHDR-19.0.0.0-Windows-AMD64.exe````
 
 - Uninstall previous version of HyperHDR (if applied). 
 
-- Run the installer. Windows probably will ask are you sure? Yes, you are 😉 It's default behavior for the first time usage for files downloaded from the internet without EV certificate which costs a lot.  
+- Run the installer. Windows probably will ask are you sure? It's default behavior for the first time usage for files downloaded from the internet without EV certificate which costs a lot.  
 
 ![obraz](https://user-images.githubusercontent.com/69086569/200921434-d279a3be-4fa5-4abb-8480-d642c53212b3.png)
 
 
-- Then proceed with the installer... just click few times 'next' and 'finish'. Congratulation, you've got your HyperHDR system installed :slightly_smiling_face:
+- Then proceed with the installer... just click few times 'next' and 'finish'. 
 
 - Run the HyperHDR from the desktop shortcut.
 
