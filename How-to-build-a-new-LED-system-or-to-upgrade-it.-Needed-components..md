@@ -96,6 +96,22 @@ If you use a modular power supply, you must take special precautions and ensure 
 <a href="https://github.com/awawa-dev/HyperSPI">HyperSPI</a> is by far the optimal solution: the SPI protocol is hardware accelerated and is much faster, so consumes much less system resources and provides lower latency than <a href="https://github.com/awawa-dev/HyperSerialESP32">HyperSerialESP32</a>, which involves the use of USB serial port drivers to communicate (but works over long distance even few meters). Contrary to appearances, it is also very easy to build because it requires the use of only 3-4 short 15-20cm dupont wires to connect the SPI interfaces and <b>the grounds</b>.<br><br>
 But HyperSPI can only be used if the device offers an SPI interface and is supported by the operating system. In practice, this limits its use to the Raspberry Pi (and OrangePi as reported by users). An additional limitation for HyperSPI is the distance: it can only be used on very short distances of 15-20 cm from Raspberry Pi. Of course, if you have a supported device and the distance between it and the ESP will be short, you can use it as you want with either <a href="https://github.com/awawa-dev/HyperSPI">HyperSPI</a> or <a href="https://github.com/awawa-dev/HyperSerialESP32">HyperSerialESP32</a>.  
   
+<a name="chapter2h"></a>
+### H) How to solder the edges of LED segments :new:  
+
+Cable for +5V and Ground should be thicker, e.g. typically 0.75-1.5mm<sup>2</sup> (depending on the predictable load), the signal cable can be very thin. Everyone can use their technique here, one that suits them. Start by applying tin to soldering points on LED strip.<br><br>
+ 
+![solder](https://user-images.githubusercontent.com/69086569/221379938-7d83b177-af76-4201-b2aa-849c5db4e384.jpg)
+
+For the data line I use thin copper solid wire aprox. 4-5cm length. I start by soldering one end of the wire to the first LED segment, I bend it and remove excess insulation and soldered it to the second LED segment. Then I cut the excess part of the wire with my wire cutting plier.Be careful because the wire can heat up to high temperatures when soldering so use some insulation and do not hold it with your bare fingers.Then I solder the cables connecting +5V and the grounds of LED segments as in the attached photo.  
+
+![join1](https://user-images.githubusercontent.com/69086569/221379948-dea39d54-6eb2-4b4e-872c-1e39bf96aa90.jpg)
+
+As you can see I also use 45° wooden strip attached to the wooden frame.  
+
+| ![frame1](https://user-images.githubusercontent.com/69086569/221380008-1f2c7280-dc55-4d0e-bd7d-f81dbe45bd7b.jpg) | ![frame2](https://user-images.githubusercontent.com/69086569/221380011-af28be68-dba7-4a27-801a-98a977169e58.jpg) |
+|-----------|:------------:|  
+
   
 <a name="chapter3"></a>
 ## 3) Challenges in designing a new sk6812/ws2812b system
