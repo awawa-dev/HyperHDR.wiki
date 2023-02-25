@@ -99,7 +99,7 @@ But HyperSPI can only be used if the device offers an SPI interface and is suppo
 <a name="chapter2h"></a>
 ### H) How to solder the edges of LED segments :new:  
 
-Cable for +5V and Ground should be thicker, e.g. typically 0.75-1.5mm<sup>2</sup> (depending on the predictable load), the signal cable can be very thin. Everyone can use their technique here, one that suits them. Start by applying tin to soldering points on LED strip.<br><br>
+The cables for +5V and the ground should be thicker, e.g. typically 0.75-1.5mm<sup>2</sup> (depending on the predictable load), the signal cable can be very thin. Everyone can use their technique here, one that suits them. Start by applying tin to soldering points on LED strip.<br><br>
  
 ![solder](https://user-images.githubusercontent.com/69086569/221379938-7d83b177-af76-4201-b2aa-849c5db4e384.jpg)
 
