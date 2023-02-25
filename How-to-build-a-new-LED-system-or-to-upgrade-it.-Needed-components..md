@@ -7,7 +7,8 @@
 [&nbsp;d) LED driver](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2d)  
 [&nbsp;e) 3.3V to 5V level shifter](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2e)  
 [&nbsp;f) Case for Raspberry Pi, ESP32 and two power supplies](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2f)  
-[&nbsp;g) HyperSPI vs HyperSerialESP32](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2g)   
+[&nbsp;g) HyperSPI vs HyperSerialESP32](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2g)  
+[&nbsp;h) How to solder the edges of LED segments](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2h) :new:  
   
 [3) Challenges in designing a new sk6812/ws2812b system](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter3)  
 [4) Proposed solution: parallel multi-segment](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter4)  
@@ -101,11 +102,11 @@ But HyperSPI can only be used if the device offers an SPI interface and is suppo
 
 The cables for +5V and the ground should be thicker, e.g. typically 0.75-1.5mm<sup>2</sup> (depending on the predictable load), the signal cable can be very thin. Everyone can use their technique here, one that suits them. Start by applying tin to soldering points on LED strip.<br><br>
  
-![solder](https://user-images.githubusercontent.com/69086569/221379938-7d83b177-af76-4201-b2aa-849c5db4e384.jpg)
+<a href="https://user-images.githubusercontent.com/69086569/221379938-7d83b177-af76-4201-b2aa-849c5db4e384.jpg"><img width="400px" src="https://user-images.githubusercontent.com/69086569/221379938-7d83b177-af76-4201-b2aa-849c5db4e384.jpg"></a>
 
 For the data line I use thin copper solid wire aprox. 4-5cm length. I start by soldering one end of the wire to the first LED segment, I bend it and remove excess insulation and soldered it to the second LED segment. Then I cut the excess part of the wire with my wire cutting plier.Be careful because the wire can heat up to high temperatures when soldering so use some insulation and do not hold it with your bare fingers.Then I solder the cables connecting +5V and the grounds of LED segments as in the attached photo.  
 
-![join1](https://user-images.githubusercontent.com/69086569/221379948-dea39d54-6eb2-4b4e-872c-1e39bf96aa90.jpg)
+<a href="https://user-images.githubusercontent.com/69086569/221379948-dea39d54-6eb2-4b4e-872c-1e39bf96aa90.jpg"><img width="400px" src="https://user-images.githubusercontent.com/69086569/221379948-dea39d54-6eb2-4b4e-872c-1e39bf96aa90.jpg"></a>
 
 As you can see I also use 45° wooden strip attached to the wooden frame.  
 
