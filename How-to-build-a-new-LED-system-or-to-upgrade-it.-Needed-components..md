@@ -110,7 +110,7 @@ For the data line I use thin copper solid wire aprox. 4-5cm length. I start by s
 
 As you can see I also use 45° wooden strip attached to the wooden frame.  
 
-| ![frame1](https://user-images.githubusercontent.com/69086569/221380008-1f2c7280-dc55-4d0e-bd7d-f81dbe45bd7b.jpg) | ![frame2](https://user-images.githubusercontent.com/69086569/221380011-af28be68-dba7-4a27-801a-98a977169e58.jpg) |
+| <a href="https://user-images.githubusercontent.com/69086569/221380008-1f2c7280-dc55-4d0e-bd7d-f81dbe45bd7b.jpg"><img width="400px" src="https://user-images.githubusercontent.com/69086569/221380008-1f2c7280-dc55-4d0e-bd7d-f81dbe45bd7b.jpg"></a>| <a href="https://user-images.githubusercontent.com/69086569/221380011-af28be68-dba7-4a27-801a-98a977169e58.jpg"><img width="400px" src="https://user-images.githubusercontent.com/69086569/221380011-af28be68-dba7-4a27-801a-98a977169e58.jpg"></a>|
 |-----------|:------------:|  
 
   
