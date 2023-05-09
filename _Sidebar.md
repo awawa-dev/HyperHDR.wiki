@@ -6,8 +6,10 @@
     - [Linux/general](https://github.com/awawa-dev/HyperHDR/wiki/Installation#Linux)
     - [Linux/install&update script](https://github.com/awawa-dev/HyperHDR/wiki/LinuxUpdateScript)
     - [macOS](https://github.com/awawa-dev/HyperHDR/wiki/Installation#MacOS)
-- [Quick start](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start)
-- [HyperSerialEsp8266/ESP32](https://github.com/awawa-dev/HyperHDR/wiki/HyperSerial)
+- Configurations
+    - [Quick start](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start)
+    - [Detailed Philips Hue v2 configuration](https://github.com/awawa-dev/HyperHDR/wiki/Philips-Hue-v2)
+    - [HyperSerialEsp8266/ESP32](https://github.com/awawa-dev/HyperHDR/wiki/HyperSerial)
 - [Compiling HyperHDR](https://github.com/awawa-dev/HyperHDR/wiki/Compiling-HyperHDR)
 - [SN74AHCT125N 3.3V to 5V level shifter](https://github.com/awawa-dev/HyperHDR/wiki/Level-Shifter)
 - [Common problems & questions](https://github.com/awawa-dev/HyperHDR/wiki/Common-problems-and-questions)
