@@ -20,6 +20,13 @@ sudo apt-get install build-essential cmake git nasm libasound2-dev libglvnd-dev 
 sudo apt-get install libp8-platform-dev
 ```
 
+## Fedora
+
+```
+sudo dnf -y group install "C Development Tools and Libraries" "Development Tools"
+sudo dnf -y install cmake git alsa-lib-devel fedora-packager mesa-libEGL-devel libftdi-c++-devel mesa-libGL-devel libglvnd-devel pipewire-devel qt5-qtserialport-devel qt5-qtbase-devel qt5-qtsvg-devel qt5-qtx11extras-devel openssl-devel turbojpeg-devel libusb1-devel libX11-devel libzstd-devel nasm pkg-config qt5-qttools wget xz-devel
+```
+
 ## Windows
 We assume a 64bit Windows 10. Install the following;
 - [Git](https://git-scm.com/downloads) (Check during installation: Add to PATH)
