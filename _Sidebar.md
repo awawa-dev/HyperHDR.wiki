@@ -12,5 +12,5 @@
     - [HyperSerialEsp8266/ESP32](https://github.com/awawa-dev/HyperHDR/wiki/HyperSerial)
 - [Compiling HyperHDR](https://github.com/awawa-dev/HyperHDR/wiki/Compiling-HyperHDR)
 - [SN74AHCT125N 3.3V to 5V level shifter](https://github.com/awawa-dev/HyperHDR/wiki/Level-Shifter)
-- [Common problems & questions](https://github.com/awawa-dev/HyperHDR/wiki/Common-problems-and-questions)
+- [FAQ](https://github.com/awawa-dev/HyperHDR/wiki/FAQ)
 - [Raspberry Pi OS read-only mode](https://github.com/awawa-dev/HyperHDR/wiki/Raspberry-Pi-OS-read-only-mode)
