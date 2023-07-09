@@ -10,6 +10,8 @@ We do not support driving WS281x and especially SK6812 LED strips directly from 
 
 Usage of WS281x LED strip with Rpi directly (PWM mode) requires _root_ privileges. Otherwise you may get _'Error message: mmap() failed'_ ([read more](https://github.com/awawa-dev/HyperHDR/issues/52)) :warning:
 
+[Example of Docker installation](https://github.com/awawa-dev/HyperHDR/discussions/594#discussioncomment-6397109)
+
 [How can i install HyperHDR under Libreelec?](https://github.com/awawa-dev/HyperHDR/discussions/484)
 
 [Automatic HDR tone mapping switching for USB grabber using webos/piccap](https://github.com/awawa-dev/HyperHDR/discussions/532)
