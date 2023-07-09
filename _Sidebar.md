@@ -11,6 +11,6 @@
     - [Detailed Philips Hue v2 configuration](https://github.com/awawa-dev/HyperHDR/wiki/Philips-Hue-v2)
     - [HyperSerialEsp8266/ESP32](https://github.com/awawa-dev/HyperHDR/wiki/HyperSerial)
 - [Compiling HyperHDR](https://github.com/awawa-dev/HyperHDR/wiki/Compiling-HyperHDR)
-- [SN74AHCT125N 3.3V to 5V level shifter](https://github.com/awawa-dev/HyperHDR/wiki/Level-Shifter)
 - [FAQ](https://github.com/awawa-dev/HyperHDR/wiki/FAQ)
+- [SN74AHCT125N 3.3V to 5V level shifter](https://github.com/awawa-dev/HyperHDR/wiki/Level-Shifter)
 - [Raspberry Pi OS read-only mode](https://github.com/awawa-dev/HyperHDR/wiki/Raspberry-Pi-OS-read-only-mode)
