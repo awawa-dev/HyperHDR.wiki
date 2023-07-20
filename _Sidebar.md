@@ -2,10 +2,11 @@
 - [How to build new LED system or to upgrade it. Needed components.](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.)
 - [Software installation](https://github.com/awawa-dev/HyperHDR/wiki/Installation)
     - [Windows](https://github.com/awawa-dev/HyperHDR/wiki/Installation#Windows)
+    - [LibreELEC](https://github.com/awawa-dev/HyperHDR/wiki/LibreELEC)
     - [Linux/RaspberryPi SD card](https://github.com/awawa-dev/HyperHDR/wiki/Installation#raspberrypi-os-sd-card-image-installation)
     - [Linux/general](https://github.com/awawa-dev/HyperHDR/wiki/Installation#Linux)
     - [Linux/install&update script](https://github.com/awawa-dev/HyperHDR/wiki/LinuxUpdateScript)
-    - [macOS](https://github.com/awawa-dev/HyperHDR/wiki/Installation#MacOS)
+    - [macOS](https://github.com/awawa-dev/HyperHDR/wiki/Installation#MacOS)    
 - Configurations
     - [Quick start](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start)
     - [Detailed Philips Hue v2 configuration](https://github.com/awawa-dev/HyperHDR/wiki/Philips-Hue-v2)
