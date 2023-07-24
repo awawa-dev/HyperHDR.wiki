@@ -27,6 +27,14 @@ sudo dnf -y group install "C Development Tools and Libraries" "Development Tools
 sudo dnf -y install cmake git alsa-lib-devel fedora-packager mesa-libEGL-devel libftdi-c++-devel mesa-libGL-devel libglvnd-devel pipewire-devel qt5-qtserialport-devel qt5-qtbase-devel qt5-qtsvg-devel qt5-qtx11extras-devel openssl-devel turbojpeg-devel libusb1-devel libX11-devel libzstd-devel nasm pkg-config qt5-qttools wget xz-devel
 ```
 
+## LibreELEC 
+
+You can find the add-on sources here on branches of my LibreELEC 11 fork: https://github.com/awawa-dev/LibreELEC.tv/ For example `libreelec-11.0-hyperhdr` branch. Adjust HyperHDR package properties in `packages/addons/service/hyperhdr/package.mk` Follow the general instructions from LibreELEC, e.g. to build an add-on for Raspberry Pi 4 you need these two commands:
+```
+PROJECT=RPi DEVICE=RPi4 ARCH=arm make image
+PROJECT=RPi DEVICE=RPi4 ARCH=arm ./scripts/create_addon hyperhdr
+```
+
 ## Windows
 We assume a 64bit Windows 10. Install the following;
 - [Git](https://git-scm.com/downloads) (Check during installation: Add to PATH)
