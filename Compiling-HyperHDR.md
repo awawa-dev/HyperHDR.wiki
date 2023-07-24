@@ -29,7 +29,7 @@ sudo dnf -y install cmake git alsa-lib-devel fedora-packager mesa-libEGL-devel l
 
 ## LibreELEC 
 
-You can find the add-on sources here on branches of my LibreELEC 11 fork: https://github.com/awawa-dev/LibreELEC.tv/ For example `libreelec-11.0-hyperhdr` branch. Adjust HyperHDR package properties in `packages/addons/service/hyperhdr/package.mk` Follow the general instructions from LibreELEC, e.g. to build an add-on for Raspberry Pi 4 you need these two commands:
+You can find the add-on sources here on branches of my LibreELEC 11 fork: https://github.com/awawa-dev/LibreELEC.tv/ For example `libreelec-11.0-hyperhdr` branch. Adjust HyperHDR package properties in `packages/addons/service/hyperhdr/package.mk` Follow LibreELEC's manual on how to build the image. For example: to build the HyperHDR addon for Raspberry Pi 4 you need these two commands:
 ```
 PROJECT=RPi DEVICE=RPi4 ARCH=arm make image
 PROJECT=RPi DEVICE=RPi4 ARCH=arm ./scripts/create_addon hyperhdr
