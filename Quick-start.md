@@ -4,6 +4,7 @@ In the tutorial, I will configure two instances of light sources: a classic LED 
   
 ## Performance pro-tips:
   
+    - Use the highest framerate for your USB grabber. General rule: highest framerate, lowest resolution.  
     - Choose YUV/NV12/RGB codec for your grabber instead of MJPEG.  
       Note: some low quality USB3.0 OS drivers (Rpi4 is not affected) can cause higher CPU usage for YUV/NV12/RGB.  
       In that case try to switch to MJPEG and monitor the performance.
