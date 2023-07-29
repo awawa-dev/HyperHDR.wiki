@@ -1,5 +1,4 @@
-Advanced configuration & diagnostic for ESP & Raspberry Pi Pico board with uploaded HyperSerialEsp8266, HyperSerialESP32 or HyperSerialPico firmware.  
-HyperSerialPico requires HyperHDR v20 or newer.
+Advanced configuration & diagnostic for ESP & Raspberry Pi Pico board with uploaded HyperSerialEsp8266, HyperSerialESP32 or HyperSerialPico (requires HyperHDR v20 or newer) firmware.  
 
 Find out more here: 
 - https://github.com/awawa-dev/HyperSerialESP32
