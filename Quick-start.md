@@ -1,6 +1,17 @@
 ## Introduction
   
 In the tutorial, I will configure two instances of light sources: a classic LED strip on the back of the TV (highspeed AWA adalight USB) and a remote instance of Philips Hue lamps. Both will be used at the same time to get a deeper immersion in the ambient lighting. Of course, you can only use one instance with LED strip and skip the part for the second instance. HyperHDR is installed on Apple macOS. But the steps are pretty much the same for other operating systems as used LED drivers are independent of the operating system. The Ezcap 321 USB grabber serves as a video source.
+
+1. [Must read](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#performance-pro-tips)
+2. [HyperHDR basics](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#first-steps)
+3. [How to create and enable your first LED strip (instance)](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#configuring-the-led-strip)
+4. [Manual LED layout editing and testing](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#manual-led-layout-and-testing)
+5. [Smoothing and anti-flickering filter](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#smoothing-anti-flickering-filter)
+6. [Add your second instance e.g. Philips Hue lamps](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#second-instance-philips-hue-lamps)
+7. [Configuring and testing your USB video grabber](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#configuring-video--system-grabber)
+8. [JsonAPI for remotely controlling HyperHDR](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#remotely-controlling-hyperhdr-jsonapi)
+9. [Configuring and testing audio effects](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#configuring-and-enabling-sound-visualization-effects)
+
   
 ## Performance pro-tips:
   
