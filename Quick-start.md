@@ -69,7 +69,7 @@ Still there is a problem with the input position. Set gap & input position to 95
 
 If you are not satisfied with the automatically generated layout, you can correct it manually. Right-click on the selected LED and a context menu will be displayed. You can manually adjust its position (Move) or size (Properties), disable it (it will never be lit) or remove it (Delete) from the system altogether. 
 
-Use 'Identify' to test a particular LED for working or to check its physical location.
+Use 'Identify' to test a particular diode or check its physical location. This will cause it to blink for a few seconds.
 
 ![obraz](https://github.com/awawa-dev/HyperHDR/assets/69086569/3f78dee3-78ec-42f6-953e-fd1bdcdc78a2)
 
