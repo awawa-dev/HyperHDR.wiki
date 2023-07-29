@@ -65,6 +65,15 @@ Still there is a problem with the input position. Set gap & input position to 95
 
 ![Screen Shot 2021-09-12 at 3 30 55 PM](https://user-images.githubusercontent.com/69086569/133050079-9a3d73f6-13ab-479f-9295-ef22e7be4103.jpg)
 
+## Manual LED layout and testing
+
+If you are not satisfied with the automatically generated layout, you can correct it manually. Right-click on the selected LED and a context menu will be displayed. You can manually adjust its position (Move) or size (Properties), disable it (it will never be lit) or remove it (Delete) from the system altogether. 
+
+Use 'Identify' to test a particular LED for working or to check its physical location.
+
+![obraz](https://github.com/awawa-dev/HyperHDR/assets/69086569/3f78dee3-78ec-42f6-953e-fd1bdcdc78a2)
+
+
 ## Smoothing anti-flickering filter
 Without it you may experience disturbing subtle flickering on the dark scenes. It's caused by the video source or video player aggressive dithering with a combination of high refresh rate on the LED strip. It's detailed described on the configuration page.
 
