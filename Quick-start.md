@@ -88,11 +88,13 @@ Use 'Identify' to test a particular diode or check its physical location. This w
 ## Smoothing anti-flickering filter
 Without it you may experience disturbing subtle flickering on the dark scenes. It's caused by the video source or video player aggressive dithering with a combination of high refresh rate on the LED strip. It's detailed described on the configuration page.
 
+![obraz](https://github.com/awawa-dev/HyperHDR/assets/69086569/fe2c93db-bd5c-40cf-a333-efe051961a3f)
+
 You can see how the problem manifests on the following clip and how is resolved on the second one when anti-flickering filter is enabled with relaxed settings: threshold = 32 and minimal step = 2 (you may need to increase it on your system) . Capturing video at such conditions is a difficult task for the phone camera to maintain colors but at least luminescence's changes are visible on these samples. New smoothing algorithm 'Alternative Linear' was used. It was introduced in v16 and it is similar to the standard 'Linear' but at the end of transition the decay effect is reduced.
 Flickering appears at 00:07 and at the 00:18 
-[Link to part1 video](https://streamable.com/nvrioi)
+[flickering without the filter](https://streamable.com/nvrioi)
 and the flickering issue is resolved on the same video source with new anti-flickering filter: 
-[Link to part1 video](https://streamable.com/zutven)
+[no flickering with the filter](https://streamable.com/zutven)
 
 
 ## Second instance (Philips Hue lamps)
