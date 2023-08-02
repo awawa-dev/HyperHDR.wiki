@@ -65,6 +65,8 @@ The recommended LED driver is ESP32 or ESP32-S2 Lolin mini device. Unless new mo
 <br /><br />
   
 Since the cost of transport is quite a large part of the total and takes a long time, I always order at least 2 ESP boards from Aliexpress, which gives me a spare in case one of them fails: damage in transit, bad flash memory or damage during soldering of pins can always happen. It's not a big deal as they usually cost around $2 to $4 only.<br /><br />
+
+**Update:** support for Raspberry Pi Pico (Rp2040) boards has been added using my new project [HyperSerialPico](https://github.com/awawa-dev/HyperSerialPico). More details can be found here: [link](https://github.com/awawa-dev/HyperHDR/discussions/561). You can use it as a solid and cheap alternative to HyperSerialESP32 solution. <b>Some of rp2040 boards (e.g. selected Adafruit and Pimoroni boards) have already built-in 3.3V to 5V level shifter, which greatly simplifies the whole setup when HyperSerialPico is used!</b><br>
   
 <a name="chapter2e"></a>
 ### E) 3.3V to 5V level shifter  
