@@ -15,6 +15,8 @@ In the tutorial, I will configure two instances of light sources: a classic LED 
   
 ## Performance pro-tips:
   
+Although the use of WiFi LED drivers tempts with simplicity, in fact, for the entire duration of the session that requires constant data transmission, you will be at the mercy of the quality of the radio connection, the reliability and compatibility of your router with your esp8266 / esp32 model, the quality of the latter and the reliability of the given version e.g. Espressif SDK which was used to build the firmware. In addition, LED control can often lead to conflict with WiFi communication (especially "IRQ thunderstorm" if popular RMT method is used). You have been warned ⚠️ 
+
     - Use the highest framerate for your USB grabber. General rule: highest framerate, lowest resolution.  
     - Choose YUV/NV12/RGB codec for your grabber instead of MJPEG.  
       Note: some low quality USB3.0 OS drivers (Rpi4 is not affected) can cause higher CPU usage for YUV/NV12/RGB.  
