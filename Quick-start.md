@@ -31,7 +31,7 @@ Although the use of WiFi LED drivers tempts with simplicity, in fact, for the en
       old Adalight LED driver can output only 20Hz. 
     - If your are not sure about your 'Smoothing' configuration then disable that module. If it helps 
       then turn it on again and start carefully experimenting with your settings starting with
-      delay around 50ms and refresh rate ~20Hz.
+      delay around 50ms and refresh rate ~20-50Hz.
 
 ![single_scheme](https://user-images.githubusercontent.com/69086569/218279859-14ec558e-24b9-4e16-b6a6-3587d68a8619.png)
 
