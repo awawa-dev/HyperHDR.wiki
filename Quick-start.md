@@ -49,6 +49,11 @@ Main menu is located on the left part of the page:
 The instance switch button is disabled for now because there is only one instance at the beginning. There is a warning about setting a new password, so it's a good idea to do it now. Follow the link or go to the "Advanced" tab to change the password:
   
   ![obraz](https://github.com/awawa-dev/HyperHDR/assets/69086569/ce4617a2-953f-4309-950f-800d6beb2f2b)
+
+You may also be greeted with an error warning. Don't panic and go to the logs. In the example below, I made a mistake when entering the IP address of my Philips Hue Bridge:
+
+  ![obraz](https://github.com/awawa-dev/HyperHDR/assets/69086569/b006ea1d-8097-437a-a9fa-3aa1943a5b81)
+
   
 ## Configuring the LED strip
 
