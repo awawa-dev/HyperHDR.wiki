@@ -46,9 +46,9 @@ Main menu is located on the left part of the page:
 
 ![menu](https://user-images.githubusercontent.com/69086569/133036282-ef70e8f8-1810-414c-a23d-ef02ee3a043e.jpg)
 
-The instance switch button is disabled for now because there is only one instance at the beginning. There is a warning about setting a new password, so it's a good idea to do it now. Go to the "Advanced" section:
+The instance switch button is disabled for now because there is only one instance at the beginning. There is a warning about setting a new password, so it's a good idea to do it now. Follow the link or go to the "Advanced" tab to change the password:
   
-  ![newPassword](https://user-images.githubusercontent.com/69086569/133037446-68fc8b99-b30e-489d-85a9-ff8818444cd0.jpg)
+  ![obraz](https://github.com/awawa-dev/HyperHDR/assets/69086569/ce4617a2-953f-4309-950f-800d6beb2f2b)
   
 ## Configuring the LED strip
 
