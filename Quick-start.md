@@ -163,6 +163,8 @@ and the flickering issue is resolved on the same video source with new anti-flic
   
   ![Screen Shot 2021-09-12 at 3 48 54 PM](https://user-images.githubusercontent.com/69086569/133210055-5039f12d-d1cd-4ff6-889b-d7a223edcc07.jpg)
  
+----
+
 ## How to read HyperHDR statistics
 
 ![stats](https://github.com/awawa-dev/HyperHDR/assets/69086569/4d0062a9-ca22-408f-ba1c-86d7167e1677)
@@ -171,7 +173,12 @@ and the flickering issue is resolved on the same video source with new anti-flic
 2. Available system memory
 3. Temperature reported by your hardware.
 4. Verify that the Raspberry Pi's built-in hardware sensor reported an under-voltage event to the system logs. Note that over-voltage events are not reported but often accompany under-voltage events and only the fuse remains in the way to prevent damage to the Raspberry Pi in the extreme case (the fuse does not protect if you are powering the Raspberry Pi via GPIO). Cheap power supplies, when unable to provide enough power, tend to spike voltage too high in response to the situation. Problems caused by insufficient or unstable power supply are very difficult to diagnose. Most likely, your USB grabber will fail first, but this is not always the case.
+5. USB grabber performance: FPS and average time to decode a frame. You also usually want the FPS to be as high as possible with the lowest resolution possible at the same time. There are settings in the USB grabber configuration that can help reduce the resolution if the grabber doesn't have a hardware scaler. Keep decoding time below 20ms.
+6. Each user configured light source is listed here. Each instance takes input from e.g. your USB grabber or flatbuffer source and forwards it further: directly to the LED device if smoothing is off or to the smoothing sampler unit otherwise.
+7. If smoothing processing is enabled, it can increase or decrease the frame rate of the stream delivered by the instance. The result is then routed to the final LED device driver.
+8. Light source/LED strip driver. Here you have information on how many frames were received directly from the smoothing unit or from the instance, and how many actually went to the device. Note that some protocols do not guarantee that the frames actually arrived on the device, e.g. UDP used by WLED or the Philips Hue Entertainment API (and no error will be detected or reported).
 
+----
 
 ## Remotely controlling HyperHDR (JsonAPI)
 
