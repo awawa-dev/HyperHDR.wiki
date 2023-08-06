@@ -97,6 +97,7 @@ Use 'Identify' to test a particular diode or check its physical location. This w
 
 ![obraz](https://github.com/awawa-dev/HyperHDR/assets/69086569/3f78dee3-78ec-42f6-953e-fd1bdcdc78a2)
 
+----
 
 ## Smoothing anti-flickering filter
 Without it you may experience disturbing subtle flickering on the dark scenes. It's caused by the video source or video player aggressive dithering with a combination of high refresh rate on the LED strip. It's detailed described on the configuration page (`Image processing` tab).
