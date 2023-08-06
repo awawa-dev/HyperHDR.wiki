@@ -9,8 +9,9 @@ In the tutorial, I will configure two instances of light sources: a classic LED 
 5. [Smoothing and anti-flickering filter](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#smoothing-anti-flickering-filter)
 6. [Add your second instance e.g. Philips Hue lamps](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#second-instance-philips-hue-lamps)
 7. [Configuring and testing your USB video grabber](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#configuring-video--system-grabber)
-8. [JsonAPI for remotely controlling HyperHDR](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#remotely-controlling-hyperhdr-jsonapi)
-9. [Configuring and testing audio effects](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#configuring-and-enabling-sound-visualization-effects)
+8. [How to read HyperHDR statistics](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#configuring-video--system-grabber)
+9. [JsonAPI for remotely controlling HyperHDR](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#remotely-controlling-hyperhdr-jsonapi)
+10. [Configuring and testing audio effects](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#configuring-and-enabling-sound-visualization-effects)
 
   
 ## Performance pro-tips:
@@ -162,6 +163,10 @@ and the flickering issue is resolved on the same video source with new anti-flic
   
   ![Screen Shot 2021-09-12 at 3 48 54 PM](https://user-images.githubusercontent.com/69086569/133210055-5039f12d-d1cd-4ff6-889b-d7a223edcc07.jpg)
  
+## How to read HyperHDR statistics
+
+![stats](https://github.com/awawa-dev/HyperHDR/assets/69086569/4d0062a9-ca22-408f-ba1c-86d7167e1677)
+
 
 ## Remotely controlling HyperHDR (JsonAPI)
 
