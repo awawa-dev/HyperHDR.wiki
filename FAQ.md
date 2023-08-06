@@ -16,7 +16,7 @@ Usage of WS281x LED strip with Rpi directly (PWM mode) requires _root_ privilege
 
 [Automatic HDR tone mapping switching for USB grabber using webos/piccap](https://github.com/awawa-dev/HyperHDR/discussions/532)
 
-[What do these HyperHDR performance statistics mean?](https://github.com/awawa-dev/HyperHDR/discussions/479)
+[What do these HyperHDR performance statistics mean?](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#how-to-read-hyperhdr-statistics)
 
 [Alternative ARM platforms for Raspberry pi](https://github.com/awawa-dev/HyperHDR/discussions/454)
 
