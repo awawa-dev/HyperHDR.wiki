@@ -36,6 +36,8 @@ Although the use of WiFi LED drivers tempts with simplicity, in fact, for the en
 
 ![single_scheme](https://user-images.githubusercontent.com/69086569/218279859-14ec558e-24b9-4e16-b6a6-3587d68a8619.png)
 
+----
+
 ## First steps
 
 Ok let's get started. Connect to HyperHDR using the address:
@@ -55,6 +57,7 @@ You may also be greeted with an error warning. Don't panic and go to the logs. I
 
   ![obraz](https://github.com/awawa-dev/HyperHDR/assets/69086569/b006ea1d-8097-437a-a9fa-3aa1943a5b81)
 
+----
   
 ## Configuring the LED strip
 
@@ -84,6 +87,8 @@ Still there is a problem with the input position. Set gap & input position to 95
 
 ![Screen Shot 2021-09-12 at 3 30 55 PM](https://user-images.githubusercontent.com/69086569/133050079-9a3d73f6-13ab-479f-9295-ef22e7be4103.jpg)
 
+----
+
 ## Manual LED layout and testing
 
 If you are not satisfied with the automatically generated layout, you can correct it manually. Right-click on the selected LED and a context menu will be displayed. You can manually adjust its position (Move) or size (Properties), disable it (it will never be lit) or remove it (Delete) from the system altogether. 
@@ -107,6 +112,7 @@ Flickering appears at 00:07 and at the 00:18
 and the flickering issue is resolved on the same video source with new anti-flickering filter: 
 [no flickering with the filter](https://streamable.com/zutven)
 
+----
 
 ## Second instance (Philips Hue lamps)
   
@@ -140,6 +146,8 @@ and the flickering issue is resolved on the same video source with new anti-flic
 
 ![Screen Shot 2021-09-12 at 3 52 58 PM](https://user-images.githubusercontent.com/69086569/133064711-bd3f2f4a-7a3b-41be-8fb9-afcd67deb5b5.jpg)
 ![Screen Shot 2021-09-12 at 3 53 07 PM](https://user-images.githubusercontent.com/69086569/133064713-4a1f9071-5d95-4e01-9c5e-1c1335e357bf.jpg)
+
+----
 
 ## Configuring video & system grabber
 
@@ -200,6 +208,8 @@ Turning HDR tone mapping ON:
 
 Getting HDR tone mapping state (search for videomodehdr property):
 ````http://IP_OF_HYPERHDR:8090/json-rpc?request={%22command%22%3A%22serverinfo%22}````
+
+----
 
 ## Configuring and enabling sound visualization effects
 
