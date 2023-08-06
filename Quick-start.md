@@ -176,9 +176,11 @@ and the flickering issue is resolved on the same video source with new anti-flic
 
 ## How to read HyperHDR statistics
 
+The statistics are available on the main HyperHDR application page (the 'Overview' tab)
+
 ![stats](https://github.com/awawa-dev/HyperHDR/assets/69086569/4d0062a9-ca22-408f-ba1c-86d7167e1677)
 
-1. Overall CPU usage (by all running applications, not only HyperHDR)
+1. Overall CPU usage with per core visualization (by all running applications, not only HyperHDR)
 2. Available system memory
 3. Temperature reported by your hardware.
 4. Verify that the Raspberry Pi's built-in hardware sensor reported an under-voltage event to the system logs. Note that over-voltage events are not reported but often accompany under-voltage events and only the fuse remains in the way to prevent damage to the Raspberry Pi in the extreme case (the fuse does not protect if you are powering the Raspberry Pi via GPIO). Cheap power supplies, when unable to provide enough power, tend to spike voltage too high in response to the situation. Problems caused by insufficient or unstable power supply are very difficult to diagnose. Most likely, your USB grabber will fail first, but this is not always the case.
