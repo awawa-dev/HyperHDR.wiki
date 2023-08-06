@@ -9,7 +9,7 @@ In the tutorial, I will configure two instances of light sources: a classic LED 
 5. [Smoothing and anti-flickering filter](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#smoothing-anti-flickering-filter)
 6. [Add your second instance e.g. Philips Hue lamps](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#second-instance-philips-hue-lamps)
 7. [Configuring and testing your USB video grabber](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#configuring-video--system-grabber)
-8. [How to read HyperHDR statistics](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#configuring-video--system-grabber)
+8. [How to read HyperHDR statistics](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#how-to-read-hyperhdr-statistics)
 9. [JsonAPI for remotely controlling HyperHDR](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#remotely-controlling-hyperhdr-jsonapi)
 10. [Configuring and testing audio effects](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#configuring-and-enabling-sound-visualization-effects)
 
