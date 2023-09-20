@@ -17,7 +17,7 @@ sudo apt-get install build-essential cmake git nasm libasound2-dev libglvnd-dev 
 ### For Raspberry Pi CEC support
 
 ```
-sudo apt-get install libp8-platform-dev
+sudo apt-get install libcec-dev libp8-platform-dev
 ```
 
 ## Fedora
