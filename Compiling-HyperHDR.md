@@ -11,7 +11,7 @@ sudo pacman -S base-devel qt5-base openssl cmake git nasm alsa-lib libglvnd libj
 
 ```
 sudo apt-get update
-sudo apt-get install build-essential cmake git nasm libasound2-dev libglvnd-dev libturbojpeg0-dev  libqt5serialport5-dev libqt5sql5-sqlite libqt5svg5-dev libqt5x11extras5-dev libusb-1.0-0-dev pkg-config python3-minimal qtbase5-dev libx11-dev qdbus-qt5 libpipewire-0.3-dev libegl-dev libgl-dev pkg-config liblzma-dev
+sudo apt-get install build-essential cmake git nasm libasound2-dev libglvnd-dev libturbojpeg0-dev  libqt5serialport5-dev libqt5sql5-sqlite libqt5svg5-dev libqt5x11extras5-dev libusb-1.0-0-dev pkg-config python3-minimal qtbase5-dev libx11-dev qdbus-qt5 libpipewire-0.3-dev libegl-dev libgl-dev libssl-dev pkg-config liblzma-dev
 ```
 
 ### For Raspberry Pi CEC support
