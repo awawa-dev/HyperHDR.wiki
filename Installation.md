@@ -21,7 +21,7 @@ For example: ````HyperHDR-19.0.0.0-Windows-AMD64.exe````
 
 > [!WARNING]
 > Depreciated since latest Bookworm Raspberry Pi OS forces you to use their Raspi-Imager tool and improves their statistic collection or telemetry. 
-> Also `wpa_supplicant.conf` doesn't work anymore because of Raspberry Pi OS uses now Network Manager
+> Wifi configuration in `wpa_supplicant.conf` doesn't work anymore because of Raspberry Pi OS uses now Network Manager (nmcli)
 > with no alternative for head-less configuration currently.
 
 Old manual: 
