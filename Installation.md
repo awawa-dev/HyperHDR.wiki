@@ -19,6 +19,13 @@ For example: ````HyperHDR-19.0.0.0-Windows-AMD64.exe````
 
 ## RaspberryPi OS (SD card image installation)
 
+> [!WARNING]
+> Depreciated since latest Bookworm Raspberry Pi OS forces you to use their Raspi-Imager tool and improves their statistic collection or telemetry. 
+> Also `wpa_supplicant.conf` doesn't work anymore because of Raspberry Pi OS uses now Network Manager
+> with no alternative for head-less configuration currently.
+
+Old manual: 
+<details>
 - Download and extract the SD image from HyperHDR github release repository. 7-zip is recommended.  
     
     - Raspberry Pi Zero (not Zero 2 W), RPi 1, 2 can run only 32bit version: ````SD-card-image-32bits-armv6l.img.xz````    
@@ -62,7 +69,9 @@ Default user is: ````pi````
 Default password is: ````raspberry````  
 For security reasons, you may consider changing the password for *pi* user after the first boot. :warning:  
 SSH and SPI are enabled on default.  
-  
+
+</details>
+
 ## Linux
 
 - Connect to your Linux OS using SSH client (putty) or using keyboard/monitor. Log in with your default user.  
