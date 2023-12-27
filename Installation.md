@@ -20,7 +20,7 @@ For example: ````HyperHDR-19.0.0.0-Windows-AMD64.exe````
 ## RaspberryPi OS (SD card image installation)
 
 > [!WARNING]
-> Depreciated since latest Bookworm Raspberry Pi OS forces you to use their Raspi-Imager tool and improves their statistic collection or telemetry. 
+> Depreciated since latest Bookworm Raspberry Pi OS forces you to use their Raspi-Imager tool and improves their collecting statistics or telemetry. 
 > Wifi configuration in `wpa_supplicant.conf` doesn't work anymore because of Raspberry Pi OS uses now Network Manager (nmcli)
 > with no alternative for head-less configuration currently.
 
