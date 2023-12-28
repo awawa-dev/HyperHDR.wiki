@@ -10,7 +10,7 @@ Usage of WS281x LED strip with Rpi directly (PWM mode) requires _root_ privilege
 
 [Example of Docker installation](https://github.com/awawa-dev/HyperHDR/discussions/594#discussioncomment-6397109)
 
-[How can i install HyperHDR under Libreelec?](https://github.com/awawa-dev/HyperHDR/discussions/484)
+[How can i install HyperHDR under Libreelec?](https://github.com/awawa-dev/HyperHDR/wiki/LibreELEC)
 
 [Automatic HDR tone mapping switching for USB grabber using webos/piccap](https://github.com/awawa-dev/HyperHDR/discussions/532)
 
