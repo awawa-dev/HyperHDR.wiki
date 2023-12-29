@@ -16,6 +16,6 @@ Usage of WS281x/sk6812 LED strip with Rpi directly (PWM mode) requires _root_ pr
 
 [What do these HyperHDR performance statistics mean?](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#how-to-read-hyperhdr-statistics)
 
-[Alternative ARM platforms for Raspberry pi](https://github.com/awawa-dev/HyperHDR/discussions/454) But why not try Intel N100 SBC, which offers overwhelmingly higher performance than RPi and affordable Windows 10/11 in which even screen capture works very well using hardware acceleration and _stably_ (currently unachievable under Linux, unfortunately)
+[Alternative ARM platforms for Raspberry pi](https://github.com/awawa-dev/HyperHDR/discussions/454) But why not try Intel N100 SBC, which offers overwhelmingly higher performance than RPi and affordable Windows 10/11 in which even screen capture works very well using hardware acceleration and _stably_ (currently unachievable under Linux for quite a lot of configurations/distributions, unfortunately)
 
 [Cannot open '/dev/video0' error code 13, Permission denied](https://github.com/awawa-dev/HyperHDR/discussions/555)
