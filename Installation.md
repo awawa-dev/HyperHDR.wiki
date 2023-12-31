@@ -17,6 +17,40 @@ For example: ````HyperHDR-19.0.0.0-Windows-AMD64.exe````
 
 - Click it the right button. The menu will show up. Then select 'Settings'. The browser will open HyperHDR www panel.
 
+## APT
+
+For the latest versions of Debian and Ubuntu, you can use our APT repository to install or update HyperHDR.
+The repository is located at https://awawa-dev.github.io/
+
+1) **Installing**  
+
+All HyperHDR SD images since version v19beta2 are linked to the HyperHDR repository so you don't need this step if you use it.  
+
+If you have HyperHDR manually installed from Github or are using old SD images before v19beta2, remove HyperHDR first.  
+
+```bash
+sudo apt remove hyperhdr
+```
+
+Add HyperHDR repository and install the application.  
+
+```bash
+type -p curl >/dev/null || sudo apt install curl -y
+curl -fsSL https://awawa-dev.github.io/hyperhdr.public.apt.gpg.key | sudo dd of=/usr/share/keyrings/hyperhdr.public.apt.gpg.key \
+&& sudo chmod go+r /usr/share/keyrings/hyperhdr.public.apt.gpg.key \
+&& echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/hyperhdr.public.apt.gpg.key] https://awawa-dev.github.io $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/hyperhdr.list > /dev/null \
+&& sudo apt update \
+&& sudo apt install hyperhdr -y
+```   
+
+2) **Upgrade**  
+
+If you already have a HyperHDR repository set up, you can easily update HyperHDR later:  
+
+```bash
+sudo apt update && sudo apt install hyperhdr -y
+```
+
 ## RaspberryPi OS (SD card image installation)
 
 > [!WARNING]
