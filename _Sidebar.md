@@ -3,7 +3,7 @@
 - [Software installation](https://github.com/awawa-dev/HyperHDR/wiki/Installation)
     - [Windows](https://github.com/awawa-dev/HyperHDR/wiki/Installation#Windows)
     - [LibreELEC](https://github.com/awawa-dev/HyperHDR/wiki/LibreELEC)
-    - [Linux/Debian and Ubuntu repository](https://github.com/awawa-dev/HyperHDR/wiki/Installation#APT)
+    - [Linux/Debian and Ubuntu repository](https://github.com/awawa-dev/HyperHDR/wiki/Installation#debian-and-ubuntu-apt-repository)
     - [Linux/RaspberryPi SD card](https://github.com/awawa-dev/HyperHDR/wiki/Installation#raspberrypi-os-sd-card-image-installation)
     - [Linux/general](https://github.com/awawa-dev/HyperHDR/wiki/Installation#Linux)
     - [macOS](https://github.com/awawa-dev/HyperHDR/wiki/Installation#MacOS)    
