@@ -17,7 +17,7 @@ For example: ````HyperHDR-19.0.0.0-Windows-AMD64.exe````
 
 - Click it the right button. The menu will show up. Then select 'Settings'. The browser will open HyperHDR www panel.
 
-## APT
+## Debian and Ubuntu (APT repository)
 
 For the latest versions of Debian and Ubuntu, you can use our APT repository to install or update HyperHDR.
 The repository is located at https://awawa-dev.github.io/
