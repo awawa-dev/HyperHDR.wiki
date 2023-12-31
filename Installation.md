@@ -19,7 +19,7 @@ For example: ````HyperHDR-19.0.0.0-Windows-AMD64.exe````
 
 ## Debian and Ubuntu (APT repository)
 
-For the latest versions of Debian and Ubuntu, you can use our APT repository to install or update HyperHDR.
+For the latest versions of Debian and Ubuntu, you can use our APT repository to install or update HyperHDR.  
 The repository is located at https://awawa-dev.github.io/
 
 1) **Installing**  
