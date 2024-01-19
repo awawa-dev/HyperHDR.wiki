@@ -18,22 +18,23 @@ In the tutorial, I will configure two instances of light sources: a classic LED 
 ## Performance pro-tips:
   
 Although the use of WiFi LED drivers tempts with simplicity, in fact, for the entire duration of the session that requires constant data transmission, you will be at the mercy of the quality of the radio connection, the reliability and compatibility of your router with your esp8266 / esp32 model, the quality of the latter and the reliability of the given version e.g. Espressif SDK which was used to build the firmware. In addition, LED control can often lead to conflict with WiFi communication (especially "IRQ thunderstorm" if popular RMT method is used). You have been warned ⚠️ 
-
-    - Use the highest framerate for your USB grabber. GENERAL RULE: HIGHEST FRAMERATE, LOWEST RESOLUTION. 
-    - Choose YUV/NV12/RGB codec for your grabber instead of MJPEG.  
-      Note: some low quality USB3.0 OS drivers (Rpi4 is not affected) can cause higher CPU usage for YUV/NV12/RGB.  
-      In that case try to switch to MJPEG and monitor the performance.
-    - Do not set high capturing resolutions like 1080p: they have little effect for your ambient lightning but they
-      drain resources. Avoid grabbers without a scaler offering only very high capturing resolution or MJPEG only codec.
-    - Check your video processing logs updated every minute: if the video processing latency exceeds ~10-20ms
-      then you probably want to lower it down. Lower your capturing resolution or use 'Quarter of frame mode'.
-    - If your CPU usage is near 100% for single core unit (or 400% for 4 cores Rpi 2/3/4) then consider
-      reducing the frame-rate. It the grabber doesn't offer lower rate use 'Software frame skipping' option.
-    - Keep your 'Smoothing' processing settings realistic. Don't use 80Hz Smoothing refresh rate if your 
-      old Arduino LED driver can output only 20Hz. 
-    - If your are not sure about your 'Smoothing' configuration then disable that module. If it helps 
-      then turn it on again and start carefully experimenting with your settings starting with
-      delay around 50ms and refresh rate ~20-50Hz.
+> [!NOTE]
+>
+>    - Use the highest framerate for your USB grabber. GENERAL RULE: HIGHEST FRAMERATE, LOWEST RESOLUTION. 
+>    - Choose YUV/NV12/RGB codec for your grabber instead of MJPEG.  
+>      Note: some low quality USB3.0 OS drivers (Rpi4 is not affected) can cause higher CPU usage for YUV/NV12/RGB.  
+>      In that case try to switch to MJPEG and monitor the performance.
+>    - Do not set high capturing resolutions like 1080p: they have little effect for your ambient lightning but they
+>      drain resources. Avoid grabbers without a scaler offering only very high capturing resolution or MJPEG only codec.
+>    - Check your video processing logs updated every minute: if the video processing latency exceeds ~10-20ms
+>      then you probably want to lower it down. Lower your capturing resolution or use 'Quarter of frame mode'.
+>    - If your CPU usage is near 100% for single core unit (or 400% for 4 cores Rpi 2/3/4) then consider
+>      reducing the frame-rate. It the grabber doesn't offer lower rate use 'Software frame skipping' option.
+>    - Keep your 'Smoothing' processing settings realistic. Don't use 80Hz Smoothing refresh rate if your 
+>      old Arduino LED driver can output only 20Hz. 
+>    - If your are not sure about your 'Smoothing' configuration then disable that module. If it helps 
+>      then turn it on again and start carefully experimenting with your settings starting with
+>      delay around 50ms and refresh rate ~20-50Hz.
 
 ![single_scheme](https://user-images.githubusercontent.com/69086569/218279859-14ec558e-24b9-4e16-b6a6-3587d68a8619.png)
 
