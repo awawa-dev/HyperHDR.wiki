@@ -9,9 +9,10 @@ In the tutorial, I will configure two instances of light sources: a classic LED 
 5. [Smoothing and anti-flickering filter](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#smoothing-anti-flickering-filter)
 6. [Add your second instance e.g. Philips Hue lamps](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#second-instance-philips-hue-lamps)
 7. [Configuring and testing your USB video grabber](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#configuring-video--system-grabber)
-8. [How to read HyperHDR statistics](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#how-to-read-hyperhdr-statistics)
-9. [JsonAPI for remotely controlling HyperHDR](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#remotely-controlling-hyperhdr-jsonapi)
-10. [Configuring and testing audio effects](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#configuring-and-enabling-sound-visualization-effects)
+8. [Synchronization between different HyperHDR devices (e.g. Windows PC and RPi)](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#how-to-read-hyperhdr-statistics)
+9. [How to read HyperHDR statistics](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#how-to-read-hyperhdr-statistics)
+10. [JsonAPI for remotely controlling HyperHDR](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#remotely-controlling-hyperhdr-jsonapi)
+11. [Configuring and testing audio effects](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#configuring-and-enabling-sound-visualization-effects)
 
   
 ## Performance pro-tips:
@@ -171,7 +172,19 @@ and the flickering issue is resolved on the same video source with new anti-flic
   The video stream colors are washed-out and overall luminescence is low. That's because we have captured a HDR10 video stream and almost none of USB grabbers can process HDR metadata so important part of information about the image is lost. Let's back to the Capturing hardware tab and enable 'HDR to SDR tone mapping'.
   
   ![Screen Shot 2021-09-12 at 3 48 54 PM](https://user-images.githubusercontent.com/69086569/133210055-5039f12d-d1cd-4ff6-889b-d7a223edcc07.jpg)
+
+----
+
+## Synchronization between different HyperHDR devices
  
+There are cases when we want HyperHDR to work with instances on other devices. For example, one instance of HyperHDR on Raspberry Pi working with a USB grabber and LEDs is sometimes also intended to display colors based on a Windows PC screen (no grabber and no LEDs attached, only built-in DirectX software capture as a video source for RPi instance).
+
+Connect a HyperHDR instance on Windows (a remote video/colors source) to another HyperHDR instance on RPi (HyperHDR actually acts similar to WLED here as a LED driver) using the UDP raw sender/receiver mechanism.
+
+This makes synchronization even faster because we do not send entire images over the network (when flatbuffers or protobuffers are used), only the colors of the RGB LEDs, and therefore much smaller packets.
+
+![expla](https://github.com/awawa-dev/HyperHDR/assets/69086569/75f25b2a-79cd-4db8-a488-8b899b954e6b)
+
 ----
 
 ## How to read HyperHDR statistics
