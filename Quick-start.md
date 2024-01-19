@@ -18,6 +18,7 @@ In the tutorial, I will configure two instances of light sources: a classic LED 
 ## Performance pro-tips:
   
 Although the use of WiFi LED drivers tempts with simplicity, in fact, for the entire duration of the session that requires constant data transmission, you will be at the mercy of the quality of the radio connection, the reliability and compatibility of your router with your esp8266 / esp32 model, the quality of the latter and the reliability of the given version e.g. Espressif SDK which was used to build the firmware. In addition, LED control can often lead to conflict with WiFi communication (especially "IRQ thunderstorm" if popular RMT method is used). You have been warned ⚠️ 
+
 > [!NOTE]
 >
 >    - Use the highest framerate for your USB grabber. GENERAL RULE: HIGHEST FRAMERATE, LOWEST RESOLUTION. 
@@ -32,9 +33,10 @@ Although the use of WiFi LED drivers tempts with simplicity, in fact, for the en
 >      reducing the frame-rate. It the grabber doesn't offer lower rate use 'Software frame skipping' option.
 >    - Keep your 'Smoothing' processing settings realistic. Don't use 80Hz Smoothing refresh rate if your 
 >      old Arduino LED driver can output only 20Hz. 
->    - If your are not sure about your 'Smoothing' configuration then disable that module. If it helps 
+>    - If you are unsure about your Smoothing configuration and experience LED lag, please disable this module. If it helps 
 >      then turn it on again and start carefully experimenting with your settings starting with
 >      delay around 50ms and refresh rate ~20-50Hz.
+
 
 ![single_scheme](https://user-images.githubusercontent.com/69086569/218279859-14ec558e-24b9-4e16-b6a6-3587d68a8619.png)
 
