@@ -193,6 +193,8 @@ An example path for our configuration:
 - you need to export/backup the HyperHDR configuration from RPi (interface: General tab) 
 - import the configuration backup on Windows (interface: General tab) 
 - on Windows change the light source to 'udpraw' (interface: 'LED hardware' tab) and set the target IP to the Raspberry Pi address
+- on Windows disable USB grabber and enable DirectX grabber (interface: Video capturing tab) 
+- on Windows disable 'Smoothing' (interface: Image Processing tab) 
 - on Raspberry Pi, you need to enable the UDP server (interface: Advanced->Network Services tab, screenshot above)
 
 ----
