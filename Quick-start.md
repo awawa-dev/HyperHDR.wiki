@@ -72,7 +72,7 @@ First give a friendly name for our instance:
 
 ![Screen Shot 2021-09-12 at 3 26 33 PM](https://user-images.githubusercontent.com/69086569/133044149-7208189a-b2f9-4c74-b0de-7ce95edeae9c.jpg)
 
-  On Raspberry Pi the COM list could be different. Remember that Rpi 3 & 4 has available Bluetooth device that is enabled on default.
+  On Raspberry Pi the COM list could be different. Remember that Rpi 3 & 4 has available Bluetooth device that is enabled on default. Its exact path (e.g. ttyAMA0 here) may vary.
   
   ![adalight](https://user-images.githubusercontent.com/69086569/133046533-d46c71b3-2c09-4e8a-a328-2abc903c5565.jpg)
 
