@@ -6,7 +6,7 @@ As a bonus add-on was also test compiled for PC platform: generic PC x86_64 (PRO
 
 # Download
 
-Download ready to use add-ons for Raspberry Pi 4 and standard PC (x86_64) LibreELEC 11 platforms: https://github.com/awawa-dev/LibreELEC.tv/releases
+Download ready to use add-ons for Raspberry Pi 4 and standard PC (x86_64) LibreELEC 11 platforms: https://github.com/awawa-dev/LibreELEC.tv/releases/latest
 
 You can find the add-on sources here on my LibreELEC 11 fork: https://github.com/awawa-dev/LibreELEC.tv/tree/libreelec-11.0-hyperhdr
 
