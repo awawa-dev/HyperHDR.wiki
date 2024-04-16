@@ -12,6 +12,8 @@ Usage of WS281x/sk6812 LED strip with Rpi directly (PWM mode) requires _root_ pr
 
 [How can i install HyperHDR under Libreelec?](https://github.com/awawa-dev/HyperHDR/wiki/LibreELEC)
 
+[Android screen grabber?](https://github.com/awawa-dev/HyperHDR/discussions/824)
+
 [Automatic HDR tone mapping switching for USB grabber using webos/piccap](https://github.com/awawa-dev/HyperHDR/discussions/532)
 
 [What do these HyperHDR performance statistics mean?](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#how-to-read-hyperhdr-statistics)
