@@ -66,11 +66,8 @@ We assume a 64bit Windows 10. Install the following;
 Hint: after you execute the configuration command in the build folder (for example ```cmake -DCMAKE_BUILD_TYPE=Release ..```) you should receive *.sln solution project file that can be opened in Visual Studio.
 
 ## MacOs
-First install brew manager.
-Next:
-- brew install qt@6
-- brew install cmake
-- brew install xz
+First install brew manager.  
+Next: `brew install qt@6 cmake xz pkg-config`
 
 # Compiling and installing HyperHDR
 
