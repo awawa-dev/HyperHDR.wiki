@@ -24,7 +24,7 @@ sudo apt-get install libcec-dev libp8-platform-dev libudev-dev
 
 ```
 sudo dnf -y group install "C Development Tools and Libraries" "Development Tools"
-sudo dnf -y install cmake git alsa-lib-devel fedora-packager mesa-libEGL-devel libftdi-c++-devel mesa-libGL-devel libglvnd-devel pipewire-devel qt5-qtserialport-devel qt5-qtbase-devel qt5-qtsvg-devel qt5-qtx11extras-devel openssl-devel turbojpeg-devel libusb1-devel libX11-devel libzstd-devel nasm pkg-config qt5-qttools wget xz-devel
+sudo dnf -y install cmake git alsa-lib-devel fedora-packager mesa-libEGL-devel libftdi-c++-devel mesa-libGL-devel libglvnd-devel pipewire-devel qt5-qtserialport-devel qt5-qtbase-devel qt5-qtsvg-devel qt5-qtx11extras-devel openssl-devel turbojpeg-devel libusb1-devel libX11-devel libzstd-devel pkg-config qt5-qttools wget xz-devel libayatana-appindicator-gtk3-devel
 ```
 
 ## LibreELEC 
