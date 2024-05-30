@@ -4,14 +4,14 @@
 
 ```
 sudo pacman -Syy
-sudo pacman -S base-devel qt5-base openssl cmake git nasm alsa-lib libglvnd libjpeg-turbo qt5-serialport qt5-svg qt5-x11extras wayland qt5-tools libx11 freetds libfbclient mariadb-libs postgresql-libs pipewire python mesa systemd-libs
+sudo pacman -S base-devel qt5-base openssl cmake git alsa-lib libglvnd libjpeg-turbo qt5-serialport wayland libx11 freetds libfbclient pipewire python mesa systemd-libs
 ```
 
 ## Debian/Ubuntu
 
 ```
 sudo apt-get update
-sudo apt-get install build-essential cmake git libasound2-dev libglvnd-dev libturbojpeg0-dev libqt5serialport5-dev libqt5sql5-sqlite libqt5svg5-dev libqt5x11extras5-dev libusb-1.0-0-dev pkg-config python3-minimal qtbase5-dev libx11-dev libpipewire-0.3-dev libegl-dev libgl-dev libssl-dev pkg-config liblzma-dev libsystemd-dev
+sudo apt-get install build-essential cmake git libasound2-dev libglvnd-dev libturbojpeg0-dev libqt5serialport5-dev libusb-1.0-0-dev pkg-config python3-minimal qtbase5-dev libx11-dev libpipewire-0.3-dev libegl-dev libgl-dev libssl-dev pkg-config liblzma-dev libsystemd-dev
 ```
 
 ### For Raspberry Pi CEC support
@@ -24,7 +24,7 @@ sudo apt-get install libcec-dev libp8-platform-dev libudev-dev
 
 ```
 sudo dnf -y group install "C Development Tools and Libraries" "Development Tools"
-sudo dnf -y install cmake git alsa-lib-devel fedora-packager mesa-libEGL-devel libftdi-c++-devel mesa-libGL-devel libglvnd-devel pipewire-devel qt5-qtserialport-devel qt5-qtbase-devel qt5-qtsvg-devel qt5-qtx11extras-devel openssl-devel turbojpeg-devel libusb1-devel libX11-devel libzstd-devel pkg-config qt5-qttools wget xz-devel libayatana-appindicator-gtk3-devel systemd-devel
+sudo dnf -y install cmake git alsa-lib-devel fedora-packager mesa-libEGL-devel mesa-libGL-devel libglvnd-devel pipewire-devel qt5-qtserialport-devel qt5-qtbase-devel openssl-devel turbojpeg-devel libusb1-devel libX11-devel libzstd-devel pkg-config wget xz-devel libayatana-appindicator-gtk3-devel systemd-devel
 ```
 
 ## LibreELEC 
