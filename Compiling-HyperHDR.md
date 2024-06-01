@@ -4,7 +4,7 @@
 
 ```
 sudo pacman -Syy
-sudo pacman -S base-devel qt5-base openssl cmake git alsa-lib libglvnd libjpeg-turbo qt5-serialport wayland libx11 freetds libfbclient pipewire python mesa systemd-libs
+sudo pacman -S base-devel qt5-base openssl cmake git alsa-lib libglvnd libjpeg-turbo qt5-serialport wayland libx11 freetds libfbclient mariadb-libs  postgresql-libs pipewire python mesa systemd-libs
 ```
 
 ## Debian/Ubuntu
