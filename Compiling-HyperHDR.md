@@ -1,7 +1,7 @@
 ## Available methods for building HyperHDR:
 ### 1. Native build
 ### 2. Any supported Linux build on any system using Docker
-### 3. Github Action (easiest)
+### 3. Github Action (online - easiest)
 
 ----
 
