@@ -163,7 +163,7 @@ USE_CCACHE - false|true, use ccache if available
 RESET_CACHE - false|true, reset ccache storage
 
 Example of usage:
-PLATFORM=linux DOCKER_TAG=bullseye DOCKER_IMAGE=arm-64bit-aarch64 ./build.sh
+PLATFORM=rpi DOCKER_TAG=bullseye DOCKER_IMAGE=arm-64bit-aarch64 ./build.sh
 Installers from Docker builds will be ready in the deploy folder
 ```
 
