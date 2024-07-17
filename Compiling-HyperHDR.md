@@ -13,9 +13,12 @@
 
 ```console
 sudo apt-get update
-sudo apt-get install build-essential cmake git libasound2-dev libglvnd-dev libturbojpeg0-dev libqt5serialport5-dev
-libusb-1.0-0-dev pkg-config python3-minimal qtbase5-dev libx11-dev libpipewire-0.3-dev libegl-dev libgl-dev
-libssl-dev pkg-config liblzma-dev libsystemd-dev libflatbuffers-dev flatbuffers-compiler
+
+sudo apt-get install build-essential cmake git libgtk-3-dev libayatana-appindicator3-dev
+libasound2-dev libegl-dev libflatbuffers-dev flatbuffers-compiler libftdi1-dev libgl-dev
+libglvnd-dev liblzma-dev libpipewire-0.3-dev libqt5serialport5-dev libssl-dev libx11-dev
+libsystemd-dev libturbojpeg0-dev libusb-1.0-0-dev libzstd-dev pkg-config qtbase5-dev
+wget unzip pkg-config python3
 ```
 
 For Raspberry Pi CEC support (optional)
