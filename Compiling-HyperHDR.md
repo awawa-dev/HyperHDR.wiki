@@ -1,6 +1,6 @@
 ## Available methods for building HyperHDR:
 ### 1. Native build
-### 2. Any supported Linux build on any system using Docker
+### 2. Build a HyperHDR installer for any supported Linux system on any system using Docker
 ### 3. Github Action (online - easiest)
 
 ----
@@ -134,7 +134,7 @@ PROJECT=Generic DEVICE=Generic ARCH=x86_64 ./scripts/create_addon hyperhdr
 
 ----
 
-# Any supported Linux build on any system using Docker
+# Build a HyperHDR installer for any supported Linux system on any system using Docker
 
 All you need is Docker and bash, which is available on every supported system, even on Windows where you only need to enable "Windows Subsystem for Linux". You don't need to install any packages to build HyperHDR because the script uses Docker images provided by https://github.com/awawa-dev/HyperHDR.dev.docker which contain everything you need to build the installer. Thanks to this, you can compile eg. the aarch64 HyperHDR installer for Raspberry Pi even on a PC. Run the `build.sh` script in the main directory.
 
