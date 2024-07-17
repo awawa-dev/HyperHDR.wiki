@@ -101,15 +101,14 @@ mkdir build
 cd buil
 # You might need to setup MSVC env first
 call "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvars64.bat"
+# Maintainers: to build the HyperHDR installer, install NSIS and define environment variable:  
+# set VCINSTALLDIR="C:\Program Files\Microsoft Visual Studio\2022\Community\VC"
 cmake -DPLATFORM=windows -G "Visual Studio 17 2022" -DCMAKE_BUILD_TYPE=Release ..
 cmake --build . --config Release -- -maxcpucount
 
 # Run it from the build directory
 bin/Release/hyperhdr -d
 ```
-
-**Maintainers:** to build the HyperHDR installer, install [NSIS](https://nsis.sourceforge.io/Main_Page) and define environment variable:  
-`set VCINSTALLDIR="C:\Program Files\Microsoft Visual Studio\2022\Community\VC"`
 
 ### LibreELEC 
 
