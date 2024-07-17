@@ -131,3 +131,40 @@ PC(x86_64):
 PROJECT=Generic ARCH=x86_64 DEVICE=Generic make image
 PROJECT=Generic DEVICE=Generic ARCH=x86_64 ./scripts/create_addon hyperhdr
 ```
+
+----
+
+2. Any supported Linux build on any system using Docker
+
+All you need is Docker and bash, which is available on every supported system, even on Windows where you only need to enable "Windows Subsystem for Linux". You don't need to install any packages to build HyperHDR because the script uses Docker images built by https://github.com/awawa-dev/HyperHDR.dev.docker which contain everything you need to build the installer. Thanks to this, you can, for example, compile the Arch HyperHDR installer for Raspberry Pi even on a PC. Run the `build.sh` script in the main directory.
+
+```console
+pi@ubuntu:~/hyperhdr$ ./build.sh 
+
+Required environmental options:
+PLATFORM - one of the supported targets: osx|windows|linux|rpi
+DOCKER_TAG | DOCKER_IMAGE - both are required only for linux|rpi platforms:
+   Debian => bullseye | x86_64
+   Debian => bullseye | arm-32bit-armv6l
+   Debian => bullseye | arm-64bit-aarch64
+   Debian => bookworm | x86_64
+   Debian => bookworm | arm-32bit-armv6l
+   Debian => bookworm | arm-64bit-aarch64
+   Ubuntu => jammy | x86_64
+   Ubuntu => noble | x86_64
+   Fedora => Fedora_40 | x86_64
+   ArchLinux => ArchLinux | x86_64
+
+Optional environmental options:
+BUILD_TYPE - Release|Debug, default is Release version
+BUILD_ARCHIVES - false|true, cpack will build ZIP package
+USE_STANDARD_INSTALLER_NAME - false|true, use standard Linux package naming
+USE_CCACHE - false|true, use ccache if available
+RESET_CACHE - false|true, reset ccache storage
+
+Example of usage:
+PLATFORM=linux DOCKER_TAG=bullseye DOCKER_IMAGE=arm-64bit-aarch64 ./build.sh
+Installers from Docker builds will be ready in the deploy folder
+```
+
+The `build.sh` script can also be used to natively build installers as an alternative to the method described in the previous point. Of course, then you must have all the necessary packages installed.
