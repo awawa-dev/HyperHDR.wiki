@@ -98,7 +98,7 @@ cmake --build . --target package --config Release
 git clone --recursive https://github.com/awawa-dev/HyperHDR.git hyperhdr
 cd hyperhdr
 mkdir build
-cd buil
+cd build
 # You might need to setup MSVC env first
 call "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvars64.bat"
 # Maintainers: to build the HyperHDR installer, install NSIS and define environment variable:  
