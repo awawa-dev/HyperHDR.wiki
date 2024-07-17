@@ -39,6 +39,7 @@ wget xz-devel systemd-devel unzip
 
 ```console
 sudo pacman -Syy
+
 sudo pacman -S base-devel qt5-base openssl chrpath cmake flatbuffers git alsa-lib gtk3
 libayatana-appindicator libftdi libglvnd libjpeg-turbo qt5-serialport wayland libx11
 freetds libfbclient mariadb-libs postgresql-libs pipewire python mesa dpkg xz fakeroot
