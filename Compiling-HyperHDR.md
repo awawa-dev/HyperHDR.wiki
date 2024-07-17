@@ -13,9 +13,9 @@
 
 ```console
 sudo apt-get update
-sudo apt-get install build-essential cmake git libasound2-dev libglvnd-dev libturbojpeg0-dev libqt5serialport5-dev libusb-1.0-0-dev
-pkg-config python3-minimal qtbase5-dev libx11-dev libpipewire-0.3-dev libegl-dev libgl-dev libssl-dev pkg-config liblzma-dev libsystemd-dev
-libflatbuffers-dev flatbuffers-compiler
+sudo apt-get install build-essential cmake git libasound2-dev libglvnd-dev libturbojpeg0-dev libqt5serialport5-dev
+libusb-1.0-0-dev pkg-config python3-minimal qtbase5-dev libx11-dev libpipewire-0.3-dev libegl-dev libgl-dev
+libssl-dev pkg-config liblzma-dev libsystemd-dev libflatbuffers-dev flatbuffers-compiler
 ```
 
 For Raspberry Pi CEC support (optional)
@@ -27,17 +27,22 @@ sudo apt-get install libcec-dev libp8-platform-dev libudev-dev
 
 ```console
 sudo dnf -y group install "C Development Tools and Libraries" "Development Tools"
-sudo dnf -y install cmake git alsa-lib-devel fedora-packager mesa-libEGL-devel mesa-libGL-devel libglvnd-devel pipewire-devel qt5-qtserialport-devel
-qt5-qtbase-devel openssl-devel turbojpeg-devel libusb1-devel libX11-devel libzstd-devel pkg-config wget xz-devel libayatana-appindicator-gtk3-devel
-systemd-devel flatbuffers-devel flatbuffers-compiler
+
+sudo dnf -y install cmake chrpath git alsa-lib-devel flatbuffers-devel flatbuffers-compiler
+fedora-packager mesa-libEGL-devel libftdi-c++-devel mesa-libGL-devel gtk3-devel libglvnd-devel
+libayatana-appindicator-gtk3-devel pipewire-devel qt5-qtserialport-devel qt5-qtbase-devel
+openssl-devel turbojpeg-devel libusb1-devel libX11-devel libzstd-devel pkg-config
+wget xz-devel systemd-devel unzip
 ```
 
 ### Arch Linux
 
 ```console
 sudo pacman -Syy
-sudo pacman -S base-devel qt5-base openssl cmake git alsa-lib libglvnd libjpeg-turbo qt5-serialport wayland libx11 freetds libfbclient mariadb-libs
-postgresql-libs pipewire python mesa systemd-libs flatbuffers
+sudo pacman -S base-devel qt5-base openssl chrpath cmake flatbuffers git alsa-lib gtk3
+libayatana-appindicator libftdi libglvnd libjpeg-turbo qt5-serialport wayland libx11
+freetds libfbclient mariadb-libs postgresql-libs pipewire python mesa dpkg xz fakeroot
+binutils pkgfile bash systemd-libs wget unzip
 ```
 
 ### Windows
