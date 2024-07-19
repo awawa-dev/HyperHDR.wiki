@@ -25,18 +25,18 @@ Use -D prefix when configuring the build.
   * ENABLE_V4L2 = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the V4L2 USB grabber support (Linux)
 
 * SOUND CAPTURING
-  * ENABLE_SOUNDCAPLINUX = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$
-  * ENABLE_SOUNDCAPMACOS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$
-  * ENABLE_SOUNDCAPWINDOWS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$
+  * ENABLE_SOUNDCAPLINUX = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the ALSA sound grabber (Linux)
+  * ENABLE_SOUNDCAPMACOS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the sound grabber (macOS)
+  * ENABLE_SOUNDCAPWINDOWS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the sound grabber (Windows)
 
 * SERVICE SUPPORT
-  * ENABLE_BONJOUR = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$
-  * ENABLE_CEC = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$
-  * ENABLE_MQTT = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$
-  * ENABLE_POWER_MANAGEMENT = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$
-  * ENABLE_PROTOBUF = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$
-  * ENABLE_SYSTRAY = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$
-  * ENABLE_XZ = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$
+  * ENABLE_BONJOUR = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables mDNS (do not disable unless required)
+  * ENABLE_CEC = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the HDMI-CEC support (Linux)
+  * ENABLE_MQTT = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the MQTT support
+  * ENABLE_POWER_MANAGEMENT = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables sleep/wake up OS events support
+  * ENABLE_PROTOBUF = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables Proto-Buffer server
+  * ENABLE_SYSTRAY = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the systray-widget
+  * ENABLE_XZ = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables XZ support for LUT downloading
 
 * BUILD FEATURES
   * USE_SHARED_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$
