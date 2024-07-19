@@ -41,8 +41,8 @@ Use -D prefix when configuring the build.
 * BUILD FEATURES
   * USE_SHARED_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, if disabled, build the application as monolithic
   * USE_EMBEDDED_WEB_RESOURCES = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, if disabled, embed web content into the application
-  * USE_PRECOMPILED_HEADERS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, use per-compiled headers
-  * USE_CCACHE_CACHING = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enable CCache support if present
+  * USE_PRECOMPILED_HEADERS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, use compiled headers when building
+  * USE_CCACHE_CACHING = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enable CCache support if available
   * USE_SYSTEM_MQTT_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, prefer system qMQTT libs
   * USE_SYSTEM_FLATBUFFERS_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, prefer system Flatbuffers libs
   * USE_STATIC_QT_PLUGINS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, embed static QT-plugins into the application
