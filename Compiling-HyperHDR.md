@@ -17,12 +17,12 @@ Use -D prefix when configuring the build.
   * ENABLE_MAC_SYSTEM = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$ , enables the macOS software grabber (macOS)
   * ENABLE_PIPEWIRE = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$ , enables the Pipewire software grabber (Linux)
   * ENABLE_PIPEWIRE_EGL = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$ , enables EGL for the Pipewire grabber (Linux)
-  * ENABLE_X11 = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$ , enables X11 software grabber (Linux)
+  * ENABLE_X11 = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$ , enables the X11 software grabber (Linux)
 
 * HARDWARE GRABBERS
-  * ENABLE_AVF = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$
-  * ENABLE_MF = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$
-  * ENABLE_V4L2 = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$
+  * ENABLE_AVF = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the AVF USB grabber support (macOS)
+  * ENABLE_MF = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the MediaFoundation USB grabber support (Windows)
+  * ENABLE_V4L2 = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the V4L2 USB grabber support (Linux)
 
 * SOUND CAPTURING
   * ENABLE_SOUNDCAPLINUX = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$
