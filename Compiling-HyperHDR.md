@@ -4,8 +4,8 @@
 ### 3. [Github Action (online - easiest)](https://github.com/awawa-dev/HyperHDR/wiki/Compiling-HyperHDR#github-action-online---easiest)
 
 
-## Available CMake HyperHDR configuration option
-Use -D prefix while configuring the build.
+## Available CMake HyperHDR configuration option:
+Use -D prefix when configuring the build.
 
 * LED DEVICES  
   * ENABLE_SPIDEV = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$
