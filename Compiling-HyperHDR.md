@@ -4,7 +4,7 @@
 ### 3. [Github Action (online - easiest)](https://github.com/awawa-dev/HyperHDR/wiki/Compiling-HyperHDR#github-action-online---easiest)
 
 
-## Available CMake HyperHDR configuration option:
+## Available CMake HyperHDR configuration options:
 Use -D prefix when configuring the build.
 
 * LED DEVICES  
