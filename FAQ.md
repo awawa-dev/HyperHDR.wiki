@@ -1,12 +1,10 @@
-Use linux 'top' command with per core view (press 1) or preferable 'htop'. On Rpi 2/3/4 max limit is 400% (4 cores per 100%). **The problem will occure when one of the core's usage is close to the 100% limit, not when overall usage is for example between 200-300% where each core if far from the individual limit.**
-
 Check the performance statistics that are updated every minute in System➔Log page. 
 
 Thanks to our colleague @mjoshd there is a HyperHDR integration plugin for Home Assistant. Check the details on the website of the project [https://github.com/mjoshd/hyperhdr-ha](https://github.com/mjoshd/hyperhdr-ha) Also you can test a HA plugin to install HyperHDR [link](https://github.com/ihrapsa/hassio-addons) (thanks @ihrapsa)   
 
 We do not support driving WS281x and especially SK6812 LED strips directly from the Raspberry Pi although it's theoretically possible: [link](https://github.com/awawa-dev/HyperHDR/discussions/111). If you made it and it works, fine, but most of our users weren't so lucky. You should use external ESP8266/ESP32 (preferable with CH340G or CP2104 onboard) or better Pico/rp2040 with built-in or external 3.3V to 5V voltage level shifter.
 
-Usage of WS281x/sk6812 LED strip with Rpi directly (PWM mode) requires _root_ privileges. Otherwise you may get _'Error message: mmap() failed'_ ([read more](https://github.com/awawa-dev/HyperHDR/issues/52)) :warning: **The PWM method does not work on Raspberry Pi 5 due to significant hardware changes!**
+Usage of WS281x/sk6812 LED strip with Rpi directly (PWM mode) requires _root_ privileges. Otherwise you may get _'Error message: mmap() failed'_ ([read more](https://github.com/awawa-dev/HyperHDR/issues/52)) :warning: **The PWM method does not work on Raspberry Pi 5 due to significant hardware board changes!**
 
 [Example of Docker installation](https://github.com/awawa-dev/HyperHDR/discussions/594#discussioncomment-6397109)
 
