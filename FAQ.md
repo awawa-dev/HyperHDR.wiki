@@ -4,7 +4,7 @@ Thanks to our colleague @mjoshd there is a HyperHDR integration plugin for Home 
 
 We do not support driving WS281x and especially SK6812 LED strips directly from the Raspberry Pi although it's theoretically possible: [link](https://github.com/awawa-dev/HyperHDR/discussions/111). If you made it and it works, fine, but most of our users weren't so lucky. You should use external ESP8266/ESP32 (preferable with CH340G or CP2104 onboard) or better Pico/rp2040 with built-in or external 3.3V to 5V voltage level shifter.
 
-Usage of WS281x/sk6812 LED strip with Rpi directly (PWM mode) requires _root_ privileges. Otherwise you may get _'Error message: mmap() failed'_ ([read more](https://github.com/awawa-dev/HyperHDR/issues/52)) :warning: **The PWM method does not work on Raspberry Pi 5 due to significant hardware board changes!**
+Usage of WS281x/sk6812 LED strip with Rpi directly (PWM mode) requires _root_ privileges. Otherwise you may get _'Error message: mmap() failed'_ ([read more](https://github.com/awawa-dev/HyperHDR/issues/52)) :warning: **The PWM method does not work on Raspberry Pi 5 due to significant hardware board changes!** ([read more](https://github.com/jgarff/rpi_ws281x/issues/528))
 
 [Example of Docker installation](https://github.com/awawa-dev/HyperHDR/discussions/594#discussioncomment-6397109)
 
