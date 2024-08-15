@@ -6,6 +6,8 @@ We do not support driving WS281x and especially SK6812 LED strips directly from 
 
 Usage of WS281x/sk6812 LED strip with Rpi directly (PWM mode) requires _root_ privileges. Otherwise you may get _'Error message: mmap() failed'_ ([read more](https://github.com/awawa-dev/HyperHDR/issues/52)) :warning: **The PWM method does not work on Raspberry Pi 5 due to significant hardware board changes!** ([read more](https://github.com/jgarff/rpi_ws281x/issues/528))
 
+[Incorrect colors using HyperHDR DirectX 11 grabber? `Disable automatic manage color for apps`](https://github.com/awawa-dev/HyperHDR/discussions/924)
+
 [Example of Docker installation](https://github.com/awawa-dev/HyperHDR/discussions/594#discussioncomment-6397109)
 
 [How can i install HyperHDR under Libreelec?](https://github.com/awawa-dev/HyperHDR/wiki/LibreELEC)
