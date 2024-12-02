@@ -9,7 +9,7 @@
     - [macOS](https://github.com/awawa-dev/HyperHDR/wiki/Installation#MacOS)    
 - Configurations
     - [Quick start](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start)
-    - [The USB grabber/flatbuffers calibration :new:](https://github.com/awawa-dev/HyperHDR/wiki/lut-calibration)
+    - [USB grabber/flatbuffers calibration :new:](https://github.com/awawa-dev/HyperHDR/wiki/lut-calibration)
     - [P010 HDR high quality video format :new:](https://github.com/awawa-dev/HyperHDR/wiki/p010)
     - [Automatic tone mapping :new:](https://github.com/awawa-dev/HyperHDR/wiki/p010)
     - [Detailed Philips Hue v2 configuration](https://github.com/awawa-dev/HyperHDR/wiki/Philips-Hue-v2)
