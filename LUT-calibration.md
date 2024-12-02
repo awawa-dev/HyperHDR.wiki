@@ -7,5 +7,6 @@ Remember the following assumptions:
 - recommended resolution (it does not affect the load during calibration) is 1920x1080. So if you have the "Quarter of frame mode" function enabled in the grabber, you must disable it for the calibration time.
 
 # preparation
-download the HDR calibration file [calibration_HDR_yuv420_limited_range.mp4](https://github.com/awawa-dev/awawa-dev.github.io/blob/master/calibration/calibration_HDR_yuv420_limited_range.mp4) from this directory: https://github.com/awawa-dev/awawa-dev.github.io/tree/master/calibration
-If for some reason you want to calibrate SDR (e.g. on webos) then use: [calibration_SDR_yuv420_limited_range.mp4](https://github.com/awawa-dev/awawa-dev.github.io/blob/master/calibration/calibration_SDR_yuv420_limited_range.mp4).
+Download the HDR calibration file [calibration_HDR_yuv420_limited_range.mp4](https://github.com/awawa-dev/awawa-dev.github.io/blob/master/calibration/calibration_HDR_yuv420_limited_range.mp4). If for some reason you want to calibrate SDR (e.g. on webos) then use: [calibration_SDR_yuv420_limited_range.mp4](https://github.com/awawa-dev/awawa-dev.github.io/blob/master/calibration/calibration_SDR_yuv420_limited_range.mp4).
+
+If you want to calibrate for webOS, it is recommended to either not enable LCH color correction or upload a piccap to your computer and use it as a calibration instance, and then upload the finished LUT to webOS. Unlike the previous version, the current calibration process heavily loads **all* CPU cores.
