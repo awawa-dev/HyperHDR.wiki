@@ -14,3 +14,5 @@ Later after the calibration process is complete you can test & play this HDR fil
 If you want to calibrate LUT for webOS, it is recommended to either not enable LCH color correction or redirect a piccap stream to your computer and use it as a calibration instance, and then upload the finished LUT to webOS. Unlike the previous version, the current calibration process heavily loads **all** CPU cores.
 
 # HyperHDR procedure
+![1](https://github.com/user-attachments/assets/0c079699-1f93-4882-960c-194de6cd4da0)
+
