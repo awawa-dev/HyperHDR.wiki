@@ -9,4 +9,6 @@ Remember the following assumptions:
 # Preparation
 Download the HDR calibration file [calibration_HDR_yuv420_limited_range.mp4](https://github.com/awawa-dev/awawa-dev.github.io/blob/master/calibration/calibration_HDR_yuv420_limited_range.mp4). If for some reason you want to calibrate SDR (e.g. for webOS) then use: [calibration_SDR_yuv420_limited_range.mp4](https://github.com/awawa-dev/awawa-dev.github.io/blob/master/calibration/calibration_SDR_yuv420_limited_range.mp4).
 
-If you want to calibrate for webOS, it is recommended to either not enable LCH color correction or upload a piccap to your computer and use it as a calibration instance, and then upload the finished LUT to webOS. Unlike the previous version, the current calibration process heavily loads **all** CPU cores.
+If you want to calibrate for webOS, it is recommended to either not enable LCH color correction or redirect a piccap stream to your computer and use it as a calibration instance, and then upload the finished LUT to webOS. Unlike the previous version, the current calibration process heavily loads **all** CPU cores.
+
+# HyperHDR procedure
