@@ -12,6 +12,7 @@
     - [USB grabber/flatbuffers calibration :new:](https://github.com/awawa-dev/HyperHDR/wiki/lut-calibration)
     - [P010 HDR high quality video format :new:](https://github.com/awawa-dev/HyperHDR/wiki/p010)
     - [Automatic tone mapping :new:](https://github.com/awawa-dev/HyperHDR/wiki/p010)
+    - [Software grabber (Windows) :new:](https://github.com/awawa-dev/HyperHDR/wiki/directx11)
     - [Detailed Philips Hue v2 configuration](https://github.com/awawa-dev/HyperHDR/wiki/Philips-Hue-v2)
     - [HyperSerialEsp8266/ESP32 and HyperSerialPico](https://github.com/awawa-dev/HyperHDR/wiki/HyperSerial)
 - [Compiling HyperHDR](https://github.com/awawa-dev/HyperHDR/wiki/Compiling-HyperHDR)
