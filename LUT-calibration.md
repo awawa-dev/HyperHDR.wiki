@@ -5,3 +5,7 @@ HyperHDR v21 was also the first to introduce the NV12 format to flatbuffers. And
 Remember the following assumptions:
 - calibration only supports YUV/NV12/MJPEG/P010 formats
 - recommended resolution (it does not affect the load during calibration) is 1920x1080. So if you have the "Quarter of frame mode" function enabled in the grabber, you must disable it for the calibration time.
+
+# preparation
+download the HDR calibration file [calibration_HDR_yuv420_limited_range.mp4](https://github.com/awawa-dev/awawa-dev.github.io/blob/master/calibration/calibration_HDR_yuv420_limited_range.mp4) from this directory: https://github.com/awawa-dev/awawa-dev.github.io/tree/master/calibration
+If for some reason you want to calibrate SDR (e.g. on webos) then use: [calibration_SDR_yuv420_limited_range.mp4](https://github.com/awawa-dev/awawa-dev.github.io/blob/master/calibration/calibration_SDR_yuv420_limited_range.mp4).
