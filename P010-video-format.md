@@ -9,3 +9,7 @@ The P010 format is natively supported by Windows, but not by macOS and Linux... 
 
 Without my patch P010 will be not recognized in `dmesg` logs:
 ![5](https://github.com/user-attachments/assets/786cca0a-b4bf-4a43-a169-ced0450ed2a1)
+
+> [!WARNING]
+> - P010 format requires to perform simply LUT calibration: [here](https://github.com/awawa-dev/HyperHDR/wiki/lut-calibration). The default LUT won't work for P010 video format
+> - If you don't see P010 and other supposedly supported high-resolution modes, check your USB-C cables
