@@ -12,5 +12,5 @@ Without my patch P010 will be not recognized in `dmesg` logs:
 
 > [!WARNING]
 > - P010 format requires to perform simply LUT calibration: [here](https://github.com/awawa-dev/HyperHDR/wiki/lut-calibration). The default LUT won't work for P010 video format
-> - It is highly recommended to enable "Quarter of frame mode" in the grabber settings after calibration.
+> - It is highly recommended to enable `Quarter of frame mode` in the grabber settings after calibration.
 > - If you don't see P010 and other supposedly supported high-resolution modes, check your grabber USB-C cable
