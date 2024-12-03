@@ -14,3 +14,10 @@ Without my patch P010 will be not recognized in `dmesg` logs:
 > - P010 format requires to perform simply LUT calibration: [here](https://github.com/awawa-dev/HyperHDR/wiki/lut-calibration). The default LUT won't work for P010 video format
 > - It is highly recommended to enable `Quarter of frame mode` in the grabber settings after calibration
 > - If you don't see P010 and other supposedly supported high-resolution modes, check your grabber USB-C cable
+
+Remember that in case of a patched OS SD image for Raspberry Pi, P010 patch will be overwritten if you upgrade Kernel. But there is a workaround that will freeze Kernel on the current version if you upgrade the rest of the system:
+
+```
+sudo apt-mark hold libraspberrypi-bin libraspberrypi-dev libraspberrypi-doc libraspberrypi0
+sudo apt-mark hold raspberrypi-bootloader raspberrypi-kernel raspberrypi-kernel-headers
+```
