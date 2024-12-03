@@ -19,7 +19,7 @@ Open the calibration page
 
 ![1](https://github.com/user-attachments/assets/0c079699-1f93-4882-960c-194de6cd4da0)
 
-You can enable LCH color correction, which can significantly improve results, but also causes a significant load on the processor. On the other hand, calibration is only done once, but make sure the processor has adequate cooling. Do not enable LCH correction for P010 video format, as it does not need it at all.
+You can enable `LCH color correction`, which can significantly improve results, but also causes a significant load on the processor. On the other hand, calibration is only done once, but make sure the processor has adequate cooling. Do not enable LCH correction for P010 video format, as it does not need it at all.
 
 Open the video base and start playing the test file on your player. You should see dots like in the picture. Then start the calibration. You have to do it rather quickly, because the calibration file is 90 seconds long and the calibration needs about 20 continuous seconds from anywhere in the video. Make sure there is no player interface in the live preview, e.g. progress bar or "Now playing" texts etc.
 
