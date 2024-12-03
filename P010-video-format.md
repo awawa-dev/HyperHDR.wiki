@@ -4,7 +4,8 @@ How does this affect the quality compared to typical grabbers? Since we usually 
 
 The P010 format is natively supported by Windows, but not by macOS and Linux... although in the case of Linux I myself added its support via a patch for the UVC module in the kernel. Thanks to this, Raspberry Pi users can also enjoy it. It can also be used for other platforms and Linux distributions. Patch source (MIT license) is here: [p010.patch](https://github.com/awawa-dev/P010_for_V4L2/blob/master/p010.patch)
 
-Of course, for Raspberry Pi users we have prepared a ready image that already contains the mentioned P010 patch, so they do not have to compile the Kernel themselves. The ready patched Raspberry Pi OS aarch64 SD image is in the HyperHDR 21 release section.
+> [!NOTE]
+> Of course, for Raspberry Pi users we have prepared a ready image that already contains the mentioned P010 patch, so they do not have to compile the Kernel themselves. The ready patched Raspberry Pi OS aarch64 SD image is in the HyperHDR 21 release section.
 
 Without my patch P010 will be not recognized in `dmesg` logs:
 ![5](https://github.com/user-attachments/assets/786cca0a-b4bf-4a43-a169-ced0450ed2a1)
