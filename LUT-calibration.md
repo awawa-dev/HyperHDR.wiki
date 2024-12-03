@@ -23,6 +23,8 @@ You can enable LCH color correction, which can significantly improve results, bu
 
 Open the video base and start playing the test file on your player. You should see dots like in the picture. Then start the calibration. You have to do it rather quickly, because the calibration file is 90 seconds long and the calibration needs about 20 continuous seconds from anywhere in the video.
 
+For HDR video test file make sure that the video has triggered HDR mode on your TV. Otherwise something is wrong with the video player.
+
 ![2](https://github.com/user-attachments/assets/a0ffe9f2-954b-4571-88cd-0a8dc15e3c2e)
 
 After a few seconds, you should see confirmation that calibration is working correctly and HyperHDR has recognized the first calibration frames.
