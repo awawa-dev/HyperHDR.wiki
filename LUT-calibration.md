@@ -14,7 +14,22 @@ Later after the calibration process is complete you can test & play this HDR fil
 If you want to calibrate LUT for webOS, it is recommended to either not enable LCH color correction or redirect a piccap stream to your computer and use it as a calibration instance, and then upload the finished LUT to webOS. Unlike the previous version, the current calibration process heavily loads **all** CPU cores.
 
 # HyperHDR procedure
+
+Open the calibration page
+
 ![1](https://github.com/user-attachments/assets/0c079699-1f93-4882-960c-194de6cd4da0)
+
+You can enable LCH color correction, which can significantly improve results, but also causes a significant load on the processor. On the other hand, calibration is only done once, but make sure the processor has adequate cooling. Do not enable LCH correction for P010 video format, as it does not need it at all.
+
+Open the video base and start playing the test file on your player. You should see dots like in the picture. Then start the calibration. You have to do it rather quickly, because the calibration file is 90 seconds long and the calibration needs about 20 continuous seconds from anywhere in the video.
+
 ![2](https://github.com/user-attachments/assets/a0ffe9f2-954b-4571-88cd-0a8dc15e3c2e)
+
+After a few seconds, you should see confirmation that calibration is working correctly and HyperHDR has recognized the first calibration frames.
+
 ![3](https://github.com/user-attachments/assets/a3d72761-118b-4334-89a9-a2d2b25d3635)
+
+And after a few minutes it's ready. That's it. You can see detailed calibrated colors in the logs right after calibration.
+
+![4](https://github.com/user-attachments/assets/b7f333c6-280b-46d2-b124-719ae2fb86fb)
 
