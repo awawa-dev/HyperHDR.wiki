@@ -3,7 +3,7 @@ HyperHDR v21 introduced the feature of automatically enabling/disabling tone map
 # Preparations
 
 - Currently, the automatic tone mapping function only supports YUV/NV12/P010 codecs. It is possible that this list will be expanded in the future.
-- The `quarter of frame mode` option must be enabled in the grabber settings. This also limits the processor load, because the entire video frame is analyzed.
+- The `Quarter of frame mode` option must be enabled in the grabber settings. This also limits the processor load, because the entire video frame is analyzed.
 
 # HyperHDR configuration
 
