@@ -13,7 +13,8 @@ If the tone mapping off appears in unwanted circumstances when HDR material is p
 
 <img src="https://github.com/user-attachments/assets/83368cc4-4021-41d3-91f9-d55c8c5de2f9" width="90%" /><br/>  
   
-  
+# Diagnostic
+
 Here's an example of a very bright SDR signal (that replaced a previous HDR video) causing tone mapping to be disabled:
   
 <img src="https://github.com/user-attachments/assets/e3ccbd42-ab3c-4df4-9d54-0b6a39adcf6b" width="1062px" />
