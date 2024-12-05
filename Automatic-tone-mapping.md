@@ -7,6 +7,8 @@ HyperHDR v21 introduced the feature of automatically enabling/disabling tone map
 
 # HyperHDR configuration
 
+Select the "Image Processing" tab and scroll the page down.
+
 In the configuration panel you can activate the automatic tone mapping function and also define the sensitivity thresholds for brightness (Y) and two components defining color (U, V) in range 0-255. The screenshot shows the default settings that should work for most grabbers. If you are using this feature only for movies, you can even try lowering the brightness threshold to 155. Setting the threshold too high can cause unwanted tone mapping in dark SDR scenes.
 
 If the tone mapping off appears in unwanted circumstances when HDR material is played, it may mean that one of the thresholds is set too low. If this happens, open the HyperHDR logs and you will find there the value that exceeded one of the thresholds and based on it you can correct the configuration.
