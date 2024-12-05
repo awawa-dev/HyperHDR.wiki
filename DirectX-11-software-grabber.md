@@ -10,7 +10,7 @@ The DirectX grabber's performance is very good and allows you to save buying a U
 
 # Configuration
 
-Open the `Video Capture` tab and scroll down the page. Now if you want, you can select a video device from the list or enable multi-screen capture. Once you have finished configuring DirectX Grabber and saved it, set "enable system capture" and save the changes again.
+Open the `Video capturing` tab and scroll down the page. Now if you want, you can select a video device from the list or enable multi-screen capture. Once you have finished configuring DirectX Grabber and saved it, set `enable system capture` and save the changes again.
 
 <img src="https://github.com/user-attachments/assets/1fb456d7-0161-4a64-a07b-430154c15299" width="600px" />
 <br/>
