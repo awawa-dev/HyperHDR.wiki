@@ -12,3 +12,7 @@ In the configuration panel you can activate the automatic tone mapping function 
 If the tone mapping off appears in unwanted circumstances when HDR material is played, it may mean that one of the thresholds is set too low. If this happens, open the HyperHDR logs and you will find there the value that exceeded one of the thresholds and based on it you can correct the configuration.
 
 <img src="https://github.com/user-attachments/assets/83368cc4-4021-41d3-91f9-d55c8c5de2f9" width="90%" />
+
+Here's an example of a very bright SDR signal (that replaced a previous HDR video) causing tone mapping to be disabled:
+
+<img src="https://github.com/user-attachments/assets/e3ccbd42-ab3c-4df4-9d54-0b6a39adcf6b" width="1062px" />
