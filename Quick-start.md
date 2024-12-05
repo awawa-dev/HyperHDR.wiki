@@ -13,6 +13,12 @@ In the tutorial, I will configure two instances of light sources: a classic LED 
 9. [How to read HyperHDR statistics](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#how-to-read-hyperhdr-statistics)
 10. [JsonAPI for remotely controlling HyperHDR](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#remotely-controlling-hyperhdr-jsonapi)
 11. [Configuring and testing audio effects](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#configuring-and-enabling-sound-visualization-effects)
+12. [USB grabber/flatbuffers calibration :new:](https://github.com/awawa-dev/HyperHDR/wiki/lut-calibration)
+13. [P010 HDR high quality video format :new:](https://github.com/awawa-dev/HyperHDR/wiki/p010-video-format)
+14. [Automatic tone mapping :new:](https://github.com/awawa-dev/HyperHDR/wiki/Automatic-tone-mapping)
+15. [Software grabber (Windows) :new:](https://github.com/awawa-dev/HyperHDR/wiki/DirectX-11-software-grabber)
+16. [Detailed Philips Hue v2 configuration](https://github.com/awawa-dev/HyperHDR/wiki/Philips-Hue-v2)
+
 
   
 ## Performance pro-tips:
