@@ -9,3 +9,7 @@ HyperHDR v21 brings another solution that may interest gamers equipped with mult
 The DirectX grabber's performance is very good and allows you to save buying a USB grabber and HDMI splitter: everything is done in software. There is one case you need to remember though: it will not capture copy-protected streams such as commercial streaming services.
 
 # Configuration
+
+Open the `Video Capture` tab and scroll down the page. Now if you want, you can select a video device from the list or enable multi-screen capture. Once you have finished configuring DirectX Grabber and saved it, set "enable system capture" and save the changes again.
+
+![obraz](https://github.com/user-attachments/assets/ec822b27-6a7f-4858-9439-e94516f968cc)
