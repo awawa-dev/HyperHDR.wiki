@@ -18,3 +18,7 @@ If the tone mapping off appears in unwanted circumstances when HDR material is p
 Here's an example of a very bright SDR signal (that replaced a previous HDR video) causing tone mapping to be disabled:
   
 <img src="https://github.com/user-attachments/assets/e3ccbd42-ab3c-4df4-9d54-0b6a39adcf6b" width="1062px" />
+
+Later the HDR signal appears again and since it did not cause the thresholds to be exceeded for 30 seconds, tone mapping was automatically enabled.
+
+<img src="https://github.com/user-attachments/assets/892fd0dc-d3ff-4900-97aa-7682a20d82ee" width="1062px" />
