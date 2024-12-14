@@ -17,7 +17,8 @@ In the tutorial, I will configure two instances of light sources: a classic LED 
 13. [P010 HDR high quality video format :new:](https://github.com/awawa-dev/HyperHDR/wiki/p010-video-format)
 14. [Automatic tone mapping :new:](https://github.com/awawa-dev/HyperHDR/wiki/Automatic-tone-mapping)
 15. [Software grabber (Windows) :new:](https://github.com/awawa-dev/HyperHDR/wiki/DirectX-11-software-grabber)
-16. [Detailed Philips Hue v2 configuration](https://github.com/awawa-dev/HyperHDR/wiki/Philips-Hue-v2)
+16. [Home assistant lights (eg. ZigBee) :new:](https://github.com/awawa-dev/HyperHDR/wiki/Home-assistant-lights)
+17. [Detailed Philips Hue v2 configuration](https://github.com/awawa-dev/HyperHDR/wiki/Philips-Hue-v2)
 
 
   
