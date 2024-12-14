@@ -15,7 +15,7 @@ Open HyperHDR and go to LED Hardware. Select "Home Assistant" from the tab and t
 
 <a href="https://github.com/user-attachments/assets/c2f858ad-6e48-4d08-a7de-349da2aef431"><img src="https://github.com/user-attachments/assets/c2f858ad-6e48-4d08-a7de-349da2aef431" width="80%" /></a><br/>
 
-By clicking the `Select Home Assistant` button you can see the list of instances that HyperHDR has found and choose the one you are interested in. Then below you need to enter the `Long Lived Access Token` that you created earlier in Home Assistant.
+By clicking the `Select Home Assistant` button you can see the list of instances that HyperHDR has found and choose the one you are interested in. Then below you need to enter the `Long Lived Access Token` that you created earlier in Home Assistant. When finished click the `Continue` button.
 
 <a href="https://github.com/user-attachments/assets/3e262c10-ebd9-4329-81a4-71c9893c968f"><img src="https://github.com/user-attachments/assets/3e262c10-ebd9-4329-81a4-71c9893c968f" width="80%" /></a><br/>
 
