@@ -1,7 +1,7 @@
 ## Home Assistant configuration
 I assume you've already configured your lights in Home Assistant. The photo below shows Philips Hue lights connected via a ZigBee adapter.
 
-<img src="https://github.com/user-attachments/assets/53de8fa8-67dd-4989-bc8e-784697b09650" width="80%" /><br/>
+<a href="https://github.com/user-attachments/assets/53de8fa8-67dd-4989-bc8e-784697b09650"><img src="https://github.com/user-attachments/assets/53de8fa8-67dd-4989-bc8e-784697b09650" width="80%" /></a><br/>
 
 If the lights work properly in Home Assistant, you need to create one more thing necessary to support them in HyperHDR: `Long Lived Access Token`.
 You will find the required option in the Home Assistant user security settings as in the screenshot below.
