@@ -23,3 +23,12 @@ On the next page HyperHDR will display all the supported lights it found in the 
 
 <a href="https://github.com/user-attachments/assets/688d20cb-5609-4067-ab07-884563be8e42"><img src="https://github.com/user-attachments/assets/688d20cb-5609-4067-ab07-884563be8e42" width="80%" /></a><br/>
 
+Congratulations! That's all. In the options you can also:
+
+- choose between the RGB or HSL model. Each of them behaves slightly differently and it also depends on the lamp model how/whether it supports it or not
+
+- set `transition time` which will provide smoother color transitions at the expense of delay
+
+- by default `brightness` is dynamic and depends on the brightness of the selected color. However, you can change it and force it to be fixed
+
+- if you want HyperHDR to restore to the original state it found at startup when turned off, check the option: restore default state
