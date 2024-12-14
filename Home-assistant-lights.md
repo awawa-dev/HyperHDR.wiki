@@ -31,4 +31,4 @@ Congratulations! That's all. In the options you can also:
 
 - by default `brightness` is dynamic and depends on the brightness of the selected color. However, you can change it and force it to be fixed
 
-- if you want HyperHDR to restore to the original state it found at startup when turned off, check the option: restore default state
+- if you want HyperHDR to restore to the original state it found at startup when turned off, check the option: `restore lights' original state when disabled`
