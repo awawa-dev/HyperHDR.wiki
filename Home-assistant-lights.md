@@ -19,4 +19,7 @@ By clicking the `Select Home Assistant` button you can see the list of instances
 
 <a href="https://github.com/user-attachments/assets/3e262c10-ebd9-4329-81a4-71c9893c968f"><img src="https://github.com/user-attachments/assets/3e262c10-ebd9-4329-81a4-71c9893c968f" width="80%" /></a><br/>
 
+On the next page HyperHDR will display all the supported lights it found in the Home Assistant instance. Now you can assign them a default position to the screen and intuit each of them (it will be turned off and on) so you can see which lamp you are configuring. You can always fix this configuration later in the LED layout editor. When you are done, save your changes.
+
+<a href="https://github.com/user-attachments/assets/688d20cb-5609-4067-ab07-884563be8e42"><img src="https://github.com/user-attachments/assets/688d20cb-5609-4067-ab07-884563be8e42" width="80%" /></a><br/>
 
