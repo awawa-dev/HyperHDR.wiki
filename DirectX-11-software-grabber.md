@@ -23,10 +23,6 @@ The example below shows an active multi-monitor configuration where the displays
 <br/>
 <a href="https://github.com/user-attachments/assets/a65ac9c3-fd7b-4c28-9e38-873a27e52d62"><img src="https://github.com/user-attachments/assets/a65ac9c3-fd7b-4c28-9e38-873a27e52d62" width="600px" /></a>
 
-awawa-dev
-Owner
-[awawa-dev](https://github.com/awawa-dev) commented [Dec 26, 2024](https://github.com/awawa-dev/HyperHDR/pull/1023#issue-2759913755)
-
 Just increase re-order mode till you get correct order for multi-display mode in the video live preview
 
 <a href="https://github.com/user-attachments/assets/b0544064-b83b-4ce5-9cf8-ae26db4b51e3"><img src="https://github.com/user-attachments/assets/b0544064-b83b-4ce5-9cf8-ae26db4b51e3" width="600px" /></a>
