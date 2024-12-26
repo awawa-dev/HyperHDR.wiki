@@ -12,7 +12,7 @@ The DirectX grabber's performance is very good and allows you to save buying a U
 
 Open the `Video capturing` tab and scroll down the page. Now if you want, you can select a video device from the list or enable multi-screen capture. Once you have finished configuring DirectX Grabber and saved it, set `enable system capture` and save the changes again.
 
-<img src="https://github.com/user-attachments/assets/c8ceb80c-d90a-4c53-91df-7b50a072a396" width="600px" />
+<a href="https://github.com/user-attachments/assets/c8ceb80c-d90a-4c53-91df-7b50a072a396"><img src="https://github.com/user-attachments/assets/c8ceb80c-d90a-4c53-91df-7b50a072a396" width="600px" /></a>
 
 <br/>
 <br/>
@@ -21,4 +21,4 @@ Now you can open the video live preview window and verify if everything is OK.
 The example below shows an active multi-monitor configuration where the displays have different parameters.
   
 <br/>
-<img src="https://github.com/user-attachments/assets/a65ac9c3-fd7b-4c28-9e38-873a27e52d62" width="600px" />
+<a href="https://github.com/user-attachments/assets/a65ac9c3-fd7b-4c28-9e38-873a27e52d62"><img src="https://github.com/user-attachments/assets/a65ac9c3-fd7b-4c28-9e38-873a27e52d62" width="600px" /></a>
