@@ -72,4 +72,4 @@ npm start
 
 If this works, you can create a Zigbee service using this instruction: https://www.zigbee2mqtt.io/guide/installation/01_linux.html#optional-running-as-a-daemon-with-systemctl
 
-Then you can start adding lamps using e.g. the `Touchlink` function via the Zigbee2MQTT web interface at port 8080.
+Then you can start adding lamps using e.g. the `Touchlink` function via the Zigbee2MQTT web interface at port 8080. You must put the lamps really close (<10cm) to the USB Zigbee stick. Otherwise `Touchlink` won't find them.
