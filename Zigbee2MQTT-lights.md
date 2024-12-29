@@ -3,7 +3,7 @@
 Start HyperHDR, select the Adalight LED driver but do not save changes and expand the output port list.  
 You should find your Zigbee coordinator. Note the path, in this example it is `/dev/ttyACM0`:
 
-<a href=""><img src="https://github.com/user-attachments/assets/31f4e494-68dd-4b2b-9c0d-73ba0865b32d" width="80%"/></a>
+<a href="https://github.com/user-attachments/assets/31f4e494-68dd-4b2b-9c0d-73ba0865b32d"><img src="https://github.com/user-attachments/assets/31f4e494-68dd-4b2b-9c0d-73ba0865b32d" width="80%"/></a>
 
 Install necessary components:
 ```
@@ -81,4 +81,10 @@ Go to the Advanced tab and open the `Network Services` tab. Configure the MQTT s
 
 After saving the MQTT settings, check the HyperHDR logs. It should have a status of: connected, just like in the screenshot
 
-<a href=""><img src="https://github.com/user-attachments/assets/69953fec-201c-468a-80f3-fb1aeb7a0a96" width="80%"/></a>
+<a href="https://github.com/user-attachments/assets/69953fec-201c-468a-80f3-fb1aeb7a0a96"><img src="https://github.com/user-attachments/assets/69953fec-201c-468a-80f3-fb1aeb7a0a96" width="80%"/></a>
+
+Open the "LED hardware" tab. There, select the Zigbee2MQTT driver and run the wizard. HyperHDR should find the lamps you previously configured in Zigbee2MQTT.
+
+<a href="https://github.com/user-attachments/assets/2d3c7619-f020-4c7a-bca4-ba49225d1227"><img src="https://github.com/user-attachments/assets/2d3c7619-f020-4c7a-bca4-ba49225d1227" width="80%"/></a>
+
+Now select an area on the TV for each lamp. You can click identify if you don't know which lamp has what name. Save the configuration and that's it.
