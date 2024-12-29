@@ -16,3 +16,12 @@ sudo chown -R ${USER}: /opt/zigbee2mqtt
 git clone --depth 1 https://github.com/Koenkk/zigbee2mqtt.git /opt/zigbee2mqtt
 cd /opt/zigbee2mqtt && npm ci && npm run build
 ```
+
+Mosquitto configuration example (replace user hyperhdr and password with your choice ⚠️):
+```
+echo "allow_anonymous false" | sudo tee /etc/mosquitto/conf.d/default.conf
+echo "password_file /etc/mosquitto/passwd" | sudo tee -a /etc/mosquitto/conf.d/default.conf
+echo "hyperhdr:CHANGE_THIS_PASSWORD" | sudo tee /etc/mosquitto/passwd
+sudo mosquitto_passwd -U /etc/mosquitto/passwd
+sudo systemctl restart mosquitto
+```
