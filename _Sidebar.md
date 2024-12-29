@@ -14,7 +14,7 @@
     - [Automatic tone mapping :new:](https://github.com/awawa-dev/HyperHDR/wiki/Automatic-tone-mapping)
     - [Software grabber (Windows) :new:](https://github.com/awawa-dev/HyperHDR/wiki/DirectX-11-software-grabber)
     - [Zigbee2MQTT lights configuration :new:](https://github.com/awawa-dev/HyperHDR/wiki/Zigbee2MQTT-lights)
-    - [Home Assistant lights :new:](https://github.com/awawa-dev/HyperHDR/wiki/Home-assistant-lights)
+    - [Home Assistant lights :new:](https://github.com/awawa-dev/HyperHDR/wiki/Home-Assistant-lights)
     - [Detailed Philips Hue v2 configuration](https://github.com/awawa-dev/HyperHDR/wiki/Philips-Hue-v2)
     - [HyperSerialEsp8266/ESP32/Pico](https://github.com/awawa-dev/HyperHDR/wiki/HyperSerial)
 - [Compiling HyperHDR](https://github.com/awawa-dev/HyperHDR/wiki/Compiling-HyperHDR)
