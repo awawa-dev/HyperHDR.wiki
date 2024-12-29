@@ -32,7 +32,7 @@ cp /opt/zigbee2mqtt/data/configuration.example.yaml /opt/zigbee2mqtt/data/config
 nano /opt/zigbee2mqtt/data/configuration.yaml
 ```
 
-Set up the MQTT user and password, and also set the serial port you discovered in the first step of the tutorial.
+Set up the MQTT user and password, and also set the serial port you discovered in the first step of the tutorial.  
 I also added `frontend` at the end to have access to the Zigbee2MQTT configuration panel via a web browser
 
 ```
