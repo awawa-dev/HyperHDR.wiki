@@ -8,3 +8,11 @@ sudo apt update && sudo apt install -y curl
 sudo curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
 sudo apt install -y mosquitto nodejs git make g++ gcc libsystemd-dev
 ```
+
+Install Zigbee2MQTT:
+```
+sudo mkdir /opt/zigbee2mqtt
+sudo chown -R ${USER}: /opt/zigbee2mqtt
+git clone --depth 1 https://github.com/Koenkk/zigbee2mqtt.git /opt/zigbee2mqtt
+cd /opt/zigbee2mqtt && npm ci && npm run build
+```
