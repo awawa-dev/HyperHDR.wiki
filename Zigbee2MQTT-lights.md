@@ -25,3 +25,38 @@ echo "hyperhdr:CHANGE_THIS_PASSWORD" | sudo tee /etc/mosquitto/passwd
 sudo mosquitto_passwd -U /etc/mosquitto/passwd
 sudo systemctl restart mosquitto
 ```
+
+Configure Zigbee2MQTT:
+```
+cp /opt/zigbee2mqtt/data/configuration.example.yaml /opt/zigbee2mqtt/data/configuration.yaml
+nano /opt/zigbee2mqtt/data/configuration.yaml
+```
+
+Set up the MQTT user and password, and also set the serial port you discovered in the first step of the tutorial.
+I also added `frontend` at the end to have access to the Zigbee2MQTT configuration panel via a web browser
+
+```
+# Home Assistant integration (MQTT discovery)
+homeassistant: false
+
+# allow new devices to join
+permit_join: true
+
+# MQTT settings
+mqtt:
+  # MQTT base topic for zigbee2mqtt MQTT messages
+  base_topic: zigbee2mqtt
+  # MQTT server URL
+  server: 'mqtt://localhost'
+  # MQTT server authentication, uncomment if required:
+  user: hyperhdr
+  password: CHANGE_THIS_PASSWORD
+
+# Serial settings
+serial:
+  # Location of CC2531 USB sniffer
+  port: /dev/ttyACM0
+
+# Enable Web frontend
+frontend: true
+```
