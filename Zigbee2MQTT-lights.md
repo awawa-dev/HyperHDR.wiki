@@ -79,4 +79,4 @@ Then you can start adding lamps using e.g. the `Touchlink` function via the Zigb
 Go to the Advanced tab and open the `Network Services` tab. Configure the MQTT service by entering the previously selected user and password. I entered `localhost` as the host because HyperHDR and MQTT broker are running on the same unit in this example. For security reasons, you can block access to the HyperHDR API via MQTT if you do not use it.  
 After saving the MQTT settings, check the HyperHDR logs. It should have a status of: connected, just like in the screenshot
 
-![19](https://github.com/user-attachments/assets/69953fec-201c-468a-80f3-fb1aeb7a0a96)
+<a href=""><img src="https://github.com/user-attachments/assets/69953fec-201c-468a-80f3-fb1aeb7a0a96" width="80%"/></a>
