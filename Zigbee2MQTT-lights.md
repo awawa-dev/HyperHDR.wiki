@@ -1,3 +1,5 @@
+## Installing & configuring mosquitto and Zigbee2MQTT
+
 Start HyperHDR, select the Adalight LED driver but do not save changes and expand the output port list.  
 You should find your Zigbee coordinator. Note the path, in this example it is `/dev/ttyACM0`:
 <a href=""><img src="https://github.com/user-attachments/assets/31f4e494-68dd-4b2b-9c0d-73ba0865b32d" width="80%"/></a>
@@ -67,3 +69,7 @@ Terminate the program later (CTRL - C):
 cd /opt/zigbee2mqtt
 npm start
 ```
+
+If this works, you can create a Zigbee service using this instruction: https://www.zigbee2mqtt.io/guide/installation/01_linux.html#optional-running-as-a-daemon-with-systemctl
+
+Then you can start adding lamps using e.g. the `Touchlink` function via the web interface.
