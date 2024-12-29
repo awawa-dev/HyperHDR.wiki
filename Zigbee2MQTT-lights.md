@@ -60,3 +60,10 @@ serial:
 # Enable Web frontend
 frontend: true
 ```
+
+Run Zigbee2MQTT, you should have the interface available at port 8080.  
+Terminate the program later (CTRL - C):
+```
+cd /opt/zigbee2mqtt
+npm start
+```
