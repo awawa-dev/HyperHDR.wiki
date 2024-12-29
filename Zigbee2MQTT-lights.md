@@ -1,4 +1,4 @@
-## 1. Installing & configuring mosquitto and Zigbee2MQTT
+## 1. Installing & configuring Mosquitto and Zigbee2MQTT
 
 Start HyperHDR, select the Adalight LED driver but do not save changes and expand the output port list.  
 You should find your Zigbee coordinator. Note the path, in this example it is `/dev/ttyACM0`:
