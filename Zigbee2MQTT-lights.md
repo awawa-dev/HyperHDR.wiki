@@ -73,3 +73,10 @@ npm start
 If this works, you can create a Zigbee service using this instruction: https://www.zigbee2mqtt.io/guide/installation/01_linux.html#optional-running-as-a-daemon-with-systemctl
 
 Then you can start adding lamps using e.g. the `Touchlink` function via the Zigbee2MQTT web interface at port 8080. You must put the lamps really close (<10cm) to the USB Zigbee stick. Otherwise `Touchlink` won't find them.
+
+## 2. Configuring HyperHDR Zigbee2MQTT driver
+
+Go to the Advanced tab and open the `Network Services` tab. Configure the MQTT service by entering the previously selected user and password. I entered `localhost` as the host because HyperHDR and MQTT broker are running on the same unit in this example. For security reasons, you can block access to the HyperHDR API via MQTT if you do not use it.  
+After saving the MQTT settings, check the HyperHDR logs. It should have a status of: connected, just like in the screenshot
+
+![19](https://github.com/user-attachments/assets/69953fec-201c-468a-80f3-fb1aeb7a0a96)
