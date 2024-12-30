@@ -24,7 +24,8 @@ Mosquitto configuration example (replace user hyperhdr and password with your ch
 ```
 echo "allow_anonymous false" | sudo tee /etc/mosquitto/conf.d/default.conf
 echo "password_file /etc/mosquitto/passwd" | sudo tee -a /etc/mosquitto/conf.d/default.conf
-echo "listener 1883" | sudo tee -a /etc/mosquitto/conf.d/default.conf # this will open mosquitto port for external connections
+# this will open mosquitto port for external connections
+echo "listener 1883" | sudo tee -a /etc/mosquitto/conf.d/default.conf
 echo "hyperhdr:CHANGE_THIS_PASSWORD" | sudo tee /etc/mosquitto/passwd
 sudo mosquitto_passwd -U /etc/mosquitto/passwd
 sudo systemctl restart mosquitto
