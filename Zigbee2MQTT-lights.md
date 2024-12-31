@@ -12,7 +12,11 @@ sudo curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
 sudo apt install -y mosquitto nodejs git make g++ gcc libsystemd-dev
 ```
 
-Install Zigbee2MQTT:
+> [!CAUTION]
+> You must install our Zigbee2MQTT fork which is optimized for sending frequent color refreshes.  
+The original Zigbee2MQTT will get clogged with message queue after a few seconds and the lamps will lag so it is not suitable for our purposes.
+
+Install our Zigbee2MQTT fork:
 ```
 sudo mkdir /opt/zigbee2mqtt
 sudo chown -R ${USER}: /opt/zigbee2mqtt
