@@ -14,7 +14,7 @@ sudo apt install -y mosquitto nodejs git make g++ gcc libsystemd-dev
 
 > [!CAUTION]
 > You must install our Zigbee2MQTT fork which is optimized for sending frequent color refreshes.  
-The original Zigbee2MQTT will get clogged with message queue after a few seconds and the lamps will lag so it is not suitable for our purposes.
+The original Zigbee2MQTT will get clogged with message queue after a few seconds and the lamps will lag so currently it is not suitable for our purposes.
 
 Install our Zigbee2MQTT fork:
 ```
