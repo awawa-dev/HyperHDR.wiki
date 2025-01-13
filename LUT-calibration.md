@@ -40,7 +40,7 @@ And after a few minutes it's ready. That's it. You can see detailed calibrated c
 
 # Combining calibrated SDR and HDR LUT tables into one
 
-If you want to combine calibrated SDR LUT table and HDR LUT table and you are using USB grabber with YUV/NV12/P010 format then you can use this command:
+If you want to combine calibrated SDR LUT table and HDR LUT table and you are using USB grabber with YUV/NV12/P010 format then you can use this command:  
 `dd bs=1 skip=50331648 count=50331648 seek=100663296 if=sdr_input_lut of=hdr_input_and_output_lut`
 
 The input/output `hdr_input_and_output_lut` will contain calibrated data both for SDR and HDR video source.
