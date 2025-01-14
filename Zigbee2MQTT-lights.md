@@ -68,6 +68,15 @@ serial:
 
 # Enable Web frontend
 frontend: true
+
+advanced:
+  homeassistant_legacy_entity_attributes: false
+  homeassistant_legacy_triggers: false
+  legacy_api: false
+  legacy_availability_payload: false
+device_options:
+  legacy: false
+
 ```
 
 Run Zigbee2MQTT, you should have the interface available at port 8080.  
