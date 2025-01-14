@@ -65,6 +65,8 @@ mqtt:
 serial:
   # Location of CC2531 USB sniffer
   port: /dev/ttyACM0
+  # only for cc2531, cc2651p
+  adapter: zstack
 
 # Enable Web frontend
 frontend: true
