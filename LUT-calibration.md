@@ -44,3 +44,18 @@ If you want to combine calibrated SDR LUT table and HDR LUT table and you are us
 `dd bs=1 skip=50331648 count=50331648 seek=100663296 if=sdr_input_lut of=hdr_input_and_output_lut`
 
 The input/output `hdr_input_and_output_lut` will contain calibrated data both for SDR and HDR video source.
+
+# Support for ZSTD compressed LUT
+
+Required tool: an application that can compress files using ZSTD. For example ZSTD Fork of 7-zip with a support of ZSTD compression https://github.com/mcmilk/7-Zip-zstd
+
+Use 7-zip ZS. Right click on the uncompressed LUT file: `7-zip ZS` ⇒ `Add to archive...`
+You should see the 7-zip compression settings.
+1. Select zstd compression. 
+2. Recommended compression level is 17 - maximum.
+3. Do not change the proposed filename. 
+4. After creating the compressed LUT, delete the uncompressed LUT file. 
+
+<a src="https://github.com/user-attachments/assets/d5d0fe99-dbc4-4b06-95f3-5d759ff01230"><img src="https://github.com/user-attachments/assets/d5d0fe99-dbc4-4b06-95f3-5d759ff01230" width="66%"/></a>
+
+HyperHDR should automatically recognize that the uncompressed file does not exist and will try to find a compressed file with the additional `.zst` extension.
