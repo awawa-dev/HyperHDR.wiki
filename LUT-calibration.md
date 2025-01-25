@@ -59,3 +59,12 @@ You should see the 7-zip compression settings.
 <a src="https://github.com/user-attachments/assets/d5d0fe99-dbc4-4b06-95f3-5d759ff01230"><img src="https://github.com/user-attachments/assets/d5d0fe99-dbc4-4b06-95f3-5d759ff01230" width="66%"/></a>
 
 HyperHDR should automatically recognize that the uncompressed file does not exist and will try to find a compressed file with the additional `.zst` extension.
+
+# LUT trimming before ZSTD compression
+
+If you are using only calibrated LUTs for NV12/YUV (so tone mapping is also always enabled) you can trim these LUTs for better compression ratio and decompression speed:
+
+```
+fsutil file setzerodata offset=0 length=50331648 <lut_filename>
+fsutil file setzerodata offset=100663296 length=50331648 <lut_filename>
+```
