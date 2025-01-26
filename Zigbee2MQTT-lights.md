@@ -101,3 +101,6 @@ Open the "LED hardware" tab. There, select the Zigbee2MQTT driver and run the wi
 <a href="https://github.com/user-attachments/assets/2d3c7619-f020-4c7a-bca4-ba49225d1227"><img src="https://github.com/user-attachments/assets/2d3c7619-f020-4c7a-bca4-ba49225d1227" width="80%"/></a>
 
 Now select an area on the TV for each lamp. You can click identify if you don't know which lamp has what name. Save the configuration and that's it.
+
+> [!CAUTION]
+> Setting dynamic brightness (constant brightness = 0) doubles the communication overhead. May affect latency.
