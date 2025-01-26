@@ -1,7 +1,8 @@
 > [!CAUTION]
 > Silicon Labs controllers (EFR32MG21, like ZBDongle-E) are not supported: they may or may not work.  
 > Sorry, they are too unstable in zigbee2mqtt for our purposes with touchlink not working in any modern firmware.  
-> The current status of this driver is experimental. Zigbee2MQTT performance is limited for colors streaming despite our changes.
+> The current status of this driver is experimental but it should be faster than integration via Home Assistant => Zigbee2MQTT.  
+> Zigbee2MQTT performance is limited for colors streaming despite our changes.
 
 ## 1. Installing & configuring Mosquitto and Zigbee2MQTT
 
