@@ -29,6 +29,8 @@ Congratulations! That's all. In the options you can also:
 
 - set `transition time` which will provide smoother color transitions at the expense of delay
 
-- by default `brightness` is dynamic and depends on the brightness of the selected color. However, you can change it and force it to be fixed
+- by default `brightness` is not dynamic and not depends on the brightness of the selected color. However, you can change it and force it to be dynamic.  
+> [!CAUTION]
+> Setting dynamic brightness (constant brightness = 0) doubles the communication overhead. May affect latency.
 
 - if you want HyperHDR to restore to the original state it found at startup when turned off, check the option: `restore lights' original state when disabled`
