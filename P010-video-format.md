@@ -15,4 +15,3 @@ Without my patch P010 will be not recognized in `dmesg` logs:
 > - It is highly recommended to enable `Quarter of frame mode` in the grabber settings after calibration
 > - If you don't see P010 and other supposedly supported high-resolution modes, check your grabber USB-C cable
 
-Remember that in case of a patched OS SD image for Raspberry Pi, P010 patch will be overwritten if you upgrade Kernel. 
