@@ -16,6 +16,8 @@ Usage of WS281x/sk6812 LED strip with Rpi directly (PWM mode) requires _root_ pr
 
 [Android screen grabber?](https://github.com/awawa-dev/HyperHDR/discussions/824)
 
+[Amlogic screen grabber (ex. Coreelec) ](https://github.com/awawa-dev/HyperHDR/pull/1119)
+
 [Automatic HDR tone mapping switching for USB grabber using webos/piccap](https://github.com/awawa-dev/HyperHDR/discussions/532)
 
 [What do these HyperHDR performance statistics mean?](https://github.com/awawa-dev/HyperHDR/wiki/Quick-start#how-to-read-hyperhdr-statistics)
