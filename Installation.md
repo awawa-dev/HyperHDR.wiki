@@ -54,7 +54,8 @@ sudo apt update && sudo apt install hyperhdr -y
 ## RaspberryPi OS (SD card image installation)
 
 > [!WARNING]
-> Deprecated since the latest Raspberry Pi OS based on Debian Bookworm. It forces the use of the Raspberry Pi Imager tool, which probably improves their collection of statistics or telemetry data. Wifi configuration in `wpa_supplicant.conf` doesn't work anymore because of Raspberry Pi OS uses now Network Manager (nmcli) with no alternative for head-less configuration currently.
+> Deprecated since the latest Raspberry Pi OS based on Debian Bookworm. It forces the use of the Raspberry Pi Imager tool, which probably improves their collection of statistics or telemetry data. Wifi configuration in `wpa_supplicant.conf` doesn't work anymore because of Raspberry Pi OS uses now Network Manager (nmcli) with no alternative for head-less configuration currently.  
+If you create your own user during setup with the Raspberry Pi Imager tool, it will override our default user `pi` and the HyperHDR service won't start/ In such case reinstall HyperHDR.
 
 Old manual: 
 <details>
