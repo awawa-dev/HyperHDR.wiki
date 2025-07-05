@@ -85,6 +85,7 @@ sudo dnf -y install alsa-lib-devel chrpath cmake fedora-packager flatbuffers-com
 sudo pacman -Syy
 
 sudo pacman -S alsa-lib base-devel bash binutils chrpath cmake dpkg fakeroot flatbuffers freetds git gtk3 libayatana-appindicator libfbclient libftdi libglvnd libjpeg-turbo libx11 mariadb-libs mesa ninja openssl pipewire pkgfile postgresql-libs python qt6-base qt6-serialport sdbus-cpp systemd-libs unzip wayland wget xz
+```
 
 ### Windows
 
