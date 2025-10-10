@@ -9,7 +9,7 @@
 - Configurations
     - [Quick start](Quick-start)
     - [USB grabber/flatbuffers calibration](LUT-calibration)
-    - [P010 HDR high quality video format](p010-video-format)
+    - [P010 HDR high quality video format](P010-video-format)
     - [Automatic tone mapping](Automatic-tone-mapping)
     - [Software grabber (Windows)](DirectX-11-software-grabber)
     - [Zigbee2MQTT lights configuration](Zigbee2MQTT-lights)
