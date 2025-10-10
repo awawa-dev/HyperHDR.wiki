@@ -1,6 +1,6 @@
 ### Basics
 - [How to build new LED system or to upgrade it. Needed components.](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.)
-- [Software installation](https://github.com/awawa-dev/HyperHDR/wiki/Installation)
+- Software installation
     - [Windows](https://github.com/awawa-dev/HyperHDR/wiki/Installation#Windows)
     - [LibreELEC](https://github.com/awawa-dev/HyperHDR/wiki/LibreELEC)
     - [Linux/Debian and Ubuntu repository](https://github.com/awawa-dev/HyperHDR/wiki/Installation#debian-and-ubuntu-apt-repository)
