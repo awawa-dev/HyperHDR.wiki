@@ -14,11 +14,11 @@ In the tutorial, I will configure two instances of light sources: a classic LED 
 10. [JsonAPI for remotely controlling HyperHDR](#remotely-controlling-hyperhdr-jsonapi)
 11. [Configuring and testing audio effects](#configuring-and-enabling-sound-visualization-effects)
 12.  [Infinite Color Engine :new:](Infinite-color-engine)
-13. [USB grabber/flatbuffers calibration](lut-calibration)
-14. [P010 HDR high quality video format](p010-video-format)
+13. [USB grabber/flatbuffers calibration](LUT-calibration)
+14. [P010 HDR high quality video format](P010-video-format)
 15. [Automatic tone mapping](Automatic-tone-mapping)
 16. [Software grabber (Windows)](DirectX-11-software-grabber)
-17. [Home assistant lights (eg. ZigBee)](Home-assistant-lights)
+17. [Home assistant lights (eg. ZigBee)](Home-Assistant-lights)
 18. [Detailed Philips Hue v2 configuration](Philips-Hue-v2)
 
 
