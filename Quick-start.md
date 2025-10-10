@@ -13,12 +13,13 @@ In the tutorial, I will configure two instances of light sources: a classic LED 
 9. [How to read HyperHDR statistics](Quick-start#how-to-read-hyperhdr-statistics)
 10. [JsonAPI for remotely controlling HyperHDR](Quick-start#remotely-controlling-hyperhdr-jsonapi)
 11. [Configuring and testing audio effects](Quick-start#configuring-and-enabling-sound-visualization-effects)
-12. [USB grabber/flatbuffers calibration](lut-calibration)
-13. [P010 HDR high quality video format](p010-video-format)
-14. [Automatic tone mapping](Automatic-tone-mapping)
-15. [Software grabber (Windows)](DirectX-11-software-grabber)
-16. [Home assistant lights (eg. ZigBee)](Home-assistant-lights)
-17. [Detailed Philips Hue v2 configuration](Philips-Hue-v2)
+12.  [Infinite Color Engine :new:](Infinite-color-engine)
+13. [USB grabber/flatbuffers calibration](lut-calibration)
+14. [P010 HDR high quality video format](p010-video-format)
+15. [Automatic tone mapping](Automatic-tone-mapping)
+16. [Software grabber (Windows)](DirectX-11-software-grabber)
+17. [Home assistant lights (eg. ZigBee)](Home-assistant-lights)
+18. [Detailed Philips Hue v2 configuration](Philips-Hue-v2)
 
 
   
