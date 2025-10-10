@@ -16,7 +16,7 @@
     - [Home Assistant lights](Home-Assistant-lights)
     - [Detailed Philips Hue v2 configuration](Philips-Hue-v2)
     - [HyperSerialEsp8266/ESP32/Pico](HyperSerial)
-- [Infinite Color Engine :new:](Infinite-color-engine)
+- [Infinite Color Engine 🆕](Infinite-color-engine)
 - [Compiling HyperHDR](Compiling-HyperHDR)
 - [FAQ](FAQ)
 - [3.3V to 5V level shifter](Level-Shifter)
