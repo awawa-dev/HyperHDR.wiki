@@ -1,5 +1,5 @@
 <a href="https://www.hyperhdr.eu/2023/02/ultimate-guide-on-how-to-build-led.html">1)&nbsp;Full version of this tutorial can be found on my blog</a><br />
-[2) Required hardware components](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.2-required-hardware-components)
+[2) Required hardware components](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#2-required-hardware-components)
 
 [&nbsp;a) Device for hosting HyperHDR](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2a)  
 [&nbsp;b) Video components](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2b)  
