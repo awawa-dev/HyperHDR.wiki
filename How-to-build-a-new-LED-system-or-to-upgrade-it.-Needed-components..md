@@ -2,21 +2,21 @@
 [2) Required hardware components](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#2-required-hardware-components)
 
 [&nbsp;a) Device for hosting HyperHDR](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2a)  
-[&nbsp;b) Video components](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2b)  
-[&nbsp;c) Choosing LED strip](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2c)  
-[&nbsp;d) LED driver](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2d)  
-[&nbsp;e) 3.3V to 5V level shifter](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2e)  
-[&nbsp;f) Case for Raspberry Pi, ESP32 and two power supplies](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2f)  
-[&nbsp;g) HyperSPI vs HyperSerialESP32](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2g)  
-[&nbsp;h) How to solder the edges of LED segments](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2h) :new:  
+[&nbsp;b) Video components](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2b)  
+[&nbsp;c) Choosing LED strip](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2c)  
+[&nbsp;d) LED driver](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2d)  
+[&nbsp;e) 3.3V to 5V level shifter](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2e)  
+[&nbsp;f) Case for Raspberry Pi, ESP32 and two power supplies](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2f)  
+[&nbsp;g) HyperSPI vs HyperSerialESP32](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2g)  
+[&nbsp;h) How to solder the edges of LED segments](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter2h) :new:  
   
-[3) Challenges in designing a new sk6812/ws2812b system](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter3)  
-[4) Proposed solution: parallel multi-segment](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter4)  
-[5) Things to consider for single or multi-segment](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter5)  
-[6) Single-segment scheme for new LED system](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter6)  
-[7) Multi-segment scheme for new or upgraded LED system](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter7)  
-[8) Multi-segment HyperSerialESP32/HyperSPI firmware and HyperHDR configuration](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter8)  
-[9) Important! Optimization of HyperSerialESP32/HyperSPI settings in HyperHDR](https://github.com/awawa-dev/HyperHDR/wiki/How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter9)  
+[3) Challenges in designing a new sk6812/ws2812b system](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter3)  
+[4) Proposed solution: parallel multi-segment](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter4)  
+[5) Things to consider for single or multi-segment](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter5)  
+[6) Single-segment scheme for new LED system](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter6)  
+[7) Multi-segment scheme for new or upgraded LED system](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter7)  
+[8) Multi-segment HyperSerialESP32/HyperSPI firmware and HyperHDR configuration](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter8)  
+[9) Important! Optimization of HyperSerialESP32/HyperSPI settings in HyperHDR](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.#chapter9)  
 
 <a name="chapter1"></a>
 ## 1) Full version of the tutorial  
