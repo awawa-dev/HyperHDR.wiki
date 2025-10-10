@@ -1,5 +1,5 @@
 ### Basics
-- [How to build new LED system or to upgrade it. Needed components.](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components.)
+- [How to build new LED system or to upgrade it. Needed components.](How-to-build-a-new-LED-system-or-to-upgrade-it.-Needed-components)
 - Software installation
     - [Windows](Installation#Windows)
     - [LibreELEC](LibreELEC)
