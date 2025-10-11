@@ -1,7 +1,7 @@
 ## Available methods to build HyperHDR:
 ### 1. [Native build](#native-build)
 ### 2. [Build a HyperHDR installer for any supported Linux system on any system using Docker](#build-a-hyperhdr-installer-for-any-supported-linux-system-on-any-system-using-docker)
-### 3. [Github Action (online - easiest)](#github-action-online---easiest)
+### 3. [Github Action (online - easiest)](#github-action-online-easiest)
 
 ## Available CMake HyperHDR configuration options:
 Use -D prefix when configuring the build.
