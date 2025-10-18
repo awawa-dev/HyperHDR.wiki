@@ -109,7 +109,7 @@ We assume a 64bit Windows 10. Install the following:
 
 ### macOS
 First install [brew](https://brew.sh/) manager.  
-Next: `brew install qt@6 cmake xz pkg-config`
+Next: `brew install qtbase qtserialport cmake xz pkg-config`
 
 ## Compiling and installing HyperHDR
 
