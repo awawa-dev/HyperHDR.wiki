@@ -1,7 +1,7 @@
 ## Available methods to build HyperHDR:
 ### 1. [Native build](#native-build)
 ### 2. [Build a HyperHDR installer for any supported Linux system on any system using Docker](#build-a-hyperhdr-installer-for-any-supported-linux-system-on-any-system-using-docker)
-### 3. [Github Action - online](#github-action---online)
+### 3. [Online:Github Action](#github-action---online)
 
 ## Available CMake HyperHDR configuration options:
 Use -D prefix when configuring the build.
@@ -218,7 +218,7 @@ The `build.sh` script can also be used to natively build macOS/Windows installer
 
 ----
 
-# Github Action - online
+# Online:Github Action
 
 Fork HyperHDR project. Now you must enable project's `Settings → Actions → Actions permissions → Allow all actions and reusable workflows` and save it.
 Once you've done this, any change, even using the Github online editor, will immediately trigger the build in the Actions tab. If this did not happen, you probably did not enable the option described or did it later after making the changes.
