@@ -22,6 +22,7 @@ This entire subsystem has now been rewritten to handle **floating-point numbers*
 - Smoother post-processing corrections  
 
 Previously, when the final averaged color happened to fall on the boundary between two integers, even tiny changes in the source could trigger sudden jumps between frames.  
+
 By switching to floating-point, this issue has been **drastically minimized**.
 
 ---
@@ -31,6 +32,7 @@ By switching to floating-point, this issue has been **drastically minimized**.
 Extended color support is now available in drivers for:
 
 - All Philips Hue lamps using the **Entertainment API (v1 & v2)**  
+- **LIFX lamps**
 - **HD108**  
 
 This covers a wide range of popular devices.  
