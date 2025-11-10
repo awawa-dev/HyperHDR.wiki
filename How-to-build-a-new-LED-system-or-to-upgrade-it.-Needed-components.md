@@ -29,8 +29,8 @@ Because no one pays us for continues hardware testing and we have no connections
 
 | Category | Platform | Description |
 |-----------|-----------|-------------|
-| 🏆 **High-End Option** | **Windows** | Uses **DirectX grabber** custom HyperHDR implementation with **Pixel & Vertex Shaders** and **HDR support** |
-| ⚙️ **Lower-End Option** | **Wayland** | Supported but Wayland is much less reliable than Windows10/11; many performance and compatibility issues compared to Windows |
+| 🏆 **High-End** | **Windows** | Uses **DirectX grabber** custom HyperHDR implementation with **Pixel & Vertex Shaders** and **HDR support** |
+| ⚙️ **Lower-End** | **Wayland** | Supported but Wayland is much less reliable than Windows10/11; many performance and compatibility issues compared to Windows |
 
 > [!WARNING]  
 > Software grabbers can interfere with video players or games, breaking hardware acceleration or reducing performance.
