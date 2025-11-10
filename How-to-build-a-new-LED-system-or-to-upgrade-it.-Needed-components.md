@@ -38,7 +38,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 ---
 
-## 🟨 If You Don’t Want to Use a USB Grabber
+## 🟨 Software only grabbers: if You Don’t Want to Use a USB Grabber
 
 | Category | Platform | Description |
 |-----------|-----------|-------------|
@@ -50,18 +50,18 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 ---
 
-## 🟥 HDMI Grabbers with Built-In Splitter if you can disable HDCP
+## 🟥 Hardware all-in-one setup: USB Grabber with Built-In Splitter if you can disable HDCP
 
 | Category | Model | Specs |
 |-----------|--------|-------|
 | 🏆 **High-End** | `UGREEN 25173` | HDR, 4K60, VRR, format P010 |
-| ⚙️ **Lower-End** | `MS2131` | SDR, max 4K30, HDMI 1.4b so **no HDR support** |
+| ⚙️ **Lower-End** | `MS2131` | SDR, max 4K30, HDMI 1.4b so **no HDR** |
 
 ---
 
-## 🟪 Typical setup: HDMI grabber + external HDMI splitter
+## 🟪 Typical hardware setup: USB grabber + external HDMI splitter
 
-You’ll need a **reliable HDMI splitter or matrix**. The only brand we can confidently recommend is Ezcoo.
+You’ll need a **reliable HDMI splitter or matrix**. The only brand we can confidently recommend is Ezcoo.  
 
 | Type | Notes |
 |------|--------------------|
