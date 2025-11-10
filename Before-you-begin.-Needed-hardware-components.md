@@ -44,15 +44,21 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 ---
 
-## 🔴 Software only grabbers: if You Don’t Want to Use a USB Grabber
+## 🟢 Typical hardware setup: USB grabber + external HDMI splitter
 
-|       Category       | Platform | Description |
-|----------------------|---------|-------------|
-| 🏆 **High-End** | **Windows** | **DirectX grabber** with HDR support:<br/>HyperHDR custom implementation using **Pixel & Vertex Shaders** |
-| ⚙️ **Lower‑End** | **Linux** | Supported but Wayland is much less reliable here than Windows10/11<br/>Many performance and compatibility issues compared to Windows |
+You’ll need a **reliable HDMI splitter or matrix**. Based on our own experience, the only brand we can recommend is Ezcoo. Especially if you care about any Dolby Vision support (LLDV only).  
 
-> [!WARNING]  
-> Software grabbers can interfere with video players or games, breaking hardware acceleration or reducing performance. HDCP-dependent streaming applications won’t work and will result in a black screen when capturing.
+| Type | Notes |
+|------|--------------------|
+| EZ-SP12H2 | 4K60, HDCP, HDR, LLDV |
+| EZ-SP12H21 | 4K120, HDCP, HDR, LLDV, VRR, CEC |
+
+Compatible Grabbers in This Setup
+
+| Category | Model | Specs / Notes |
+|-----------|--------|---------------|
+| 🏆 **High-End** | `UGREEN 25173` | P010 codec makes the difference (only Windows and Linux with patched kernel) |
+| ⚙️ **Lower-End** | `MS2130` | Flash our **tested firmware** (factory versions may be broken) |
 
 <br/>
 
@@ -72,18 +78,12 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 ---
 
-## 🟢 Typical hardware setup: USB grabber + external HDMI splitter
+## 🔴 Software only grabbers: if You Don’t Want to Use a USB Grabber
 
-You’ll need a **reliable HDMI splitter or matrix**. Based on our own experience, the only brand we can recommend is Ezcoo. Especially if you care about any Dolby Vision support (LLDV only).  
+|       Category       | Platform | Description |
+|----------------------|---------|-------------|
+| 🏆 **High-End** | **Windows** | **DirectX grabber** with HDR support:<br/>HyperHDR custom implementation using **Pixel & Vertex Shaders** |
+| ⚙️ **Lower‑End** | **Linux** | Supported but Wayland is much less reliable here than Windows10/11<br/>Many performance and compatibility issues compared to Windows |
 
-| Type | Notes |
-|------|--------------------|
-| EZ-SP12H2 | 4K60, HDCP, HDR, LLDV |
-| EZ-SP12H21 | 4K120, HDCP, HDR, LLDV, VRR, CEC |
-
-Compatible Grabbers in This Setup
-
-| Category | Model | Specs / Notes |
-|-----------|--------|---------------|
-| 🏆 **High-End** | `UGREEN 25173` | P010 codec makes the difference (only Windows and Linux with patched kernel) |
-| ⚙️ **Lower-End** | `MS2130` | Flash our **tested firmware** (factory versions may be broken) |
+> [!WARNING]  
+> Software grabbers can interfere with video players or games, breaking hardware acceleration or reducing performance. HDCP-dependent streaming applications won’t work and will result in a black screen when capturing.
