@@ -30,7 +30,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 | Type | Recommended Boards | Notes |
 |------|--------------------|-------|
 | RP2040 **With built-in level shifter** | - Adafruit **Feather RP2040 Scorpio**<br>- Adafruit **ItsyBitsy RP2040**<br>- Pimoroni **Plasma 2040**<br>- Pimoroni **Plasma Stick 2040 W** | Easiest, best stability and integration |
-| **Generic RP2040 + level shifter** | Any RP2040-based board + external level shifter | More wiring required |
+| **Generic RP2040 + level shifter** | Any RP2040-based board + external 3.3V to 5V level shifter | More wiring required, avoid I2C slow level-shifters |
 
 > [!TIP]  
 > The **Raspberry Pi 5** similar to RP2040 has a built-in a PIO co-processor and can used via GPIO.  
@@ -40,9 +40,9 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 ## 🟨 Software only grabbers: if You Don’t Want to Use a USB Grabber
 
-| Category | Platform | Description |
-|-----------|-----------|-------------|
-| 🏆 **High-End** | **Windows** | Uses **DirectX grabber** custom HyperHDR implementation with **Pixel & Vertex Shaders** and **HDR support** |
+|   Category   | Platform | Description |
+|--------------|---------|-------------|
+| 🏆 **High-End** | **Windows** | **DirectX grabber**: HyperHDR custom implementation using **Pixel & Vertex Shaders** and **HDR support** |
 | ⚙️ **Lower-End** | **Linux** | Supported but Wayland is much less reliable than Windows10/11; many performance and compatibility issues compared to Windows |
 
 > [!WARNING]  
