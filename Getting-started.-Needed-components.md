@@ -23,8 +23,6 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 | **LED Power Supply** | `MeanWell` | Avoid no-name or products from AliExpress⚠️ |
 | **supportive LEDs** | `Philips Hue lamps` | Use the genuine Hue Bridge in direct Entertainment mode and avoid ZigBee knock-offs or Home Assistant integrations for best experience. |
 
-<br/>
-
 ---
 
 ## 🛠️ LED Controller (USB)
