@@ -50,7 +50,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 ---
 
-## 🟡 Hardware all-in-one setup: USB Grabber with Built-In Splitter (⚠️ no HDCP)
+## 🟡 Hardware all-in-one setup: USB Grabber with Built-In Splitter (no HDCP⚠️)
 
 | Category | Model | Specs |
 |-----------|--------|-------|
