@@ -55,7 +55,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 | Category | Model | Specs |
 |-----------|--------|-------|
 | 🏆 **High-End** | `UGREEN 25173` | HDR, 4K60, VRR, format P010 |
-| ⚙️ **Lower-End** | `MS2131` | SDR, max 4K30, **no HDR support** |
+| ⚙️ **Lower-End** | `MS2131` | SDR, max 4K30, HDMI 1.4b so **no HDR support** |
 
 ---
 
