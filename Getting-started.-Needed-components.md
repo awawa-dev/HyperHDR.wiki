@@ -1,5 +1,5 @@
 The following guide summarizes our **recommended setups** based on our experience and community feedback.  
-Because no one pays us for continues hardware testing and we have no connections with the manufacturers of this equipment and they can change the specifications of a given product at any time **we do not provide any guarantee that this set will work without issues in your case. Although it may probably allow you to avoid many costly mistakes with sets that will definitely not work.**
+Because no one pays us for continuous hardware testing, and we have no connections with the manufacturers of this equipment and they can change the specifications of a given product at any time **we do not provide any guarantee that this set will work without issues in your case. Although it may probably allow you to avoid many costly mistakes with sets that will definitely not work.**
 
 ---
 
@@ -35,6 +35,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 |------|--------------------|-------|
 | RP2040 **With built-in level shifter** | - Adafruit **Feather RP2040 Scorpio**<br>- Adafruit **ItsyBitsy RP2040**<br>- Pimoroni **Plasma 2040**<br>- Pimoroni **Plasma Stick 2040 W** | Easiest, best stability and integration |
 | **Generic RP2040 + level shifter** | Any RP2040-based board + external 3.3V to 5V level shifter (ex. Adafruit 6066) | More wiring required, avoid I2C slow level-shifters |
+<br/>
 
 > [!TIP]  
 > The **Raspberry Pi 5** similar to RP2040 has a built-in a PIO co-processor and can used via GPIO.  
@@ -71,6 +72,8 @@ Compatible Grabbers in This Setup
 | 🏆 **High-End** | `UGREEN 25173` | HDR, 4K60, VRR, P010 codec |
 | ⚙️ **Lower-End** | `MS2131` | SDR, max 4K30, HDMI 1.4b only |
 
+<br/>
+
 > [!WARNING]  
 > Make sure that your source platform allows you to disable HDCP. Due to licensing restrictions, no modern grabber openly supports video capture if the HDMI signal is protected by HDCP. For HDCP support you need an external HDMI splitter/matrix.  
 
@@ -84,6 +87,8 @@ Compatible Grabbers in This Setup
 |----------------------|---------|-------------|
 | 🏆 **High-End** | **Windows** | **DirectX grabber** with HDR support:<br/>HyperHDR custom implementation using **Pixel & Vertex Shaders** |
 | ⚙️ **Lower‑End** | **Linux** | Supported but Wayland is much less reliable here than Windows10/11<br/>Many performance and compatibility issues compared to Windows |
+
+<br/>
 
 > [!WARNING]  
 > Software grabbers can interfere with video players or games, breaking hardware acceleration or reducing performance. HDCP-dependent streaming applications won’t work and will result in a black screen when capturing.
