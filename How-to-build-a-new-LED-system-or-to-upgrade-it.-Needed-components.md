@@ -3,7 +3,7 @@ Because no one pays us for continues hardware testing and we have no connections
 
 ---
 
-## Hosting device
+## 💻 Hosting device
 
 | Platform | System |
 |------------|-------|
@@ -15,7 +15,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 ---
 
-## 🟦 LED Components
+## 💡 LED Components
 
 | Component | Recommendation | Notes |
 |------------|----------------|-------|
@@ -25,7 +25,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 ---
 
-## 🟩 Controller Options
+## 🛠️ LED Controller (USB)
 
 | Type | Recommended Boards | Notes |
 |------|--------------------|-------|
