@@ -65,7 +65,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 ## 🟢 Typical hardware setup: USB grabber + external HDMI splitter
 
-You’ll need a **reliable HDMI splitter or matrix**. The only brand we can confidently recommend is Ezcoo.  
+You’ll need a **reliable HDMI splitter or matrix**. Based on our own experience, the only brand we can recommend is Ezcoo. Especially if you care about any Dolby Vision support (LLDV only).  
 
 | Type | Notes |
 |------|--------------------|
