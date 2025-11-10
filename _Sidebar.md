@@ -1,4 +1,4 @@
-- [How to build new LED system or to upgrade it. Needed components](Before-you-begin:-needed-hardware-components)
+- [Before you begin: needed hardware components](Before-you-begin:-needed-hardware-components)
 - Software installation
     - [Windows](Installation#Windows)
     - [LibreELEC](LibreELEC)
