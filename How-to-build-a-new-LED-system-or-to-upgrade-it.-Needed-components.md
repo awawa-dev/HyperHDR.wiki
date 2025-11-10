@@ -9,7 +9,7 @@ Because no one pays us for continues hardware testing and we have no connections
 |------------|----------------|-------|
 | **LED Strip** | `SK6812` | RGBW Cold White version, 5V |
 | **LED Power Supply** | `MeanWell` | ⚠️ Avoid no-name or products from AliExpress! |
-| **supportive LEDs** | `Philips Hue lamps` | Use the genuine Hue Bridge and avoid ZigBee knock-offs. |
+| **supportive LEDs** | `Philips Hue lamps` | Use the genuine Hue Bridge in direct Entertainment mode and avoid ZigBee knock-offs or HA integration for best experience. |
 
 ---
 
