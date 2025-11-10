@@ -1,5 +1,5 @@
 The following guide summarizes our **recommended setups** based on our experience and community feedback.  
-Because no one pays us for continues hardware testing and we have no connections with the manufacturers of this equipment and they can change the specifications of a given product at any time (as did Elgato with the HD60X model) **we do not provide any guarantee that this set will work without issues in your case (although it will probably allow you to avoid many costly problems with sets that will definitely not work)**
+Because no one pays us for continues hardware testing and we have no connections with the manufacturers of this equipment and they can change the specifications of a given product at any time (as did Elgato with the HD60X model) **we do not provide any guarantee that this set will work without issues in your case. Although it may probably allow you to avoid many costly problems with sets that will definitely not work.**
 
 ---
 
@@ -7,8 +7,9 @@ Because no one pays us for continues hardware testing and we have no connections
 
 | Component | Recommendation | Notes |
 |------------|----------------|-------|
-| **LED Strip** | `SK6812` | Cold White version, 5V |
+| **LED Strip** | `SK6812` | RGBW Cold White version, 5V |
 | **LED Power Supply** | `MeanWell` | ⚠️ Avoid no-name or products from AliExpress! |
+| **supportive LEDs** | `Philips Hue lamps` | Use the genuine Hue Bridge and avoid ZigBee knock-offs. |
 
 ---
 
