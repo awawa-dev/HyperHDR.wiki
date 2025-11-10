@@ -35,10 +35,6 @@ Extended color support is now available in drivers for:
 - **LIFX lamps**
 - **HD108**  
 
-This covers a wide range of popular devices.  
-On my own Philips Hue lamps, the first noticeable improvement was **much smoother transitions**—  
-where before there were obvious “steps” in color changes, now the shift feels more continuous.
-
 ---
 
 ## Why “Infinite”?
