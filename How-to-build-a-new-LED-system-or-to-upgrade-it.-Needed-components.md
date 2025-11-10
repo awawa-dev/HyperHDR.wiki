@@ -1,5 +1,5 @@
 The following guide summarizes our **recommended setups** based on our experience and community feedback.  
-Because no one pays us for this and we have no connections with the manufacturers of this equipment and they can change the specifications of a given product at any time (as did Elgato with the HD60X model) **we do not provide any guarantee that this set will work without issues in your case (although it will probably allow you to avoid many costly problems with sets that will definitely not work)**
+Because no one pays us for continues hardware testing and we have no connections with the manufacturers of this equipment and they can change the specifications of a given product at any time (as did Elgato with the HD60X model) **we do not provide any guarantee that this set will work without issues in your case (although it will probably allow you to avoid many costly problems with sets that will definitely not work)**
 
 ---
 
