@@ -31,14 +31,13 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 |------|--------------------|-------|
 | RP2040 **With built-in level shifter** | - Adafruit **Feather RP2040 Scorpio**<br>- Adafruit **ItsyBitsy RP2040**<br>- Pimoroni **Plasma 2040**<br>- Pimoroni **Plasma Stick 2040 W** | Easiest, best stability and integration |
 | **Generic RP2040 + level shifter** | Any RP2040-based board + external 3.3V to 5V level shifter (ex. Adafruit 6066) | More wiring required, avoid I2C slow level-shifters |
-<br/>
 
 > [!TIP]  
 > The **Raspberry Pi 5** similar to RP2040 has a built-in a PIO co-processor and can used via GPIO.  
 > Support will be officially added in **HyperHDR v22** (already available for testing).  Still it operates only at 3.3V.  
-
+  
 <br/>
-
+  
 ---
 
 ## 🟢 Typical hardware setup: USB grabber + external HDMI splitter
@@ -57,8 +56,6 @@ Compatible Grabbers in This Setup
 | 🏆 **High-End** | `UGREEN 25173` | P010 codec makes the difference (only Windows and Linux with patched kernel) |
 | ⚙️ **Lower-End** | `MS2130` | Flash our **tested firmware** (factory versions may be broken) |
 
-<br/>
-
 ---
 
 ## 🟡 Hardware all-in-one setup: USB Grabber with Built-In Splitter (no HDCP⚠️)
@@ -67,14 +64,12 @@ Compatible Grabbers in This Setup
 |-----------|--------|-------|
 | 🏆 **High-End** | `UGREEN 25173` | HDR, 4K60, VRR, P010 codec |
 | ⚙️ **Lower-End** | `MS2131` | SDR, max 4K30, HDMI 1.4b only |
-
-<br/>
-
+  
 > [!WARNING]  
 > Make sure that your source platform allows you to disable HDCP. Due to licensing restrictions, no modern grabber openly supports video capture if the HDMI signal is protected by HDCP. For HDCP support you need an external HDMI splitter/matrix.  
 
 <br/>
-
+  
 ---
 
 ## 🔴 Software only grabbers: if You Don’t Want to Use a USB Grabber
@@ -83,8 +78,6 @@ Compatible Grabbers in This Setup
 |----------------------|---------|-------------|
 | 🏆 **High-End** | **Windows** | **DirectX grabber** with HDR support:<br/>HyperHDR custom implementation using **Pixel & Vertex Shaders** |
 | ⚙️ **Lower‑End** | **Linux** | Supported but Wayland is much less reliable here than Windows10/11<br/>Many performance and compatibility issues compared to Windows |
-
-<br/>
-
+  
 > [!WARNING]  
 > Software grabbers can interfere with video players or games, breaking hardware acceleration or reducing performance. HDCP-dependent streaming applications won’t work and will result in a black screen when capturing.
