@@ -1,5 +1,5 @@
 The following guide summarizes our **recommended setups** based on our experience and community feedback.  
-Because no one pays us for continues hardware testing and we have no connections with the manufacturers of this equipment and they can change the specifications of a given product at any time (as did Elgato with the HD60X model) **we do not provide any guarantee that this set will work without issues in your case. Although it may probably allow you to avoid many costly mistakes with sets that will definitely not work.**
+Because no one pays us for continues hardware testing and we have no connections with the manufacturers of this equipment and they can change the specifications of a given product at any time **we do not provide any guarantee that this set will work without issues in your case. Although it may probably allow you to avoid many costly mistakes with sets that will definitely not work.**
 
 ---
 
@@ -38,7 +38,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 ---
 
-## 🟨 Software only grabbers: if You Don’t Want to Use a USB Grabber
+## 🔴 Software only grabbers: if You Don’t Want to Use a USB Grabber
 
 |       Category       | Platform | Description |
 |----------------------|---------|-------------|
@@ -50,12 +50,12 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 ---
 
-## 🟥 Hardware all-in-one setup: USB Grabber with Built-In Splitter with no HDCP
+## 🟡 Hardware all-in-one setup: USB Grabber with Built-In Splitter with no HDCP
 
 | Category | Model | Specs |
 |-----------|--------|-------|
-| 🏆 **High-End** | `UGREEN 25173` | HDR, 4K60, VRR, format P010 |
-| ⚙️ **Lower-End** | `MS2131` | SDR, max 4K30, HDMI 1.4b so **no HDR** |
+| 🏆 **High-End** | `UGREEN 25173` | HDR, 4K60, VRR, P010 codec |
+| ⚙️ **Lower-End** | `MS2131` | SDR, max 4K30, HDMI 1.4b only |
 
 > [!WARNING]  
 > Make sure that your source platform allows you to disable HDCP. Due to licensing restrictions, no modern grabber openly supports video capture if the HDMI signal is protected by HDCP.
@@ -63,7 +63,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 ---
 
-## 🟪 Typical hardware setup: USB grabber + external HDMI splitter
+## 🟢 Typical hardware setup: USB grabber + external HDMI splitter
 
 You’ll need a **reliable HDMI splitter or matrix**. The only brand we can confidently recommend is Ezcoo.  
 
@@ -76,5 +76,5 @@ Compatible Grabbers in This Setup
 
 | Category | Model | Specs / Notes |
 |-----------|--------|---------------|
-| 🏆 **High-End** | `UGREEN 25173` | Format P010 makes the difference (only Windows and Linux with patched kernel) |
+| 🏆 **High-End** | `UGREEN 25173` | P010 codec makes the difference (only Windows and Linux with patched kernel) |
 | ⚙️ **Lower-End** | `MS2130` | Flash our **tested firmware** (factory versions may be broken) |
