@@ -40,8 +40,8 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 ## 🟨 Software only grabbers: if You Don’t Want to Use a USB Grabber
 
-|   Category   | Platform | Description |
-|--------------|---------|-------------|
+|     Category     | Platform | Description |
+|------------------|---------|-------------|
 | 🏆 **High-End** | **Windows** | **DirectX grabber**: HyperHDR custom implementation using **Pixel & Vertex Shaders** and **HDR support** |
 | ⚙️ **Lower-End** | **Linux** | Supported but Wayland is much less reliable than Windows10/11; many performance and compatibility issues compared to Windows |
 
