@@ -50,12 +50,16 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 ---
 
-## 🟥 Hardware all-in-one setup: USB Grabber with Built-In Splitter if you can disable HDCP
+## 🟥 Hardware all-in-one setup: USB Grabber with Built-In Splitter with no HDCP
 
 | Category | Model | Specs |
 |-----------|--------|-------|
 | 🏆 **High-End** | `UGREEN 25173` | HDR, 4K60, VRR, format P010 |
 | ⚙️ **Lower-End** | `MS2131` | SDR, max 4K30, HDMI 1.4b so **no HDR** |
+
+> [!WARNING]  
+> Make sure that your source platform allows you to disable HDCP. Due to licensing restrictions, no modern grabber openly supports video capture if the HDMI signal is protected by HDCP.
+
 
 ---
 
