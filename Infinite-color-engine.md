@@ -10,6 +10,7 @@ In our application, when averaging colors for each LED, we’ve always had acces
 Until now, that precision was being **brutally truncated** to 24-bit.
 
 Another hidden “source” of precision has long been **smoothing**, which interpolates intermediate colors.  
+
 This entire subsystem has now been rewritten to handle **floating-point numbers** at both input and output.  
 
 ---
