@@ -52,7 +52,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 | ⚙️ **Lower‑End** | **Linux** | Supported but Wayland is much less reliable here than Windows10/11<br/>Many performance and compatibility issues compared to Windows |
 
 > [!WARNING]  
-> Software grabbers can interfere with video players or games, breaking hardware acceleration or reducing performance.
+> Software grabbers can interfere with video players or games, breaking hardware acceleration or reducing performance. HDCP-dependent streaming applications won’t work and will result in a black screen when capturing.
 
 <br/>
 
