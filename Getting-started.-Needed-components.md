@@ -36,7 +36,6 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 > The **Raspberry Pi 5** similar to RP2040 has a built-in a PIO co-processor and can used via GPIO.  
 > Support will be officially added in **HyperHDR v22** (already available for testing).  Still it operates only at 3.3V.  
   
-<br/>
   
 ---
 
@@ -67,8 +66,7 @@ Compatible Grabbers in This Setup
   
 > [!WARNING]  
 > Make sure that your source platform allows you to disable HDCP. Due to licensing restrictions, no modern grabber openly supports video capture if the HDMI signal is protected by HDCP. For HDCP support you need an external HDMI splitter/matrix.  
-
-<br/>
+  
   
 ---
 
