@@ -47,14 +47,14 @@ Because no one pays us for continues hardware testing and we have no connections
 
 ---
 
-## 🟪 Typical setup
+## 🟪 Typical setup: HDMI grabber + external HDMI splitter
 
 You’ll need a **reliable HDMI splitter or matrix**. The only brand we can confidently recommend is Ezcoo.
 
 | Type | Notes |
 |------|--------------------|
-| EZ-SP12H2 | 4K60, HDR, LLDV |
-| EZ-SP12H21 | 4K120, HDR, LLDV, VRR, CEC |
+| EZ-SP12H2 | 4K60, HDCP, HDR, LLDV |
+| EZ-SP12H21 | 4K120, HDCP, HDR, LLDV, VRR, CEC |
 
 Compatible Grabbers in This Setup
 
