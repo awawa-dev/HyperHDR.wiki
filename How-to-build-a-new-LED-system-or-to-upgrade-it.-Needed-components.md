@@ -30,11 +30,11 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 | Type | Recommended Boards | Notes |
 |------|--------------------|-------|
 | RP2040 **With built-in level shifter** | - Adafruit **Feather RP2040 Scorpio**<br>- Adafruit **ItsyBitsy RP2040**<br>- Pimoroni **Plasma 2040**<br>- Pimoroni **Plasma Stick 2040 W** | Easiest, best stability and integration |
-| **Generic RP2040 + level shifter** | Any RP2040-based board + external 3.3V to 5V level shifter | More wiring required, avoid I2C slow level-shifters |
+| **Generic RP2040 + level shifter** | Any RP2040-based board + external 3.3V to 5V level shifter (ex. Adafruit 6066) | More wiring required, avoid I2C slow level-shifters |
 
 > [!TIP]  
 > The **Raspberry Pi 5** similar to RP2040 has a built-in a PIO co-processor and can used via GPIO.  
-> Support will be officially added in **HyperHDR v22** (already available for testing).
+> Support will be officially added in **HyperHDR v22** (already available for testing).  Still it operates only at 3.3V.  
 
 ---
 
