@@ -52,12 +52,12 @@ Compatible Grabbers in This Setup
 
 | Category | Model | Specs / Notes |
 |-----------|--------|---------------|
-| 🏆 **High-End** | `UGREEN 25173` | P010 codec makes the difference (only Windows and Linux with patched kernel) |
-| ⚙️ **Lower-End** | `MS2130` | Flash our **tested firmware** (factory versions may be broken) |
+| 🏆 **High-End** | `UGREEN 25173` | P010 codec makes the difference.<br/>P010 works only in Windows and Linux with patched kernel. |
+| ⚙️ **Lower-End** | `MS2130` | Flash our **tested firmware**.<br/>Factory firmware may be broken. |
 
 ---
 
-## 🟡 Hardware all-in-one setup: USB Grabber with Built-In Splitter (no HDCP⚠️)
+## 🟡 Hardware all-in-one setup: USB Grabber with Built-In Splitter (no HDCP)
 
 | Category | Model | Specs |
 |-----------|--------|-------|
@@ -70,7 +70,7 @@ Compatible Grabbers in This Setup
   
 ---
 
-## 🔴 Software only grabbers: if You Don’t Want to Use a USB Grabber
+## 🔴 Software only grabbers: if you don’t want to use a USB grabber
 
 |       Category       | Platform | Description |
 |----------------------|---------|-------------|
@@ -78,4 +78,4 @@ Compatible Grabbers in This Setup
 | ⚙️ **Lower‑End** | **Linux** | Supported but Wayland is much less reliable here than Windows10/11<br/>Many performance and compatibility issues compared to Windows |
   
 > [!WARNING]  
-> Software grabbers can interfere with video players or games, breaking hardware acceleration or reducing performance. HDCP-dependent streaming applications won’t work and will result in a black screen when capturing.
+> Software grabbers can interfere with video players or games, breaking hardware acceleration or reducing performance. HDCP-dependent streaming applications won’t work and will result in a black screen when capturing. Software grabbers are inferior to hardware solutions.
