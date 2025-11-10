@@ -14,6 +14,7 @@ Because no one pays us for continues hardware testing and we have no connections
 The cheapest N100 models may be louder than the RPi 5 with active cooling, but HyperHDR itself won't push the system to that level of load. However, the N100 is significantly faster than the RPi5 in our video processing. Although HyperHDR can run even on the RPi Zero, we definitely recommend and focus exclusively on using at a minimum a Raspberry Pi 4 equipped with the crucial USB 3.0 port.
 
 <br/>
+
 ---
 
 ## 💡 LED Components
@@ -25,6 +26,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 | **supportive LEDs** | `Philips Hue lamps` | Use the genuine Hue Bridge in direct Entertainment mode and avoid ZigBee knock-offs or Home Assistant integrations for best experience. |
 
 <br/>
+
 ---
 
 ## 🛠️ LED Controller (USB)
@@ -39,6 +41,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 > Support will be officially added in **HyperHDR v22** (already available for testing).  Still it operates only at 3.3V.  
 
 <br/>
+
 ---
 
 ## 🔴 Software only grabbers: if You Don’t Want to Use a USB Grabber
@@ -52,6 +55,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 > Software grabbers can interfere with video players or games, breaking hardware acceleration or reducing performance.
 
 <br/>
+
 ---
 
 ## 🟡 Hardware all-in-one setup: USB Grabber with Built-In Splitter (no HDCP⚠️)
@@ -65,6 +69,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 > Make sure that your source platform allows you to disable HDCP. Due to licensing restrictions, no modern grabber openly supports video capture if the HDMI signal is protected by HDCP. For HDCP support you need an external HDMI splitter/matrix.  
 
 <br/>
+
 ---
 
 ## 🟢 Typical hardware setup: USB grabber + external HDMI splitter
