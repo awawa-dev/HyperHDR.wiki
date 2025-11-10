@@ -6,7 +6,7 @@ You might ask: *Why bother, if most sources don’t provide more than 24-bit col
 
 Well, here’s the thing:  
 such sources have always been available - even with something as basic as a cheap MS2109 grabber or flatbuffers external source. 
-In our application, when averaging colors for each LED, we’ve always had access to a high-precision theoretical color space.  
+In our application, when averaging colors for each LED, we’ve always had access to a high-precision theoretical color space. 
 Until now, that precision was being **brutally truncated** to 24-bit.
 
 Another hidden “source” of precision has long been **smoothing**, which interpolates intermediate colors.  
