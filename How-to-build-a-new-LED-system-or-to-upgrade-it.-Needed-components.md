@@ -12,6 +12,7 @@ Because no one pays us for continues hardware testing and we have no connections
 | SoC armv8: Raspberry Pi 5 | Linux |
 
 The cheapest N100 models may be louder than the RPi 5 with active cooling, but HyperHDR itself won't push the system to that level of load. However, the N100 is significantly faster than the RPi5 in our video processing. Although HyperHDR can run even on the RPi Zero, we definitely recommend and focus exclusively on using at a minimum a Raspberry Pi 4 equipped with the crucial USB 3.0 port.
+  
 
 ---
 
@@ -22,6 +23,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 | **LED Strip** | `SK6812` | RGBW Cold White version, 5V |
 | **LED Power Supply** | `MeanWell` | Avoid no-name or products from AliExpress⚠️ |
 | **supportive LEDs** | `Philips Hue lamps` | Use the genuine Hue Bridge in direct Entertainment mode and avoid ZigBee knock-offs or Home Assistant integrations for best experience. |
+  
 
 ---
 
@@ -35,6 +37,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 > [!TIP]  
 > The **Raspberry Pi 5** similar to RP2040 has a built-in a PIO co-processor and can used via GPIO.  
 > Support will be officially added in **HyperHDR v22** (already available for testing).  Still it operates only at 3.3V.  
+  
 
 ---
 
@@ -47,6 +50,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 > [!WARNING]  
 > Software grabbers can interfere with video players or games, breaking hardware acceleration or reducing performance.
+  
 
 ---
 
@@ -59,7 +63,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 > [!WARNING]  
 > Make sure that your source platform allows you to disable HDCP. Due to licensing restrictions, no modern grabber openly supports video capture if the HDMI signal is protected by HDCP. For HDCP support you need an external HDMI splitter/matrix.  
-
+  
 
 ---
 
