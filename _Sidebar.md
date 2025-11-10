@@ -1,4 +1,4 @@
-- [Before you begin: needed components](Before-you-begin.-Needed-hardware-components)
+- [Before you begin. Needed components](Before-you-begin.-Needed-hardware-components)
 - Software installation
     - [Windows](Installation#Windows)
     - [LibreELEC](LibreELEC)
