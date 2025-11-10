@@ -48,12 +48,16 @@ You’ll need a **reliable HDMI splitter or matrix**. Based on our own experienc
 | EZ-SP12H2 | 4K60, HDCP, HDR, LLDV |
 | EZ-SP12H21 | 4K120, HDCP, HDR, LLDV, VRR, CEC |
 
-Compatible Grabbers in This Setup
+You should connect the TV to Ezcoo Output 1 and the grabber to Output 2. Disable the scaler for Output 1 and enable it for Output 2. Make sure the Ezcoo is set to EDID copy mode.
+
+Compatible grabbers in this setup
 
 | Category | Model | Specs / Notes |
 |-----------|--------|---------------|
 | 🏆 **High-End** | `UGREEN 25173` | P010 codec makes the difference.<br/>P010 works only in Windows and Linux with patched kernel. |
 | ⚙️ **Lower-End** | `MS2130` | Flash our **tested firmware**.<br/>Factory firmware may be broken. |
+
+For the Raspberry Pi, we provide a ready-to-use SD card image with a pre-patched kernel (based on Raspberry Pi OS) that supports the grabber’s P010 codec out of box.
 
 ---
 
@@ -61,7 +65,7 @@ Compatible Grabbers in This Setup
 
 | Category | Model | Specs |
 |-----------|--------|-------|
-| 🏆 **High-End** | `UGREEN 25173` | HDR, 4K60, VRR, P010 codec |
+| 🏆 **High-End** | `UGREEN 25173` | SDR/HDR, 4K60, VRR, P010 codec |
 | ⚙️ **Lower-End** | `MS2131` | SDR, max 4K30, HDMI 1.4b only |
   
 > [!WARNING]  
