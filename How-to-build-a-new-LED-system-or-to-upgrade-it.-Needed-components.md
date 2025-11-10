@@ -50,7 +50,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 
 ---
 
-## 🟡 Hardware all-in-one setup: USB Grabber with Built-In Splitter with no HDCP
+## 🟡 Hardware all-in-one setup: USB Grabber with Built-In Splitter (⚠️ no HDCP)
 
 | Category | Model | Specs |
 |-----------|--------|-------|
@@ -58,7 +58,7 @@ The cheapest N100 models may be louder than the RPi 5 with active cooling, but H
 | ⚙️ **Lower-End** | `MS2131` | SDR, max 4K30, HDMI 1.4b only |
 
 > [!WARNING]  
-> Make sure that your source platform allows you to disable HDCP. Due to licensing restrictions, no modern grabber openly supports video capture if the HDMI signal is protected by HDCP.
+> Make sure that your source platform allows you to disable HDCP. Due to licensing restrictions, no modern grabber openly supports video capture if the HDMI signal is protected by HDCP. For HDCP support you need an external HDMI splitter/matrix.  
 
 
 ---
