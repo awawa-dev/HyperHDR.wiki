@@ -3,6 +3,18 @@ Because no one pays us for continues hardware testing and we have no connections
 
 ---
 
+## Hosting device
+
+| Platform | System |
+|------------|-------|
+| Any modern PC with x64 Intel/AMD | Windows/Linux |
+| x64 SoC: N100 | Windows/Linux |
+| ARM SoC: Raspberry Pi 5 | Linux |
+
+The cheapest N100 models may be louder than the RPi 5 with active cooling, but HyperHDR itself won't push the system to that level of load. However, the N100 is significantly faster than the RPi5 in our video processing. Although HyperHDR can run even on the RPi Zero, we definitely recommend and focus exclusively on using at a minimum a Raspberry Pi 4 equipped with the crucial USB 3.0 port.
+
+---
+
 ## 🟦 LED Components
 
 | Component | Recommendation | Notes |
@@ -43,7 +55,7 @@ Because no one pays us for continues hardware testing and we have no connections
 | Category | Model | Specs |
 |-----------|--------|-------|
 | 🏆 **High-End** | `UGREEN 25173` | HDR, 4K60, VRR, format P010 |
-| ⚙️ **Lower-End** | `MS2131` | SDR only, max 4K30, **no HDR support** |
+| ⚙️ **Lower-End** | `MS2131` | SDR, max 4K30, **no HDR support** |
 
 ---
 
