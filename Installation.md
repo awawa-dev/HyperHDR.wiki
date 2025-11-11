@@ -24,13 +24,13 @@ The repository is located at https://awawa-dev.github.io/
 
 For very old Raspberry Pi platforms based on the ARMv6 architecture, like the Raspberry Pi Zero (not to be confused with the Raspberry Pi Zero 2W), the latest installers we build and deliver are for the Debian Bookworm-based version. However, if you're on a newer system, you can build them yourself from source or try installing the Bookworm version.
 
-1) **Installing**  
-  All HyperHDR SD images since version v19beta2 are linked to the HyperHDR repository so you don't need this step if you use it.<br><br>
-  If you have HyperHDR manually installed from Github or are using old SD images before v19beta2, remove HyperHDR first:<br>
+1) **Installing**<br><br>
+    All HyperHDR SD images since version v19beta2 are linked to the HyperHDR repository so you don't need this step if you use it.<br><br>
+    If you have HyperHDR manually installed from Github or are using old SD images before v19beta2, remove HyperHDR first:<br>
     ```bash
     sudo apt remove hyperhdr
     ```
-  Add HyperHDR repository and install the application:  
+    Add HyperHDR repository and install the application:<br>
     ```bash
     type -p curl >/dev/null || sudo apt install curl -y
     curl -fsSL https://awawa-dev.github.io/hyperhdr.public.apt.gpg.key | sudo dd of=/usr/share/keyrings/hyperhdr.public.apt.gpg.key \
@@ -40,8 +40,8 @@ For very old Raspberry Pi platforms based on the ARMv6 architecture, like the Ra
     && sudo apt install hyperhdr -y
     ```  
 
-2) **Upgrade**  
-  If you already have a HyperHDR repository set up, you can easily update HyperHDR later:  
+2) **Upgrade**<br><br>
+    If you already have a HyperHDR repository set up, you can easily update HyperHDR later:  
     ```bash
     sudo apt update && sudo apt install hyperhdr -y
     ```
