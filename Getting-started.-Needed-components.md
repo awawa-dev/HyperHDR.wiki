@@ -84,6 +84,7 @@ For the Raspberry Pi, we provide a ready-to-use SD card image with a pre-patched
 |----------------------|---------|-------------|
 | 🏆 **High-End** | **Windows** | **DirectX grabber** with HDR support:<br/>HyperHDR custom implementation using **Pixel & Vertex Shaders** |
 | ⚙️ **Lower‑End** | **Linux** | Supported but Wayland is much less reliable here than Windows10/11<br/>Many performance and compatibility issues compared to Windows |
+| ⚙️ **Lower‑End** | **macOS** | Core Graphics (CGImage) screen capture |
   
 > [!WARNING]  
 > Software grabbers can interfere with video players or games, breaking hardware acceleration or reducing performance. HDCP-dependent streaming applications won’t work and will result in a black screen when capturing. Software grabbers are inferior to hardware solutions.
