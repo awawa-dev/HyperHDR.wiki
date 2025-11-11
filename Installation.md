@@ -1,7 +1,7 @@
 ## Windows
 
 - Download HyperHDR installer for Windows from HyperHDR github project. \
-For example: ````HyperHDR-19.0.0.0-Windows-AMD64.exe````
+For example: ````HyperHDR-22.0.0-Windows-AMD64.exe````
 
 - Uninstall previous version of HyperHDR (if applied). 
 
@@ -123,7 +123,8 @@ SSH and SPI are enabled on default.
     - Generic x86 Linux: choose ````amd64```` suffix. For example:  
       ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v22.0.0/HyperHDR-22.0.0-Linux-amd64.deb````
   
-- Install the package that you have downloaded from the current directory, ex: ````$sudo apt install ./HyperHDR-22.0.0-Linux-arm64.deb````
+- Install the package that you have downloaded from the current directory. For example:  
+  ````$sudo apt install ./HyperHDR-22.0.0-Linux-arm64.deb````
 
 - HyperHDR should be up and running on the 8090 (HTTP) or 8092 (HTTPS) port.
 
