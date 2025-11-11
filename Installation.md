@@ -42,12 +42,10 @@ For very old Raspberry Pi platforms based on the ARMv6 architecture, like the Ra
     ```   
 
 2) **Upgrade**  
-
   If you already have a HyperHDR repository set up, you can easily update HyperHDR later:  
-
-  ```bash
-sudo apt update && sudo apt install hyperhdr -y
-```
+    ```bash
+    sudo apt update && sudo apt install hyperhdr -y
+    ```
 
 ## RaspberryPi OS (SD card image installation)
 
