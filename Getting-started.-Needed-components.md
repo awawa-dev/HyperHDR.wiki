@@ -34,7 +34,7 @@ For Raspberry Pi, use only the original power supply. I have seen too many cases
 | Type | Recommended Boards | Notes |
 |------|--------------------|-------|
 | RP2040 **With built-in level shifter** | - Adafruit **Feather RP2040 Scorpio**<br>- Adafruit **ItsyBitsy RP2040**<br>- Pimoroni **Plasma 2040**<br>- Pimoroni **Plasma Stick 2040 W** | Easiest, best stability and integration |
-| **Generic RP2040 + external level shifter** | Any RP2040-based board + external 3.3V to 5V level shifter (ex. Adafruit 6066) | More wiring required, avoid I2C slow level-shifters |
+| **Generic RP2040 + external level shifter** | Any RP2040-based board + external 3.3V to 5V level shifter (ex. Adafruit 6066) | More wiring required, avoid slow I2C level-shifters |
 
 > [!TIP]  
 > The **Raspberry Pi 5** similar to RP2040 has a built-in a PIO co-processor and can used via GPIO.  
