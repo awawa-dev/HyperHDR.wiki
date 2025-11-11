@@ -26,17 +26,17 @@ For very old Raspberry Pi platforms based on the ARMv6 architecture, like the Ra
 
 1) **Installing**  
 
-All HyperHDR SD images since version v19beta2 are linked to the HyperHDR repository so you don't need this step if you use it.  
+  All HyperHDR SD images since version v19beta2 are linked to the HyperHDR repository so you don't need this step if you use it.  
 
-If you have HyperHDR manually installed from Github or are using old SD images before v19beta2, remove HyperHDR first.  
+  If you have HyperHDR manually installed from Github or are using old SD images before v19beta2, remove HyperHDR first.  
 
-```bash
+  ```bash
 sudo apt remove hyperhdr
 ```
 
-Add HyperHDR repository and install the application.  
+  Add HyperHDR repository and install the application.  
 
-```bash
+  ```bash
 type -p curl >/dev/null || sudo apt install curl -y
 curl -fsSL https://awawa-dev.github.io/hyperhdr.public.apt.gpg.key | sudo dd of=/usr/share/keyrings/hyperhdr.public.apt.gpg.key \
 && sudo chmod go+r /usr/share/keyrings/hyperhdr.public.apt.gpg.key \
@@ -47,9 +47,9 @@ curl -fsSL https://awawa-dev.github.io/hyperhdr.public.apt.gpg.key | sudo dd of=
 
 2) **Upgrade**  
 
-If you already have a HyperHDR repository set up, you can easily update HyperHDR later:  
+  If you already have a HyperHDR repository set up, you can easily update HyperHDR later:  
 
-```bash
+  ```bash
 sudo apt update && sudo apt install hyperhdr -y
 ```
 
