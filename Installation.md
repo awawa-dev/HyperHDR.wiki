@@ -22,6 +22,8 @@ For example: ````HyperHDR-22.0.0-Windows-AMD64.exe````
 For the latest versions of Debian and Ubuntu, you can use our APT repository to install or update HyperHDR.  
 The repository is located at https://awawa-dev.github.io/
 
+For very old Raspberry Pi platforms based on the ARMv6 architecture, like the Raspberry Pi Zero (not to be confused with the Raspberry Pi Zero 2W), the latest installers we build and deliver are for the Debian Bookworm-based version. However, if you're on a newer system, you can build them yourself from source or try installing the Bookworm version.
+
 1) **Installing**  
 
 All HyperHDR SD images since version v19beta2 are linked to the HyperHDR repository so you don't need this step if you use it.  
