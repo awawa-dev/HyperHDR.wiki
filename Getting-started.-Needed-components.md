@@ -11,7 +11,7 @@ Because no one pays us for continuous hardware testing, and we have no connectio
 | Any modern PC with x64 Intel/AMD | Windows/Linux |
 | Apple computer x64/arm64 (M1-M4) | macOS |
 | SoC x64: Intel N100 | Windows/Linux |
-| SoC armv8: Raspberry Pi 5 | Linux |
+| SoC ARMv8: Raspberry Pi 4/5 (≥1 GB RAM) | Linux |
 
 The cheapest N100 models may be louder than the RPi 5 with active cooling, but HyperHDR itself won't push the system to that level of load. However, the N100 is significantly faster than the RPi5 in our video processing. Although HyperHDR can run even on the RPi Zero, we definitely recommend and focus exclusively on using at a minimum a Raspberry Pi 4 equipped with the crucial USB 3.0 port.  
 
