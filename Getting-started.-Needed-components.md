@@ -9,6 +9,7 @@ Because no one pays us for continuous hardware testing, and we have no connectio
 | Platform | System |
 |------------|-------|
 | Any modern PC with x64 Intel/AMD | Windows/Linux |
+| Apple computer x64/arm64 (M1-M4) | macOS |
 | SoC x64: Intel N100 | Windows/Linux |
 | SoC armv8: Raspberry Pi 5 | Linux |
 
