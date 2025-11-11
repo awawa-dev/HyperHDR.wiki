@@ -118,13 +118,13 @@ SSH and SPI are enabled on default.
       ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v22.0.0/HyperHDR-22.0.0-Linux-amd64.deb````
   
 - Install the package that you have downloaded from the current directory. For example:  
-  ````$sudo apt install ./HyperHDR-22.0.0-Linux-arm64.deb````
+  ````sudo apt install ./HyperHDR-22.0.0-Linux-arm64.deb````
 
 - HyperHDR should be up and running on the 8090 (HTTP) or 8092 (HTTPS) port.
 
-- If the WWW panel is out of reach then run the following command to check what's happening: ````$/usr/bin/hyperhdr -d````  
+- If the WWW panel is out of reach then run the following command to check what's happening: ````/usr/bin/hyperhdr -d````  
 
-- To start/stop HyperHDR service on Raspberry Pi execute: ````$sudo systemctl start/stop hyperhdr@pi.service````
+- To start/stop HyperHDR service on Raspberry Pi execute: ````sudo systemctl start/stop hyperhdr@pi.service````
   
 ## macOS
 
