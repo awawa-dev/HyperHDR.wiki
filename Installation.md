@@ -25,23 +25,21 @@ The repository is located at https://awawa-dev.github.io/
 For very old Raspberry Pi platforms based on the ARMv6 architecture, like the Raspberry Pi Zero (not to be confused with the Raspberry Pi Zero 2W), the latest installers we build and deliver are for the Debian Bookworm-based version. However, if you're on a newer system, you can build them yourself from source or try installing the Bookworm version.
 
 1) **Installing**  
-  All HyperHDR SD images since version v19beta2 are linked to the HyperHDR repository so you don't need this step if you use it.  
-    
-  If you have HyperHDR manually installed from Github or are using old SD images before v19beta2, remove HyperHDR first.  
-  ```bash
-sudo apt remove hyperhdr
-```
+  All HyperHDR SD images since version v19beta2 are linked to the HyperHDR repository so you don't need this step if you use it.<br><br>
+  If you have HyperHDR manually installed from Github or are using old SD images before v19beta2, remove HyperHDR first.<br>
+    ```bash
+    sudo apt remove hyperhdr
+    ```
+    Add HyperHDR repository and install the application.  
 
-  Add HyperHDR repository and install the application.  
-
-  ```bash
-type -p curl >/dev/null || sudo apt install curl -y
-curl -fsSL https://awawa-dev.github.io/hyperhdr.public.apt.gpg.key | sudo dd of=/usr/share/keyrings/hyperhdr.public.apt.gpg.key \
-&& sudo chmod go+r /usr/share/keyrings/hyperhdr.public.apt.gpg.key \
-&& echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/hyperhdr.public.apt.gpg.key] https://awawa-dev.github.io $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/hyperhdr.list > /dev/null \
-&& sudo apt update \
-&& sudo apt install hyperhdr -y
-```   
+    ```bash
+    type -p curl >/dev/null || sudo apt install curl -y
+    curl -fsSL https://awawa-dev.github.io/hyperhdr.public.apt.gpg.key | sudo dd of=/usr/share/keyrings/hyperhdr.public.apt.gpg.key \
+    && sudo chmod go+r /usr/share/keyrings/hyperhdr.public.apt.gpg.key \
+    && echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/hyperhdr.public.apt.gpg.key] https://awawa-dev.github.io $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/hyperhdr.list > /dev/null \
+    && sudo apt update \
+    && sudo apt install hyperhdr -y
+    ```   
 
 2) **Upgrade**  
 
