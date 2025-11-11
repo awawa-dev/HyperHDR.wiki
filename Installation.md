@@ -109,7 +109,7 @@ SSH and SPI are enabled on default.
 
 - Download the package from HyperHDR Github release section to the current ```tmp``` directory.
     - Raspberry Pi OS 32bits choose ````armhf```` suffix. For example:  
-      ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v22.0.0/HyperHDR-22.0.0-Linux-arhmhf.deb````
+      ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v22.0.0/HyperHDR-22.0.0-Linux-armhf.deb````
 
     - Raspberry Pi OS 64bits choose ````arm64```` suffix. For example:  
       ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v22.0.0/HyperHDR-22.0.0-Linux-arm64.deb````
