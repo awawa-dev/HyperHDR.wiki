@@ -109,32 +109,27 @@ SSH and SPI are enabled on default.
 
 - Connect to your Linux OS using SSH client (putty) or using keyboard/monitor. Log in with your default user.  
 
-- First uninstall the previous version of HyperHDR (if applied):  \
-````$sudo apt remove hyperhdr````
+- First uninstall the previous version of HyperHDR (if applied):  ````$sudo apt remove hyperhdr````
 
-- Go to the tmp directory :  \
-````$cd /tmp````
+- Go to the tmp directory:  ````$cd /tmp````
 
 - Download the package from HyperHDR Github release section to the current ```tmp``` directory.
-    - Raspberry Pi Zero,1,2 or 32bits OS: choose ````v6l```` suffix. For example:  \
-      ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v19.0.0.0/HyperHDR-19.0.0.0-Linux-armv6l.deb````
+    - Raspberry Pi OS 32bits choose ````armhf```` suffix. For example:  
+      ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v22.0.0/HyperHDR-22.0.0-Linux-arhmhf.deb````
 
-    - Raspberry Pi Zero 2W, 3 and 4 (64bits OS only): choose ````aarch64```` suffix. For example:  \
-      ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v19.0.0.0/HyperHDR-19.0.0.0-Linux-aarch64.deb````
+    - Raspberry Pi OS 64bits choose ````arm64```` suffix. For example:  
+      ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v22.0.0/HyperHDR-22.0.0-Linux-arm64.deb````
 
-    - Generic x86 Linux: choose ````x86_64```` suffix. For example:  \
-      ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v19.0.0.0/HyperHDR-19.0.0.0-Linux-x86_64.deb````
+    - Generic x86 Linux: choose ````amd64```` suffix. For example:  
+      ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v22.0.0/HyperHDR-22.0.0-Linux-amd64.deb````
   
-- Install the package that you have downloaded from the current directory.  \
-     For example: ````$sudo apt install ./HyperHDR-19.0.0.0-Linux-aarch64.deb````
+- Install the package that you have downloaded from the current directory, ex: ````$sudo apt install ./HyperHDR-22.0.0-Linux-arm64.deb````
 
 - HyperHDR should be up and running on the 8090 (HTTP) or 8092 (HTTPS) port.
 
-- If the WWW panel is out of reach then run the following command to check what's happening:  \
-````$/usr/bin/hyperhdr -d````  
+- If the WWW panel is out of reach then run the following command to check what's happening: ````$/usr/bin/hyperhdr -d````  
 
-- To start/stop HyperHDR service on Raspberry Pi execute:  \
-````$sudo systemctl start/stop hyperhdr@pi.service````
+- To start/stop HyperHDR service on Raspberry Pi execute: ````$sudo systemctl start/stop hyperhdr@pi.service````
   
 ## macOS
 
