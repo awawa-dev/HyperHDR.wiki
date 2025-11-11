@@ -30,7 +30,7 @@ For very old Raspberry Pi platforms based on the ARMv6 architecture, like the Ra
     ```bash
     sudo apt remove hyperhdr
     ```
-  Add HyperHDR repository and install the application:<br>
+  Add HyperHDR repository and install the application:  
     ```bash
     type -p curl >/dev/null || sudo apt install curl -y
     curl -fsSL https://awawa-dev.github.io/hyperhdr.public.apt.gpg.key | sudo dd of=/usr/share/keyrings/hyperhdr.public.apt.gpg.key \
