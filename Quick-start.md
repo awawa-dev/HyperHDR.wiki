@@ -28,23 +28,10 @@ Although the use of WiFi LED drivers tempts with simplicity, in fact, for the en
 > [!NOTE]
 >
 >    - Use the highest framerate for your USB grabber. GENERAL RULE: HIGHEST FRAMERATE, LOWEST RESOLUTION. 
->    - Choose YUV/NV12/RGB codec for your grabber instead of MJPEG.  
->      Note: some low quality USB3.0 OS drivers (Rpi4 is not affected) can cause higher CPU usage for YUV/NV12/RGB.  
->      In that case try to switch to MJPEG and monitor the performance.
->    - Do not set high capturing resolutions like 1080p: they have little effect for your ambient lightning but they
->      drain resources. Avoid grabbers without a scaler offering only very high capturing resolution or MJPEG only codec.
->    - Check your video processing logs updated every minute: if the video processing latency exceeds ~10-20ms
->      then you probably want to lower it down. Lower your capturing resolution or use 'Quarter of frame mode'.
->    - If your CPU usage is near 100% for single core unit (or 400% for 4 cores Rpi 2/3/4) then consider
->      reducing the frame-rate. It the grabber doesn't offer lower rate use 'Software frame skipping' option.
->    - Keep your 'Smoothing' processing settings realistic. Don't use 80Hz Smoothing refresh rate if your 
->      old Arduino LED driver can output only 20Hz. 
->    - If you are unsure about your Smoothing configuration and experience LED lag, please disable this module. If it helps 
->      then turn it on again and start carefully experimenting with your settings starting with
->      delay around 50ms and refresh rate ~20-50Hz.
-
-
-![single_scheme](https://user-images.githubusercontent.com/69086569/218279859-14ec558e-24b9-4e16-b6a6-3587d68a8619.png)
+>    - Definitely the best image quality after LUT calibration is provided by the raw P010 codec. In the case of SDR, you can also try using NV12 (or YUV) or MJPEG, although a lot depends on how much the grabber's processing will "damage" the signal. An example of how easily even an SDR signal can be ruined by improper firmware "improved" by sellers or its default settings are the MS2109 and MS2130 grabbers, although there are certain remedies available for them.
+>    - Do not set high capturing resolutions like 1080p: they have little effect for your ambient lightning but they drain resources. If you are using the NV12 format, you can safely scale the image down to 25% in the grabber settings, as this format already contains redundant brightness data at the expense of color.
+>    - Because the speed of communication between the unit and the video grabber affects delays, we strongly recommend using hosts and grabbers that support USB 3.0. Therefore, as a minimum, we consider platforms like the N100 or Raspberry Pi 4. Of course, you can also use USB 2.0 grabbers, but initially, you must accept an additional approx. 50ms lag compared to USB 3.0 systems. This is a purely hardware limitation.
+>    - Maintain realistic "Smoothing" processing settings. Do not use a 60 Hz refresh rate for smoothing, for example, if your LED driver based on Arduino or using integration with Home Assistant or ZigBee can only output 20-25 Hz. Otherwise, you will clog the communication.
 
 ----
 
