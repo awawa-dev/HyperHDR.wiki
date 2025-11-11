@@ -103,9 +103,9 @@ SSH and SPI are enabled on default.
 
 - Connect to your Linux OS using SSH client (putty) or using keyboard/monitor. Log in with your default user.  
 
-- First uninstall the previous version of HyperHDR (if applied):  ````$sudo apt remove hyperhdr````
+- First uninstall the previous version of HyperHDR (if applied):  ````sudo apt remove hyperhdr````
 
-- Go to the tmp directory:  ````$cd /tmp````
+- Go to the tmp directory:  ````cd /tmp````
 
 - Download the package from HyperHDR Github release section to the current ```tmp``` directory.
     - Raspberry Pi OS 32bits choose ````armhf```` suffix. For example:  
