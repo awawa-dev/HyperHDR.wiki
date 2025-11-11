@@ -65,7 +65,7 @@ For the Raspberry Pi, we provide a ready-to-use SD card image with a pre-patched
 
 ---
 
-## 🟡 Hardware all-in-one setup: USB Grabber with Built-In Splitter (no HDCP)
+## 🟡 Hardware all-in-one setup: USB Grabber with built-in splitter (no HDCP)
 
 | Category | Model | Specs |
 |-----------|--------|-------|
