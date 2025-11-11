@@ -56,10 +56,8 @@ If you create your own user during setup with the Raspberry Pi Imager tool, it w
 Old manual: 
 <details>
 - Download and extract the SD image from HyperHDR github release repository. 7-zip is recommended.  
-    
-    - Raspberry Pi Zero (not Zero 2 W), RPi 1, 2 can run only 32bit version: ````SD-card-image-32bits-armv6l.img.xz````    
-
-    - Raspberry Pi Zero 2 W, RPi 2 (rev. 1.2), 3 and 4 choose faster 64bit version: ````SD-card-image-64bits-aarch64.img.xz````
+       
+- Assuming you have Raspberry Pi Zero 2 W, RPi 2 (rev. 1.2), 3, 4 5 or newer choose 64bit OS version: ````SD-card-image-64bits-aarch64.img.xz````
 
 - Download Rufus
 
