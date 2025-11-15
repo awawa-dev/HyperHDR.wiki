@@ -3,7 +3,7 @@
 
 ## Windows
 
-- Download HyperHDR installer for Windows from HyperHDR github project. \
+- Download HyperHDR installer for Windows from HyperHDR github project.  
 For example: ````HyperHDR-22.0.0-Windows-AMD64.exe````
 
 - Uninstall previous version of HyperHDR (if applied). 
@@ -73,7 +73,7 @@ Our SD image includes pre-installed HyperHDR with P010 Kernel Fix. We only suppo
 - After the image is written successfully probably you want to configure the Wifi connection for Raspberry Pi.
 
 - Debian Trixie expects Wi-Fi configuration to be in a file named `wifi.nmconnection` located on the SD card (drive named `bootfs`). Open this file and edit its contents. For example:
-  ````
+  ```
   # Uncomment everything below this line and set your ssid and password
   [connection]
   id=wifi
@@ -98,15 +98,14 @@ Our SD image includes pre-installed HyperHDR with P010 Kernel Fix. We only suppo
   method=auto
 
   [proxy]
-  ````
+  ```
 
 - Take the SD out of the card reader and put it into the Raspberry Pi.
-- It is recommended to reboot the system after first boot because the user (pi) is just created then and the service may be unavailable during that session.
   
-After boot default host name is: **HyperHDR**  
+After boot default host name is: **hyperhdr**  
 Connect to the www panel using port 8090 (HTTP) or 8092 (HTTPS).  
-Default user is: ````pi````  
-Default password is: ````raspberry````  
+Default user is: `pi`  
+Default password is: `raspberry`  
 For security reasons, you may consider changing the password for *pi* user after the first boot. :warning:  
 SSH and SPI are enabled on default.  
 
