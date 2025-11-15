@@ -2,7 +2,7 @@
 - Software installation
     - [Windows](Installation#windows)
     - [LibreELEC](LibreELEC)
-    - [Linux/Debian and Ubuntu repository](Installation#debian-and-ubuntu-apt-repository)
+    - [Linux/Debian&Ubuntu repository](Installation#debian-and-ubuntu-apt-repository)
     - [Linux/RaspberryPi SD card](Installation#raspberrypi-os-sd-card-image-installation)
     - [Linux/general](Installation#linux)
     - [macOS](Installation#macos)    
