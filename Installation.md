@@ -53,23 +53,17 @@ For very old Raspberry Pi platforms based on the ARMv6 architecture, like the Ra
 
 ---
 
-## RaspberryPi OS (SD card image installation)
+## Custom Raspberry Pi OS Distribution (Pre-installed HyperHDR with P010 Kernel Fix)
 
-> [!WARNING]
-> Deprecated since the latest Raspberry Pi OS based on Debian Bookworm. It forces the use of the Raspberry Pi Imager tool, which probably improves their collection of statistics or telemetry data. Wifi configuration in `wpa_supplicant.conf` doesn't work anymore because of Raspberry Pi OS uses now Network Manager (nmcli) with no alternative for head-less configuration currently.  
-If you create your own user during setup with the Raspberry Pi Imager tool, it will override our default user `pi` and the HyperHDR service won't start/ In such case reinstall HyperHDR.
-
-Old manual: 
-<details>
 - Download and extract the SD image from HyperHDR github release repository. 7-zip is recommended.  
        
-- Assuming you have Raspberry Pi Zero 2 W, RPi 2 (rev. 1.2), 3, 4 5 or newer choose 64bit OS version: ````SD-card-image-64bits-aarch64.img.xz````
+- We only support the 64-bit architecture, which allows our application to achieve its maximum performance.
 
-- Download Rufus
+- Download Rufus. We do not recommend using the Raspberry Pi Imager for this installation, as it may interfere with certain settings, including the HyperHDR startup service.
 
 - Insert prepared SD to the reader. Check the reader's letter assigned in Windows.
 
-- Run Rufus
+- Run Rufus: [link](https://github.com/pbatard/rufus/releases/latest)
   
 ![obraz](https://user-images.githubusercontent.com/69086569/133665333-e168b579-aadd-43a3-ac29-825baeecf259.png)
   
@@ -102,8 +96,6 @@ Default user is: ````pi````
 Default password is: ````raspberry````  
 For security reasons, you may consider changing the password for *pi* user after the first boot. :warning:  
 SSH and SPI are enabled on default.  
-
-</details>
 
 ---
 
