@@ -105,7 +105,7 @@ bin/Release/hyperhdr -d
 
 ### LibreELEC 
 
-You can find the add-on sources here on branches of my LibreELEC fork: https://github.com/awawa-dev/LibreELEC.tv/ For example `libreelec-11.0-hyperhdr` branch. Adjust HyperHDR package properties in `packages/addons/service/hyperhdr/package.mk` Follow LibreELEC's manual on how to build the image. For example: 
+You can find the add-on sources here on branches of my LibreELEC fork: [link](https://github.com/awawa-dev/LibreELEC.tv) For example `libreelec-11.0-hyperhdr` branch. Adjust HyperHDR package properties in `packages/addons/service/hyperhdr/package.mk` Follow LibreELEC's manual on how to build the image. For example: 
 
 LibreELEC 11/RPi:
 ```
@@ -129,7 +129,7 @@ PROJECT=Generic DEVICE=Generic ARCH=x86_64 ./scripts/create_addon hyperhdr
 
 # Build a HyperHDR installer for any supported Linux system on any system using Docker
 
-All you need is Docker and bash, which is available on every supported system, even on Windows where you only need to enable "Windows Subsystem for Linux". You don't need to install any packages to build HyperHDR because the script uses Docker images provided by https://github.com/awawa-dev/HyperDockerBuilder which contain everything you need to build the installer. Thanks to this, you can compile eg. the aarch64 HyperHDR installer for Raspberry Pi even on a PC. Run the `build.sh` script in the main directory.
+All you need is Docker and Bash, which are available on every supported system — even on Windows, where you only need to enable "Windows Subsystem for Linux". You don’t need to install any additional packages to build HyperHDR, because the script uses Docker images provided by [HyperDockerBuilder](https://github.com/awawa-dev/HyperDockerBuilder), which contain everything required to create the installer. Thanks to this, you can compile, for example, the aarch64 HyperHDR installer for Raspberry Pi directly on a PC. To start, run the `build.sh` script in the main directory.
 
 ```console
 pi@ubuntu:~/hyperhdr$ ./build.sh 
