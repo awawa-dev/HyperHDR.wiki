@@ -1,5 +1,7 @@
 
-HyperHDR has a built-in tool thanks to which you can quickly generate the necessary commands with a few clicks of the mouse. With it, you can remotely control some HyperHDR functions, turn devices such as USB grabbers or LEDs on or off, etc.
+HyperHDR interface includes a simple built‑in form that automatically generates the necessary commands with just a few clicks. This tool makes it easy to remotely control selected HyperHDR functions, for example switching USB grabbers or LEDs on and off, without having to type commands manually. It does not require in‑depth knowledge of the API or programming skills, since the form handles everything for you.  
+
+JSON commands can be delivered via HTTP/HTTPS using GET or POST methods, and they can also be sent through MQTT, provided that you have configured the broker connection in HyperHDR.
 
 ![obraz](https://github.com/awawa-dev/HyperHDR/assets/69086569/7ba65418-6524-4070-8677-58c7f4ec6ee7)
 
