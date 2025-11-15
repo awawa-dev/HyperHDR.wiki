@@ -16,7 +16,7 @@
     - [Zigbee2MQTT lights configuration](Zigbee2MQTT-lights)
     - [Home Assistant lights](Home-Assistant-lights)
     - [Hue gradient light strips](Hue-Entertainment-API-v2)
-    - [HyperSerial: HyperSerialPico and others](HyperSerial)
+    - [HyperSerial꞉ HyperSerialPico and others](HyperSerial)
 - [Infinite Color Engine 🆕](Infinite-color-engine)
 - [Compiling HyperHDR](Compiling-HyperHDR)
 - [FAQ](FAQ)
