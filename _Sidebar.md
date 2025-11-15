@@ -16,7 +16,7 @@
     - [Zigbee2MQTT lights configuration](Zigbee2MQTT-lights)
     - [Home Assistant lights](Home-Assistant-lights)
     - [Detailed Philips Hue v2 configuration](Philips-Hue-v2)
-    - [HyperSerialEsp8266/ESP32/Pico](HyperSerial)
+    - [HyperSerial eg. HyperSerialPico](HyperSerial)
 - [Infinite Color Engine 🆕](Infinite-color-engine)
 - [Compiling HyperHDR](Compiling-HyperHDR)
 - [FAQ](FAQ)
