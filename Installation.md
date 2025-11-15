@@ -55,7 +55,7 @@ For very old Raspberry Pi platforms based on the ARMv6 architecture, like the Ra
 
 ## HyperHDR custom Raspberry Pi OS Distribution
 
-Our SD image includes pre-installed HyperHDR with P010 Kernel Fix. We only support the 64-bit architecture, which allows our application to achieve its maximum performance.
+Our SD image includes pre-installed HyperHDR with P010 Kernel Fix. The system image is built in the [https://github.com/awawa-dev/P010_for_V4L2](https://github.com/awawa-dev/P010_for_V4L2) repository thanks to Github Action and Raspberry Pi OS base image. We only support the 64-bit architecture, which allows our application to achieve its maximum performance.
 
 - Download and extract the SD image from HyperHDR Github release repository. 7-zip is recommended.  
 
