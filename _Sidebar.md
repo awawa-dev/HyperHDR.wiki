@@ -8,7 +8,7 @@
     - [macOS](Installation#macos)    
 - Configurations
     - [Quick start](Quick-start)
-    - [Video source calibration](LUT-calibration)
+    - [Video source LUT calibration](LUT-calibration)
     - [P010 high quality video format](P010-video-format)
     - [Automatic tone mapping](Automatic-tone-mapping)
     - [Software grabber (Windows)](DirectX-11-software-grabber)
@@ -16,7 +16,7 @@
     - [Zigbee2MQTT lights](Zigbee2MQTT-lights)
     - [Home Assistant lights](Home-Assistant-lights)
     - [Hue gradient light strips](Hue-Entertainment-API-v2)
-    - [HyperSerial꞉ HyperSerialPico and others](HyperSerial)
+    - [HyperSerialPico and others](HyperSerial)
 - [Infinite Color Engine 🆕](Infinite-color-engine)
 - [Compiling HyperHDR](Compiling-HyperHDR)
 - [FAQ](FAQ)
