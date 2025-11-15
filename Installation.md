@@ -53,18 +53,16 @@ For very old Raspberry Pi platforms based on the ARMv6 architecture, like the Ra
 
 ---
 
-## Custom Raspberry Pi OS Distribution (Pre-installed HyperHDR with P010 Kernel Fix)
+## HyperHDR custom Raspberry Pi OS Distribution
 
-- Download and extract the SD image from HyperHDR github release repository. 7-zip is recommended.  
-       
-- We only support the 64-bit architecture, which allows our application to achieve its maximum performance.
+It includes pre-installed HyperHDR with P010 Kernel Fix. We only support the 64-bit architecture, which allows our application to achieve its maximum performance.
 
-- Download Rufus. We do not recommend using the Raspberry Pi Imager for this installation, as it may interfere with certain settings, including the HyperHDR startup service.
+- Download and extract the SD image from HyperHDR Github release repository. 7-zip is recommended.  
+
+- Download Rufus: [link](https://github.com/pbatard/rufus/releases/latest). We do not recommend using the Raspberry Pi Imager for this installation, as it may interfere with certain settings, including the HyperHDR startup service.
 
 - Insert prepared SD to the reader. Check the reader's letter assigned in Windows.
 
-- Run Rufus: [link](https://github.com/pbatard/rufus/releases/latest)
-  
 ![obraz](https://user-images.githubusercontent.com/69086569/133665333-e168b579-aadd-43a3-ac29-825baeecf259.png)
   
     - Select the img file that you extracted from the downloaded archive.
