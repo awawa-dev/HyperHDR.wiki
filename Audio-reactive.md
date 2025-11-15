@@ -1,7 +1,6 @@
-
 ## Configuring and enabling sound visualization effects
 
-One of unique HyperHDR feature is sound visualization on your ambient ecosystem. Digital capture devices are preferred as there is no analog sound filter at input available in the current version. To make it work you must make sure that the grabber receive audio stream. Be aware that some amplifiers like Denon can block it in typical configuration (use of ARC/EARC is necessary then).
+One of HyperHDR’s unique features is visualization based on sound amplitude and frequency in your ambient ecosystem using a USB grabber. PCM digital capture devices are preferred, as there is no analog sound filter available at the input in the current version. To make it work, you must ensure that the grabber receives an **PCM** audio stream. Be aware that some amplifiers, like Denon, may block it in a typical configuration (using ARC/eARC is necessary in that case).
 
 Let's configure the hardware first in the 'Effect' tab. On the following screen I selected Ezcap 269 device. Do not confuse it with some other system devices.
 ![obraz](https://user-images.githubusercontent.com/69086569/169655167-b6d0b8e0-2b13-4175-8fcb-74c5dbc508f5.png)  
