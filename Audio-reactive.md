@@ -1,17 +1,17 @@
-## Configuring and enabling sound visualization effects
-
 One of HyperHDR’s unique features is visualization based on sound amplitude and frequency in your ambient ecosystem using a USB grabber. PCM digital capture devices are preferred, as there is no analog sound filter available at the input in the current version. To make it work, you must ensure that the grabber receives an **PCM** audio stream. Be aware that some amplifiers, like Denon, may block it in a typical configuration (using ARC/eARC is necessary in that case).
 
-Let's configure the hardware first in the 'Effect' tab. On the following screen I selected Ezcap 269 device. Do not confuse it with some other system devices.
+---
+
+Let's configure the hardware first in the 'Effect' tab. On the following screen I selected Ezcap 269 device. Do not confuse it with some other system devices.  
 ![obraz](https://user-images.githubusercontent.com/69086569/169655167-b6d0b8e0-2b13-4175-8fcb-74c5dbc508f5.png)  
 
-Next we need to enable 'Activate' option and save our settings.
+Next we need to enable 'Activate' option and save our settings.  
 ![obraz](https://user-images.githubusercontent.com/69086569/169655179-97e89a51-647c-44cf-a3c3-01ddcbc7bd91.png)
 
-Navigate to the 'Remote control' tab and turn on video preview to verify result.
+Navigate to the 'Remote control' tab and turn on video preview to verify result.  
 ![obraz](https://user-images.githubusercontent.com/69086569/169655195-7761ae69-c7dc-4fef-bf7f-3b12bc393c25.png)
 
-For the beginning use 'Equalizer' from the list to test if everything works OK.
+For the beginning use 'Equalizer' from the list to test if everything works OK.  
 ![obraz](https://user-images.githubusercontent.com/69086569/169655208-78750b25-8295-4fd3-8ed1-a94c6be4e742.png)  
 
 If you activated & set up your grabber correctly and it receives a audio stream you should see jumping equalizer's bars.
