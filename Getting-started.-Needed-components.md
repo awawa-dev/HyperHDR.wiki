@@ -54,12 +54,14 @@ You’ll need a **reliable HDMI splitter or matrix**. Based on our own experienc
 
 You should connect the TV to Ezcoo Output 1 and the grabber to Output 2. Disable the scaler for Output 1 and enable it for Output 2. Make sure the Ezcoo is set to EDID copy mode.
 
+Enabling the scaler will allow you to adjust the video stream at its output to match the capabilities of the capture device, including, for example, changing 4K60 to 1080p60 (or 4K120 to 1080p120, if both the scaler and the grabber support it).
+
 Compatible grabbers in this setup
 
 | Category | Model | Specs / Notes |
 |-----------|--------|---------------|
-| 🏆 **High-End** | `UGREEN 25173` | The P010 codec makes a huge difference.<br/>P010 works only in Windows and Linux with patched kernel. |
-| ⚙️ **Lower-End** | `MS2130` | Flash our **tested firmware**.<br/>Factory firmware may be broken. |
+| 🏆 **High-End** | `UGREEN 25173` | SDR/HDR, 4K60, VRR, P010 codec<br/>The P010 codec makes a huge difference.<br/>P010 works only in Windows and Linux with patched kernel. |
+| ⚙️ **Lower-End** | `MS2130` | SDR (HDR and limited support for 1080p120 with a help from HDMI splitter), max 4K30, HDMI 1.4b only<br/>Flash our **tested firmware**.<br/>Factory firmware may be broken. |
 
 For the Raspberry Pi, we provide a ready-to-use SD card image with a pre-patched kernel (based on Raspberry Pi OS) that supports the grabber’s P010 codec out of box.
 
