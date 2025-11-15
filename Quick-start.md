@@ -198,25 +198,3 @@ The statistics are available on the main HyperHDR application page (the 'Overvie
 7. If smoothing processing is enabled, it can increase or decrease the frame rate of the stream delivered by the instance. The result is then routed to the final LED device driver.
 8. Light source/LED strip driver. Here you have information on how many frames were received directly from the smoothing unit or from the instance, and how many actually went to the device. Note that some protocols do not guarantee that the frames actually arrived on the device, e.g. UDP used by WLED or the Philips Hue Entertainment API (and no error will be detected or reported).
 
-----
-
-## Remotely controlling HyperHDR (JsonAPI)
-
-HyperHDR has a built-in tool thanks to which you can quickly generate the necessary commands with a few clicks of the mouse. With it, you can remotely control some HyperHDR functions, turn devices such as USB grabbers or LEDs on or off, etc.
-
-![obraz](https://github.com/awawa-dev/HyperHDR/assets/69086569/7ba65418-6524-4070-8677-58c7f4ec6ee7)
-
-For example:
-
-You can remotely control the HDR tone mapping state using for example Home Automation system. If you are using Home Assistant and Denon amplifier, it's possible to automatically switch it depending on the actual video stream format (example).
-
-Turning HDR tone mapping OFF:
-````http://IP_OF_HYPERHDR:8090/json-rpc?request={%22command%22%3A%22videomodehdr%22%2C%22HDR%22%3A0}````
-
-
-Turning HDR tone mapping ON:
-````http://IP_OF_HYPERHDR:8090/json-rpc?request={%22command%22%3A%22videomodehdr%22%2C%22HDR%22%3A1}````
-
-
-Getting HDR tone mapping state (search for videomodehdr property):
-````http://IP_OF_HYPERHDR:8090/json-rpc?request={%22command%22%3A%22serverinfo%22}````
