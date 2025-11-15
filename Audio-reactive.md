@@ -1,0 +1,27 @@
+
+## Configuring and enabling sound visualization effects
+
+One of unique HyperHDR feature is sound visualization on your ambient ecosystem. Digital capture devices are preferred as there is no analog sound filter at input available in the current version. To make it work you must make sure that the grabber receive audio stream. Be aware that some amplifiers like Denon can block it in typical configuration (use of ARC/EARC is necessary then).
+
+Let's configure the hardware first in the 'Effect' tab. On the following screen I selected Ezcap 269 device. Do not confuse it with some other system devices.
+![obraz](https://user-images.githubusercontent.com/69086569/169655167-b6d0b8e0-2b13-4175-8fcb-74c5dbc508f5.png)  
+
+Next we need to enable 'Activate' option and save our settings.
+![obraz](https://user-images.githubusercontent.com/69086569/169655179-97e89a51-647c-44cf-a3c3-01ddcbc7bd91.png)
+
+Navigate to the 'Remote control' tab and turn on video preview to verify result.
+![obraz](https://user-images.githubusercontent.com/69086569/169655195-7761ae69-c7dc-4fef-bf7f-3b12bc393c25.png)
+
+For the beginning use 'Equalizer' from the list to test if everything works OK.
+![obraz](https://user-images.githubusercontent.com/69086569/169655208-78750b25-8295-4fd3-8ed1-a94c6be4e742.png)  
+
+If you activated & set up your grabber correctly and it receives a audio stream you should see jumping equalizer's bars.
+![obraz](https://user-images.githubusercontent.com/69086569/169655217-ed53c4ce-488b-487d-9e79-99adfe3a34ac.png) 
+
+If they are flat something is wrong. In 99% cases your grabber doesn't receive a sound. Navigate to the 'Logs' tab to confirm it. Otherwise you can have fun with other music effects. See them in the video visualizer to know how they work.
+
+Let's see the logs...
+
+![obraz](https://user-images.githubusercontent.com/69086569/169655291-6a77eb96-9f76-4f5a-a6e1-9a908cac3f5b.png)
+
+It's a final confirmation: you have enabled some audio device and it works but it provides no sound...only silence. Maybe you've selected wrong device but more probably there is no sound on the grabber's input.
