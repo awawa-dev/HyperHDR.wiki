@@ -71,7 +71,7 @@ For the Raspberry Pi, we provide a ready-to-use SD card image with a pre-patched
 
 | Category | Model | Specs |
 |-----------|--------|-------|
-| 🏆 **High-End** | `UGREEN 25173` | SDR/HDR, 4K60, VRR, P010 codec |
+| 🏆 **High-End** | `UGREEN 25173` | SDR/HDR, 4K60/1080P240, VRR, P010 codec |
 | ⚙️ **Lower-End** | `MS2131` | SDR, max 4K30, HDMI 1.4b only |
   
 > [!WARNING]  
