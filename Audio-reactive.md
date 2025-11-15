@@ -20,9 +20,7 @@ If you activated & set up your grabber correctly and it receives a audio stream 
 
 ---
 
-If they are flat something is wrong. In 99% cases your grabber doesn't receive a sound. Navigate to the 'Logs' tab to confirm it. Otherwise you can have fun with other music effects. See them in the video visualizer to know how they work.  
-
-Let's see the logs...  
+If the bars are standing still flat, something is wrong. It almost always means that your grabber is not receiving sound or the driver is unable to handle the given format (e.g., Dolby Audio instead of PCM) or the capture frequency (22kHz). Using the 'Equalizer' audio effect go to the 'Logs' tab to confirm this...  
 
 ![obraz](https://user-images.githubusercontent.com/69086569/169655291-6a77eb96-9f76-4f5a-a6e1-9a908cac3f5b.png)
 
