@@ -60,8 +60,8 @@ Compatible grabbers in this setup
 
 | Category | Model | Specs / Notes |
 |-----------|--------|---------------|
-| 🏆 **High-End** | `UGREEN 25173` | SDR/HDR, 4K60, VRR, P010 codec<br/>The P010 codec makes a huge difference.<br/>P010 works only in Windows and Linux with patched kernel. |
-| ⚙️ **Lower-End** | `MS2130` | SDR (HDR and limited support for 1080p120 with a help from HDMI splitter), max 4K30, HDMI 1.4b only<br/>Flash our **tested firmware**.<br/>Factory firmware may be broken. |
+| 🏆 **High‑End** | `UGREEN 25173` | SDR/HDR, 4K60, VRR, P010 codec<br/>The P010 codec makes a huge difference.<br/>P010 works only in Windows and Linux with patched kernel. |
+| ⚙️ **Lower‑End** | `MS2130` | SDR (HDR and limited support for 1080p120 with a help from HDMI splitter), max 4K30, HDMI 1.4b only<br/>Flash our **tested firmware**.<br/>Factory firmware may be broken. |
 
 For the Raspberry Pi, we provide a ready-to-use SD card image with a pre-patched kernel (based on Raspberry Pi OS) that supports the grabber’s P010 codec out of box.
 
