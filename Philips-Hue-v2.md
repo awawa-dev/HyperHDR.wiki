@@ -1,4 +1,4 @@
-HyperHDR v19 supports now Hue gradient light strips using new Entertainment API V2, which should also work with other types of Philips lamps. You will need Philips Hue app to configure your lights and the bridge first. For Android you can find it here: https://play.google.com/store/apps/details?id=com.philips.lighting.hue2
+HyperHDR supports Hue gradient light strips using the new Entertainment API V2, which should also work with other types of Philips lamps. You will need the Philips Hue app to configure your lights and bridge first. For Android, you can find it here: [link](https://play.google.com/store/apps/details?id=com.philips.lighting.hue2)
 
 ![obraz](https://user-images.githubusercontent.com/69086569/219888606-7a4ee792-380b-4435-b962-ecc93c956e63.png)
 
