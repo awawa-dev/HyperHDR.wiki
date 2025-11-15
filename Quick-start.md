@@ -4,12 +4,11 @@
 2. [HyperHDR basics](#first-steps)
 3. [How to create and enable your first LED strip (instance)](#configuring-the-led-strip)
 4. [Manual LED layout editing and testing](#manual-led-layout-and-testing)
-5. [Smoothing and anti-flickering filter](#smoothing-anti-flickering-filter)
-6. [Add your second instance e.g. Philips Hue lamps](#second-instance-philips-hue-lamps)
-7. [Configuring and testing your USB video grabber](#configuring-video--system-grabber)
-8. [Synchronization between different HyperHDR devices (e.g. Windows PC and RPi)](#synchronization-between-different-hyperhdr-devices)
-9. [How to read HyperHDR statistics](#how-to-read-hyperhdr-statistics)
-10. [Infinite Color Engine 🆕](Infinite-color-engine)
+5. [Add your second instance e.g. Philips Hue lamps](#second-instance-philips-hue-lamps)
+6. [Configuring and testing your USB video grabber](#configuring-video--system-grabber)
+7. [Synchronization between different HyperHDR devices (e.g. Windows PC and RPi)](#synchronization-between-different-hyperhdr-devices)
+8. [How to read HyperHDR statistics](#how-to-read-hyperhdr-statistics)
+9. [Infinite Color Engine 🆕](Infinite-color-engine)
   
 ## Performance pro-tips:
   
@@ -83,22 +82,6 @@ If you are not satisfied with the automatically generated layout, you can correc
 Use 'Identify' to test a particular diode or check its physical location. This will cause it to blink for a few seconds.
 
 ![obraz](https://github.com/awawa-dev/HyperHDR/assets/69086569/3f78dee3-78ec-42f6-953e-fd1bdcdc78a2)
-
-----
-
-## Smoothing anti-flickering filter
-Without it you may experience disturbing subtle flickering on the dark scenes. It's caused by the video source or video player aggressive dithering with a combination of high refresh rate on the LED strip. It's detailed described on the configuration page (`Image processing` tab).
-
-![obraz](https://github.com/awawa-dev/HyperHDR/assets/69086569/fe2c93db-bd5c-40cf-a333-efe051961a3f)
-
-You can see how the problem manifests on the following clip and how is resolved on the second one when anti-flickering filter is enabled with relaxed settings: threshold = 32 and minimal step = 2 (you may need to increase it on your system) . Capturing video at such conditions is a difficult task for the phone camera to maintain colors but at least luminescence's changes are visible on these samples. New smoothing algorithm 'Alternative Linear' was used. It was introduced in v16 and it is similar to the standard 'Linear' but at the end of transition the decay effect is reduced.
-
-**Live example:**
-
-Flickering appears at 00:07 and at the 00:18 
-[flickering without the filter](https://streamable.com/nvrioi)
-and the flickering issue is resolved on the same video source with new anti-flickering filter: 
-[no flickering with the filter](https://streamable.com/zutven)
 
 ----
 
