@@ -12,6 +12,7 @@
     - [P010 HDR high quality video format](P010-video-format)
     - [Automatic tone mapping](Automatic-tone-mapping)
     - [Software grabber (Windows)](DirectX-11-software-grabber)
+    - [Audio-reactive lighting effects](Audio-reactive)
     - [Zigbee2MQTT lights configuration](Zigbee2MQTT-lights)
     - [Home Assistant lights](Home-Assistant-lights)
     - [Detailed Philips Hue v2 configuration](Philips-Hue-v2)
