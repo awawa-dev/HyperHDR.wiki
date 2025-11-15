@@ -10,8 +10,7 @@
 8. [Synchronization between different HyperHDR devices (e.g. Windows PC and RPi)](#synchronization-between-different-hyperhdr-devices)
 9. [How to read HyperHDR statistics](#how-to-read-hyperhdr-statistics)
 10. [JsonAPI for remotely controlling HyperHDR](#remotely-controlling-hyperhdr-jsonapi)
-11. [Configuring and testing audio effects](#configuring-and-enabling-sound-visualization-effects)
-12. [Infinite Color Engine :new:](Infinite-color-engine)
+11. [Infinite Color Engine :new:](Infinite-color-engine)
   
 ## Performance pro-tips:
   
