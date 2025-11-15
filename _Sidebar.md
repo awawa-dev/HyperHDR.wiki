@@ -16,6 +16,7 @@
     - [Zigbee2MQTT lights](Zigbee2MQTT-lights)
     - [Home Assistant lights](Home-Assistant-lights)
     - [JSON API](JSON-API)
+    - [Instance synchronization](Instance-synchronization)
     - [Hue gradient light strips](Hue-Entertainment-API-v2)
     - [HyperSerialPico and others](HyperSerial)
 - [Infinite Color Engine 🆕](Infinite-color-engine)
