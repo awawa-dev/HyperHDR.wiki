@@ -9,8 +9,7 @@
 7. [Configuring and testing your USB video grabber](#configuring-video--system-grabber)
 8. [Synchronization between different HyperHDR devices (e.g. Windows PC and RPi)](#synchronization-between-different-hyperhdr-devices)
 9. [How to read HyperHDR statistics](#how-to-read-hyperhdr-statistics)
-10. [JsonAPI for remotely controlling HyperHDR](#remotely-controlling-hyperhdr-jsonapi)
-11. [Infinite Color Engine 🆕](Infinite-color-engine)
+10. [Infinite Color Engine 🆕](Infinite-color-engine)
   
 ## Performance pro-tips:
   
