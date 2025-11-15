@@ -62,14 +62,12 @@ Our SD image includes pre-installed HyperHDR with P010 Kernel Fix. The system im
 - Download Rufus: [link](https://github.com/pbatard/rufus/releases/latest). We do not recommend using the Raspberry Pi Imager for this installation, as it may interfere with certain settings, including the HyperHDR startup service.
 
 - Insert prepared SD to the reader. Check the reader's letter assigned in Windows.  
-
-  <img width="348" height="405" alt="obraz" src="https://github.com/user-attachments/assets/51eb38f6-2e60-40f6-b1e3-9375da2bcb02" /><br/>
+  <br/><img width="348" height="405" alt="obraz" src="https://github.com/user-attachments/assets/51eb38f6-2e60-40f6-b1e3-9375da2bcb02" /><br/>
   <ol type="1">
     <li>Select the img file that you extracted from the downloaded archive</li>
     <li>Verify that the program selected correct SD card drive's letter</li>
     <li>Click 'Start' to begin the process of writing</li>
   </ol>
-
 - After the image is written successfully probably you want to configure the Wifi connection for Raspberry Pi.
 
 - Debian Trixie expects Wi-Fi configuration to be in a file named `wifi.nmconnection` located on the SD card (drive named `bootfs`). Open this file and edit its contents. For example:
