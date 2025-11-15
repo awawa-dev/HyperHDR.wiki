@@ -3,57 +3,7 @@
 ### 2. [Build a HyperHDR installer for any supported Linux system on any system using Docker](#build-a-hyperhdr-installer-for-any-supported-linux-system-on-any-system-using-docker)
 ### 3. [Online: Github Action](#onlinegithub-action)
 
-## Available CMake HyperHDR configuration options:
-Use -D prefix when configuring the build.
-
-* LED DEVICES  
-    * ENABLE_SPIDEV = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables SPI LED devices on supported systems
-    * ENABLE_SPI_FTDI = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables SPI libFTDI (FTDI for Windows) controller
-    * ENABLE_WS281XPWM = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables WS281x LED library for RPi 1-4
-  
-* SOFTWARE GRABBERS
-    * ENABLE_DX = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the DirectX11 software grabber (Windows)
-    * ENABLE_FRAMEBUFFER = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the Framebuffer software grabber (Linux)
-    * ENABLE_MAC_SYSTEM = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the macOS software grabber (macOS)
-    * ENABLE_PIPEWIRE = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the Pipewire software grabber (Linux)
-    * ENABLE_PIPEWIRE_EGL = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables EGL for the Pipewire grabber (Linux)
-    * ENABLE_X11 = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the X11 software grabber (Linux)
-    * ENABLE_AMLOGIC = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, forces the Amlogic software grabber (Linux)
-
-* HARDWARE GRABBERS
-    * ENABLE_AVF = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the AVF USB grabber support (macOS)
-    * ENABLE_MF = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the MediaFoundation USB grabber support (Windows)
-    * ENABLE_V4L2 = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the V4L2 USB grabber support (Linux)
-
-* SOUND CAPTURING
-    * ENABLE_SOUNDCAPLINUX = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the ALSA sound grabber (Linux)
-    * ENABLE_SOUNDCAPMACOS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the sound grabber (macOS)
-    * ENABLE_SOUNDCAPWINDOWS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the sound grabber (Windows)
-
-* SERVICE SUPPORT
-    * ENABLE_BONJOUR = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables mDNS (do not disable unless required)
-    * ENABLE_CEC = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the HDMI-CEC support (Linux)
-    * ENABLE_MQTT = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the MQTT support
-    * ENABLE_POWER_MANAGEMENT = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables sleep/wake up OS events support
-    * ENABLE_PROTOBUF = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables Proto-Buffer server
-    * ENABLE_SYSTRAY = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the systray-widget
-    * ENABLE_ZSTD = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables ZSTD support for LUT decompression
-
-* BUILD FEATURES
-    * USE_SHARED_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, build the application as non-monolithic
-    * USE_EMBEDDED_WEB_RESOURCES = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, embed web content into the app
-    * USE_PRECOMPILED_HEADERS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, use pre-compiled headers when building
-    * USE_CCACHE_CACHING = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enable CCache support if available
-    * USE_SYSTEM_MQTT_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, prefer system qMQTT libs
-    * USE_SYSTEM_FLATBUFFERS_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, prefer system Flatbuffers libs
-    * USE_SYSTEM_SDBUS_CPP_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, prefer system sdbus_c++ libs
-    * USE_SYSTEM_LUNASVG_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, prefer system lunasvg libs
-    * USE_SYSTEM_NANOPB_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, prefer system nanopb libs
-    * USE_SYSTEM_STB_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, prefer system stb libs
-    * USE_STATIC_QT_PLUGINS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, embed static QT-plugins into the app
-    * USE_STANDARD_INSTALLER_NAME = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, use standard Linux package naming
-
-----
+---
 
 # Native build
 
@@ -222,3 +172,55 @@ The `build.sh` script can also be used to natively build macOS/Windows installer
 
 Fork HyperHDR project. Now you must enable project's `Settings → Actions → Actions permissions → Allow all actions and reusable workflows` and save it.
 Once you've done this, any change, even using the Github online editor, will immediately trigger the build in the Actions tab. If this did not happen, you probably did not enable the option described or did it later after making the changes.
+
+---
+
+## Available CMake HyperHDR configuration options:
+Use -D prefix when configuring the build.
+
+* LED DEVICES  
+    * ENABLE_SPIDEV = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables SPI LED devices on supported systems
+    * ENABLE_SPI_FTDI = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables SPI libFTDI (FTDI for Windows) controller
+    * ENABLE_WS281XPWM = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables WS281x LED library for RPi 1-4
+  
+* SOFTWARE GRABBERS
+    * ENABLE_DX = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the DirectX11 software grabber (Windows)
+    * ENABLE_FRAMEBUFFER = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the Framebuffer software grabber (Linux)
+    * ENABLE_MAC_SYSTEM = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the macOS software grabber (macOS)
+    * ENABLE_PIPEWIRE = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the Pipewire software grabber (Linux)
+    * ENABLE_PIPEWIRE_EGL = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables EGL for the Pipewire grabber (Linux)
+    * ENABLE_X11 = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the X11 software grabber (Linux)
+    * ENABLE_AMLOGIC = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, forces the Amlogic software grabber (Linux)
+
+* HARDWARE GRABBERS
+    * ENABLE_AVF = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the AVF USB grabber support (macOS)
+    * ENABLE_MF = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the MediaFoundation USB grabber support (Windows)
+    * ENABLE_V4L2 = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the V4L2 USB grabber support (Linux)
+
+* SOUND CAPTURING
+    * ENABLE_SOUNDCAPLINUX = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the ALSA sound grabber (Linux)
+    * ENABLE_SOUNDCAPMACOS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the sound grabber (macOS)
+    * ENABLE_SOUNDCAPWINDOWS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the sound grabber (Windows)
+
+* SERVICE SUPPORT
+    * ENABLE_BONJOUR = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables mDNS (do not disable unless required)
+    * ENABLE_CEC = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the HDMI-CEC support (Linux)
+    * ENABLE_MQTT = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the MQTT support
+    * ENABLE_POWER_MANAGEMENT = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables sleep/wake up OS events support
+    * ENABLE_PROTOBUF = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables Proto-Buffer server
+    * ENABLE_SYSTRAY = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables the systray-widget
+    * ENABLE_ZSTD = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables ZSTD support for LUT decompression
+
+* BUILD FEATURES
+    * USE_SHARED_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, build the application as non-monolithic
+    * USE_EMBEDDED_WEB_RESOURCES = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, embed web content into the app
+    * USE_PRECOMPILED_HEADERS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, use pre-compiled headers when building
+    * USE_CCACHE_CACHING = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enable CCache support if available
+    * USE_SYSTEM_MQTT_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, prefer system qMQTT libs
+    * USE_SYSTEM_FLATBUFFERS_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, prefer system Flatbuffers libs
+    * USE_SYSTEM_SDBUS_CPP_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, prefer system sdbus_c++ libs
+    * USE_SYSTEM_LUNASVG_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, prefer system lunasvg libs
+    * USE_SYSTEM_NANOPB_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, prefer system nanopb libs
+    * USE_SYSTEM_STB_LIBS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, prefer system stb libs
+    * USE_STATIC_QT_PLUGINS = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, embed static QT-plugins into the app
+    * USE_STANDARD_INSTALLER_NAME = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, use standard Linux package naming
