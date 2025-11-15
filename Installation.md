@@ -1,3 +1,6 @@
+> [!WARNING]
+> The guide has been updated for incoming HyperHDR v22 version.
+
 ## Windows
 
 - Download HyperHDR installer for Windows from HyperHDR github project. \
