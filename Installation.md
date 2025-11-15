@@ -71,19 +71,34 @@ Our SD image includes pre-installed HyperHDR with P010 Kernel Fix. We only suppo
 
 - After the image is written successfully probably you want to configure the Wifi connection for Raspberry Pi.
 
-- Create file named wpa_supplicant.conf in the boot folder on the SD card and edit its content.\
-  For example (edit your network and password):
+- Debian Trixie expects Wi-Fi configuration to be in a file named `wifi.nmconnection` located in the boot folder on the SD card.  
+  Create this file and edit its contents. For example:
+  ````
+  # Set your Wifi ssid and password (psk)
+  [connection]
+  id=wifi
+  uuid=f81d4fae-7dec-11d0-a765-00a0c91e6bf6
+  type=wifi
+  interface-name=wlan0
 
-````
-ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-update_config=1
-country=PL
+  [wifi]
+  mode=infrastructure
+  ssid=NAME_OF_YOUR_WIFI
 
-network={
-     ssid="Name of your wifi LAN"
-     psk="Password for your wifi LAN"
-}
-````
+  [wifi-security]
+  auth-alg=open
+  key-mgmt=wpa-psk
+  psk=WIFI_PASSWORD
+
+  [ipv4]
+  method=auto
+
+  [ipv6]
+  addr-gen-mode=default
+  method=auto
+
+  [proxy]
+  ````
 
 - Take the SD out of the card reader and put it into the Raspberry Pi.
 - It is recommended to reboot the system after first boot because the user (pi) is just created then and the service may be unavailable during that session.
