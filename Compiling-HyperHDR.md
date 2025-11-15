@@ -8,7 +8,7 @@ Use -D prefix when configuring the build.
 
 * LED DEVICES  
     * ENABLE_SPIDEV = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables SPI LED devices on supported systems
-    * ENABLE_SPI_FTDI = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables SPI libFTDI/FTDI controller on supported systems
+    * ENABLE_SPI_FTDI = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables SPI libFTDI (FTDI for Win) controller
     * ENABLE_WS281XPWM = ${\textsf{\color{green}ON}}$ | ${\textsf{\color{red}OFF}}$, enables WS281x LED library on supported systems
   
 * SOFTWARE GRABBERS
