@@ -1,11 +1,11 @@
 - [Getting started. Needed components](Getting-started.-Needed-components)
 - Software installation
-    - [Windows](Installation#Windows)
+    - [Windows](Installation#windows)
     - [LibreELEC](LibreELEC)
     - [Linux/Debian and Ubuntu repository](Installation#debian-and-ubuntu-apt-repository)
     - [Linux/RaspberryPi SD card](Installation#raspberrypi-os-sd-card-image-installation)
-    - [Linux/general](Installation#Linux)
-    - [macOS](Installation#MacOS)    
+    - [Linux/general](Installation#linux)
+    - [macOS](Installation#macos)    
 - Configurations
     - [Quick start](Quick-start)
     - [USB grabber/flatbuffers calibration](LUT-calibration)
