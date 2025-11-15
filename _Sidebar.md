@@ -3,7 +3,7 @@
     - [Windows](Installation#windows)
     - [LibreELEC](LibreELEC)
     - [Linux/Debian&Ubuntu repository](Installation#debian-and-ubuntu-apt-repository)
-    - [Linux/RaspberryPi SD card](Installation#raspberrypi-os-sd-card-image-installation)
+    - [Linux/RaspberryPi SD card](Installation#hyperhdr-custom-raspberry-pi-os-distribution)
     - [Linux/general](Installation#linux)
     - [macOS](Installation#macos)    
 - Configurations
