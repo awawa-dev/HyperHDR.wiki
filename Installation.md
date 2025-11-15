@@ -17,6 +17,8 @@ For example: ````HyperHDR-22.0.0-Windows-AMD64.exe````
 
 - Click it the right button. The menu will show up. Then select 'Settings'. The browser will open HyperHDR www panel.
 
+---
+
 ## Debian and Ubuntu (APT repository)
 
 For the latest versions of Debian and Ubuntu, you can use our APT repository to install or update HyperHDR.  
@@ -45,6 +47,8 @@ For very old Raspberry Pi platforms based on the ARMv6 architecture, like the Ra
     ```bash
     sudo apt update && sudo apt install hyperhdr -y
     ```
+
+---
 
 ## RaspberryPi OS (SD card image installation)
 
@@ -98,6 +102,8 @@ SSH and SPI are enabled on default.
 
 </details>
 
+---
+
 ## Linux
 
 - Connect to your Linux OS using SSH client (putty) or using keyboard/monitor. Log in with your default user.  
@@ -125,6 +131,8 @@ SSH and SPI are enabled on default.
 
 - To start/stop HyperHDR service on Raspberry Pi execute: ````sudo systemctl start/stop hyperhdr@pi.service````
   
+---
+
 ## macOS
 
 HyperHDR provides a very user-friendly native DMG installation container for both Intel and arm64 (M1–M4) platforms.  
