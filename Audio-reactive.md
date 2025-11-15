@@ -20,8 +20,8 @@ If you activated & set up your grabber correctly and it receives a audio stream 
 
 ---
 
-If the bars are standing still flat, something is wrong. It almost always means that your grabber is not receiving sound or the driver is unable to handle the given format (e.g., Dolby Audio instead of PCM) or the capture frequency (22kHz). Using the 'Equalizer' audio effect go to the 'Logs' tab to confirm this...  
+If the bars are standing still flat, something is wrong. It almost always means that your grabber is not receiving sound or the driver is unable to handle the given format (e.g. Dolby Audio instead of PCM) or the capture frequency (22kHz). Using the 'Equalizer' audio effect go to the 'Logs' tab to confirm this...  
 
 ![obraz](https://user-images.githubusercontent.com/69086569/169655291-6a77eb96-9f76-4f5a-a6e1-9a908cac3f5b.png)
 
-It's a final confirmation: you have enabled some audio device and it works but it provides no sound...only silence. Maybe you've selected wrong device but more probably there is no sound on the grabber's input.
+It’s a final confirmation: you have enabled an audio device and it works, but it provides no sound… only silence. Maybe you selected the wrong device, but more likely there is no audio on the grabber’s input (e.g. the amplifier blocked it) or there is an issue with the audio format.
