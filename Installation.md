@@ -72,7 +72,7 @@ Our SD image includes pre-installed HyperHDR with P010 Kernel Fix. We only suppo
 
 - After the image is written successfully probably you want to configure the Wifi connection for Raspberry Pi.
 
-- Debian Trixie expects Wi-Fi configuration to be in a file named `wifi.nmconnection` located in the boot folder on the SD card. Create this file and edit its contents. For example:
+- Debian Trixie expects Wi-Fi configuration to be in a file named `wifi.nmconnection` located on the SD card (drive named `bootfs`). Open this file and edit its contents. For example:
   ````
   # Uncomment everything below this line and set your ssid and password
   [connection]
