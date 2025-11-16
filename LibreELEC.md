@@ -18,12 +18,6 @@ You can find the add-on sources here on my LibreELEC 12 fork: [https://github.co
 
 If you need it for another platform, just build it yourself using my LibreELEC fork (actually my last commit which includes the HyperHDR add-on). Follow the general instructions from LibreELEC, e.g. to build an add-on for Raspberry Pi 4 you need these two commands:
 
-LibreELEC 11:
-```
-PROJECT=RPi ARCH=arm DEVICE=RPi4 make image
-PROJECT=RPi DEVICE=RPi4 ARCH=arm ./scripts/create_addon hyperhdr
-```
-
 LibreELEC 12:
 ```
 PROJECT=RPi ARCH=aarch64 DEVICE=RPi4 make image
