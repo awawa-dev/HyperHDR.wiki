@@ -8,9 +8,11 @@ I have prepared an official native LibreELEC HyperHDR v20beta addon for RPi4/5 a
 
 # Download
 
-Download ready to use add-ons for Raspberry Pi 4 and standard PC (x86_64) LibreELEC 12 platforms: [https://github.com/awawa-dev/LibreELEC.tv/releases](https://github.com/awawa-dev/LibreELEC.tv/releases)
+Download ready to use add-ons for Raspberry Pi 4 and standard PC (x86_64) LibreELEC 12 platforms:  
+[https://github.com/awawa-dev/LibreELEC.tv/releases](https://github.com/awawa-dev/LibreELEC.tv/releases)
 
-You can find the add-on sources here on my LibreELEC 12 fork: [https://github.com/awawa-dev/LibreELEC.tv/tree/libreelec-12.0-hyperhdr](https://github.com/awawa-dev/LibreELEC.tv/tree/libreelec-12.0-hyperhdr)
+You can find the add-on sources here on my LibreELEC 12 fork:  
+[https://github.com/awawa-dev/LibreELEC.tv/tree/libreelec-12.0-hyperhdr](https://github.com/awawa-dev/LibreELEC.tv/tree/libreelec-12.0-hyperhdr)
 
 ----
 
