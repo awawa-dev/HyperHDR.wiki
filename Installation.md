@@ -4,7 +4,7 @@
 ## Windows
 
 - Download HyperHDR installer for Windows from HyperHDR github project.  
-For example: ````HyperHDR-22.0.0-Windows-AMD64.exe````
+For example: `HyperHDR-22.0.0-Windows-AMD64.exe`
 
 - Uninstall previous version of HyperHDR (if applied). 
 
@@ -24,10 +24,9 @@ For example: ````HyperHDR-22.0.0-Windows-AMD64.exe````
 
 ## Debian and Ubuntu (APT repository)
 
-For the latest versions of Debian and Ubuntu, you can use our APT repository to install or update HyperHDR.  
-The repository is located at https://awawa-dev.github.io/
+For the latest versions of Debian and Ubuntu, you can use our APT repository to install or update HyperHDR. The repository is located at [https://awawa-dev.github.io](https://awawa-dev.github.io/)
 
-For very old Raspberry Pi platforms based on the ARMv6 architecture, like the Raspberry Pi Zero (not to be confused with the Raspberry Pi Zero 2W), the latest installers we build and deliver are for the Debian Bookworm-based version. However, if you're on a newer system, you can build them yourself from source or try installing the Bookworm version.
+For very old Raspberry Pi platforms based on the ARMv6 architecture, like the Raspberry Pi Zero (not to be confused with the Raspberry Pi Zero 2 W), the latest installers we build and deliver are for the Debian Bookworm-based version. However, if you're on a newer system, you can build them yourself from source or try installing the Bookworm version.
 
 1) **Installing**<br><br>
     All HyperHDR SD images since version v19beta2 are linked to the HyperHDR repository so you don't need this step if you use it.<br><br>
@@ -104,7 +103,7 @@ After boot default host name is: **hyperhdr**
 Connect to the www panel using port 8090 (HTTP) or 8092 (HTTPS).  
 Default user is: `pi`  
 Default password is: `raspberry`  
-For security reasons, you may consider changing the password for *pi* user after the first boot. :warning:  
+For security reasons, you may consider changing the password for *pi* user after the first boot. ⚠️  
 SSH and SPI are enabled on default.  
 
 ---
