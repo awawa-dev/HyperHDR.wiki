@@ -66,19 +66,19 @@ In addition to the transition to floating-point numbers, the focus was on adding
 
 ## Processing Pipeline (Before → Now)
 
-⬇️ **1. Video Frame Area Averaging for LED**
+⬇️ **1. Video Frame Area Averaging for LED**  
 - **Before:** color (float) truncated to 24-bit at output  
 - **Now:** output remains as float  
 
-⬇️ **2. Post-Processing**
+⬇️ **2. Post-Processing**  
 - **Before:** received, processed in pipeline, and output 24-bit color. some functions, such as changing luminance or saturation, could use float, but they still received and output 24-bit color  
 - **Now:** both processing and input/output work on float colors  
 
-⬇️ **3. Smoothing**
+⬇️ **3. Smoothing**  
 - **Before:** input/output in 24-bit color, internal processing on float  
 - **Now:** input, processing, and output all on float colors  
 
-⬇️ **4. LED Drivers**
+⬇️ **4. LED Drivers**  
 - **Before:** always received and rendered 24-bit color  
 - **Now:** if the device supports it (Philips Hue, HD108) → rendering at higher precision;  
   otherwise → fallback to 24-bit rendering  
