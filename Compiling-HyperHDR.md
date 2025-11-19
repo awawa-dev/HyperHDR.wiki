@@ -175,7 +175,7 @@ Once you've done this, any change, even using the Github online editor, will imm
 
 ---
 
-## Available CMake HyperHDR configuration options:
+# Available CMake HyperHDR configuration options:
 Use -D prefix when configuring the build.
 
 * LED DEVICES  
