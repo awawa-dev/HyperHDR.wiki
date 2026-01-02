@@ -37,7 +37,7 @@ For Raspberry Pi, use only the original power supply. I have seen too many cases
 | **Generic RP2040 + external level shifter** | Any RP2040-based board + external 3.3V to 5V level shifter (ex. Adafruit 6066) | More wiring required, avoid slow I2C level-shifters |
 
 > [!TIP]  
-> The **Raspberry Pi 5** similar to RP2040 has a built-in a PIO co-processor and can used via GPIO.  
+> The **Raspberry Pi 5** similar to RP2040 has a built-in a PIO co-processor and it can be used via GPIO.  
 > Support will be officially added in **HyperHDR v22** (already available for testing).  Still it operates only at 3.3V.  
   
   
