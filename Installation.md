@@ -120,14 +120,14 @@ SSH and SPI are enabled on default.
     - Raspberry Pi OS 32bits choose ````armhf```` suffix. For example:  
       ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v22.0.0/HyperHDR-22.0.0-Linux-armhf.deb````
 
-    - Raspberry Pi OS 64bits choose ````arm64```` suffix. For example:  
-      ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v22.0.0/HyperHDR-22.0.0-Linux-arm64.deb````
+    - Raspberry Pi OS 64bits choose ````aarch64```` suffix. For example:  
+      ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v22.0.0/HyperHDR-22.0.0-Linux-aarch64.deb````
 
     - Generic x86 Linux: choose ````amd64```` suffix. For example:  
       ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v22.0.0/HyperHDR-22.0.0-Linux-amd64.deb````
   
 - Install the package that you have downloaded from the current directory. For example:  
-  ````sudo apt install ./HyperHDR-22.0.0-Linux-arm64.deb````
+  ````sudo apt install ./HyperHDR-22.0.0-Linux-aarch64.deb````
 
 - HyperHDR should be up and running on the 8090 (HTTP) or 8092 (HTTPS) port.
 
