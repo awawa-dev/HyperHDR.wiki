@@ -87,7 +87,7 @@ Use 'Identify' to test a particular diode or check its physical location. This w
 ## Second instance (Philips Hue lamps)
 
 > [!TIP]
-> If you decide to disable the linear output for the Hue LEDs, you can choose to increase the gamma in the processing tab, for example, to 2.2. Disabling this option is recommended because then the gamma is taken into account during the smoothing process. If it is enabled, it is applied afterward at the final stage before sending the colors to the lamp, which may result in slightly less smooth color transitions.
+> If you decide to disable the linear output for the Hue lamps, you can choose to increase the gamma in the processing tab, for example, to 2.2. Disabling this option is recommended because then the gamma is taken into account during the smoothing process. If it is enabled, it is applied afterward at the final stage before sending the colors to the lamp, which may result in slightly less smooth color transitions.
   
   First create new instance for our Philips Hue lamp:  
   
