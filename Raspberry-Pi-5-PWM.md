@@ -10,7 +10,7 @@ or edit `/boot/firmware/config.txt` manually
 - After editing /boot/firmware/config.txt restart is required
 - If you configure everything correctly, you should see the /dev/leds0 device in dmesg log
 <img alt="obraz" src="https://github.com/user-attachments/assets/33f43c9b-28a3-4bd3-aea3-3de708dda52b" />
-<br/>
+<br/><br/>
 
 > [!WARNING]
 > Requires fixed ws2812 PIO kernel module: https://github.com/raspberrypi/linux/issues/7108 
@@ -23,8 +23,8 @@ or edit `/boot/firmware/config.txt` manually
 Testing setup: <br/>
 
 
-<img width="540" height="270" alt="obraz" src="https://github.com/user-attachments/assets/670bbe27-1f80-4453-a91d-77f6eed929ea" /><br/>
-<img width="540" height="420" alt="obraz" src="https://github.com/user-attachments/assets/e3ca0c96-ac9f-4f4a-b047-077b2f930f72" />
+<a href="https://github.com/user-attachments/assets/670bbe27-1f80-4453-a91d-77f6eed929ea"><img width="500" height="250" alt="obraz" src="https://github.com/user-attachments/assets/670bbe27-1f80-4453-a91d-77f6eed929ea" /></a><br/>
+<a href="https://github.com/user-attachments/assets/e3ca0c96-ac9f-4f4a-b047-077b2f930f72"><img width="500" height="400" alt="obraz" src="https://github.com/user-attachments/assets/e3ca0c96-ac9f-4f4a-b047-077b2f930f72" /></a>
 
 ---
 
