@@ -3,14 +3,13 @@ You should still use a 3.3V to 5V level shifter to be fully compliant with the s
 
 1 Requires root! Works only for Raspberry Pi 5 or newer if equipped with RP1 controller.  
 2 Must define LED strip in the overlay first!  
-- For example: `echo "dtoverlay=ws2812-pio,gpio=18,num_leds=30,rgbw" | sudo tee -a /boot/firmware/config.txt` 
-or edit `/boot/firmware/config.txt` manually
-- Adjust `num_leds`: total number of LEDs, must be configured the same in HyperHDR
-- Adjust  `rgbw` only for sk6812 RGBW, otherwise remove it
-- After editing /boot/firmware/config.txt restart is required
-- If you configure everything correctly, you should see the /dev/leds0 device in dmesg log
-<img alt="obraz" src="https://github.com/user-attachments/assets/33f43c9b-28a3-4bd3-aea3-3de708dda52b" />
-<br/><br/>
+   - For example: `echo "dtoverlay=ws2812-pio,gpio=18,num_leds=30,rgbw" | sudo tee -a /boot/firmware/config.txt` 
+or edit `/boot/firmware/config.txt` manually  
+   - Adjust `num_leds`: total number of LEDs, must be configured the same in HyperHDR  
+   - Adjust  `rgbw` only for sk6812 RGBW, otherwise remove it  
+   - After editing /boot/firmware/config.txt restart is required  
+   - If you configure everything correctly, you should see the /dev/leds0 device in dmesg log <img alt="obraz" src="https://github.com/user-attachments/assets/33f43c9b-28a3-4bd3-aea3-3de708dda52b" />  
+
 
 > [!WARNING]
 > Requires fixed ws2812 PIO kernel module: https://github.com/raspberrypi/linux/issues/7108 
