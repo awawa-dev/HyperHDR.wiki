@@ -22,9 +22,8 @@ or edit `/boot/firmware/config.txt` manually
 Testing setup: <br/>
 
 
-<img width="400" height="200" alt="obraz" src="https://github.com/user-attachments/assets/670bbe27-1f80-4453-a91d-77f6eed929ea" /> <br/>
+<img width="400" height="200" alt="obraz" src="https://github.com/user-attachments/assets/670bbe27-1f80-4453-a91d-77f6eed929ea" />
 <img width="400" height="400" alt="obraz" src="https://github.com/user-attachments/assets/e3ca0c96-ac9f-4f4a-b047-077b2f930f72" />
-<img width="400" height="400" alt="obraz" src="https://github.com/user-attachments/assets/7620f036-d4f6-40f9-853a-5a60fee08fed" />
 
 ---
 
