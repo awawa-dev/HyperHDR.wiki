@@ -8,7 +8,8 @@ or edit `/boot/firmware/config.txt` manually
 - Adjust `num_leds`: total number of LEDs, must be configured the same in HyperHDR
 - Adjust  `rgbw` only for sk6812 RGBW, otherwise remove it
 - After editing /boot/firmware/config.txt restart is required
-- If you configure everything correctly, you should see the /dev/leds0 device
+- If you configure everything correctly, you should see the /dev/leds0 device in dmesg log
+<img width="400" height="42" alt="obraz" src="https://github.com/user-attachments/assets/33f43c9b-28a3-4bd3-aea3-3de708dda52b" />
 
 > [!WARNING]
 > Requires fixed ws2812 PIO kernel module: https://github.com/raspberrypi/linux/issues/7108 
@@ -23,7 +24,7 @@ Testing setup: <br/>
 <table>
 <tr>
 <td>
-<img width="400" height="42" alt="obraz" src="https://github.com/user-attachments/assets/33f43c9b-28a3-4bd3-aea3-3de708dda52b" />  <br/>
+  <br/>
 </td>
 <td >
 <img width="400" height="200" alt="obraz" src="https://github.com/user-attachments/assets/670bbe27-1f80-4453-a91d-77f6eed929ea" /> <br/>
