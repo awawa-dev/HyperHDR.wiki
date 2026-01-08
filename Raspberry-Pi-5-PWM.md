@@ -1,8 +1,8 @@
 The Raspberry Pi 5 can use its RP1/PIO controller to control Neopixel LEDs, such as WS212B RGB or SK6812 RGBW, using GPIO.  
 You should still use a 3.3V to 5V level shifter to be fully compliant with the specifications of these LEDs.
 
-1 Requires root! Works only for Raspberry Pi 5 or newer if equipped with RP1 controller.
-2 Must define LED strip in the overlay first! 
+1 Requires root! Works only for Raspberry Pi 5 or newer if equipped with RP1 controller.  
+2 Must define LED strip in the overlay first!  
 - For example: `echo "dtoverlay=ws2812-pio,gpio=18,num_leds=30,rgbw" | sudo tee -a /boot/firmware/config.txt` 
 or edit `/boot/firmware/config.txt` manually
 - Adjust `num_leds`: total number of LEDs, must be configured the same in HyperHDR
