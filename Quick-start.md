@@ -85,9 +85,6 @@ Use 'Identify' to test a particular diode or check its physical location. This w
 ----
 
 ## Second instance (Philips Hue lamps)
-
-> [!TIP]
-> If you decide to disable the linear output for the Hue lamps, you can choose to increase the gamma in the processing tab, for example, to 2.2. Disabling this option is recommended because then the gamma is taken into account during the smoothing process. If it is enabled, it is applied afterward at the final stage before sending the colors to the lamp, which may result in slightly less smooth color transitions.
   
   First create new instance for our Philips Hue lamp:  
   
@@ -96,6 +93,9 @@ Use 'Identify' to test a particular diode or check its physical location. This w
   Now switch to the new instance:  
   
 ![Screen Shot 2021-09-12 at 3 50 47 PM](https://user-images.githubusercontent.com/69086569/133063131-f1cbd4f0-a961-4021-80a0-e5990b6704a6.jpg)
+
+> [!TIP]
+> If you decide to disable the linear output for the Hue lamps, you can choose to increase the gamma in the processing tab, for example, to 2.2. Disabling this option is recommended because then the gamma is taken into account during the smoothing process. If it is enabled, it is applied afterward at the final stage before sending the colors to the lamp, which may result in slightly less smooth color transitions.
 
   Before proceeding you must create an 'Entertainment group' for your lamps in the Philips Android or IOS mobile application. Don't even try without doing it first. Your Hue Bridge should also to be working for at least 2-3 minutes to avoid connection problems during configuration at startup. You should try first to send a color from the Philips mobile app to make sure it's working and your 'Entertainment group' is created.
 
