@@ -13,6 +13,7 @@
     - [Automatic tone mapping](Automatic-tone-mapping)
     - [Software grabber (Windows)](DirectX-11-software-grabber)
     - [Audio-reactive lighting effects](Audio-reactive)
+    - [Raspberry Pi 5 GPIO/PIO PWM 🆕](Raspberry-Pi-5-PWM)
     - [Zigbee2MQTT lights](Zigbee2MQTT-lights)
     - [Home Assistant lights](Home-Assistant-lights)
     - [JSON API](JSON-API)
