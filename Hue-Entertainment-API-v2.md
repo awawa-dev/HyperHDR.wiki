@@ -22,10 +22,11 @@ If you are using multiple light sources, create a new instance, start it and swi
 ![Clipboard01](https://user-images.githubusercontent.com/69086569/219883883-f219985f-70d4-405a-b30d-6571a0f35f13.jpg)  
 
 Go to *LED Hardware* tab. In the *controller type* select `philipshue` and check both `Use Hue Entertainment API` and ```Use Hue Entertainment API V2```
-![Clipboard02](https://user-images.githubusercontent.com/69086569/219883885-404e5504-815b-411d-9519-6632316b41a8.jpg)
 
 > [!TIP]
 > If you decide to disable the linear output for the Hue lamps there, you can choose to increase the gamma in the processing tab, for example, to 2.2. Disabling this option is recommended because then the gamma is taken into account during the smoothing process. If it is enabled, it is applied afterward at the final stage before sending the colors to the lamp, which may result in slightly less smooth color transitions.
+
+![Clipboard02](https://user-images.githubusercontent.com/69086569/219883885-404e5504-815b-411d-9519-6632316b41a8.jpg)
 
 Your Hue bridge should be found. Otherwise you must put its IP address manually. Now click on the `Create a new User and clientkey` button. In the next step, you will be asked to press a button on the Hue bridge.
 ![Clipboard03](https://user-images.githubusercontent.com/69086569/219883888-8ead1232-83d0-4e4d-8ce2-db8d635e1d60.jpg)
