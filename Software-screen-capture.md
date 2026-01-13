@@ -1,4 +1,4 @@
-# Introduction
+# Windows DirectX11 screen capture
 
 The previous version of HyperHDR introduced screen capture on Windows systems, fully utilizing the hardware acceleration of the graphics card. Thanks to it, automatic color space conversion occurs there, but that's not all.
 
@@ -8,7 +8,7 @@ HyperHDR v21 brings another solution that may interest gamers equipped with mult
 
 The DirectX grabber's performance is very good and allows you to save buying a USB grabber and HDMI splitter: everything is done in software. There is one case you need to remember though: it will not capture copy-protected streams such as commercial streaming services.
 
-# Configuration
+## Configuration of Windows DirectX11 screen capture
 
 Open the `Video capturing` tab and scroll down the page. Now if you want, you can select a video device from the list or enable multi-screen capture. Once you have finished configuring DirectX Grabber and saved it, set `enable system capture` and save the changes again.
 
