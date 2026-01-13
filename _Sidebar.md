@@ -11,7 +11,7 @@
     - [Video source LUT calibration](LUT-calibration)
     - [P010 high quality video format](P010-video-format)
     - [Automatic tone mapping](Automatic-tone-mapping)
-    - [Software grabber (Windows)](DirectX-11-software-grabber)
+    - [Software screen grabbers](Software-screen-grabbers)
     - [Audio-reactive lighting effects](Audio-reactive)
     - [Raspberry Pi 5 GPIO PWM 🆕](Raspberry-Pi-5-PWM)
     - [Zigbee2MQTT lights](Zigbee2MQTT-lights)
