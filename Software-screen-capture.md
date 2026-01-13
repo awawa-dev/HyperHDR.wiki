@@ -29,3 +29,21 @@ The example below shows an active multi-monitor configuration where the displays
 Just increase re-order mode till you get correct order for multi-display mode in the video live preview
 
 <a href="https://github.com/user-attachments/assets/b0544064-b83b-4ce5-9cf8-ae26db4b51e3"><img src="https://github.com/user-attachments/assets/b0544064-b83b-4ce5-9cf8-ae26db4b51e3" width="600px" /></a>
+
+# Linux Pipewire/Portal screen capture for Wayland
+
+**1. Run as Application (Not Daemon)**
+The PipeWire grabber **will not work** if HyperHDR is running as a system service (daemon). Due to Wayland security, the grabber must be launched as a **user application** within an active session to gain screen access.
+
+**2. Hardware Acceleration (DMA/EGL)**
+To use the high-performance **DMA/EGL** mode, vendor-specific drivers are required. Standard open-source drivers usually lack the necessary support for hardware buffer sharing.
+
+* **Intel:** Requires `intel-media-va-driver-non-free` (the standard open `intel-media-va-driver` is often insufficient for DMA mode).
+* **NVIDIA:** Requires **proprietary NVIDIA drivers** (the `nouveau` driver most likely won't provide DMA mode in Pipewire).
+
+*Note: If these drivers are missing, the system will use **File Descriptor (SHM)** mode. It remains functional, but lacks the full performance of zero-copy acceleration.*
+
+<a href="https://github.com/user-attachments/assets/14e10e59-6d0b-4c7f-8668-c9c932b8b8ef"><img width="400" src="https://github.com/user-attachments/assets/14e10e59-6d0b-4c7f-8668-c9c932b8b8ef" /></a>
+<a href="https://github.com/user-attachments/assets/bf426b40-945f-4c78-8e08-4dc90eeaedac"><img width="400" src="https://github.com/user-attachments/assets/bf426b40-945f-4c78-8e08-4dc90eeaedac" /></a>
+<a href="https://github.com/user-attachments/assets/affc508e-dfde-4101-8e7e-b9dfbd22404a"><img width="400" src="https://github.com/user-attachments/assets/affc508e-dfde-4101-8e7e-b9dfbd22404a" /></a>
+<a href="https://github.com/user-attachments/assets/61951b3c-ae97-4c52-8194-f21fd2983768"><img width="400" src="https://github.com/user-attachments/assets/61951b3c-ae97-4c52-8194-f21fd2983768" /></a>
