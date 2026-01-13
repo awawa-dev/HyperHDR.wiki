@@ -38,7 +38,7 @@ The PipeWire grabber **will not work** if HyperHDR is running as a system servic
 **2. Hardware Acceleration (DMA/EGL)**
 To use the high-performance **DMA/EGL** mode, vendor-specific drivers are required. Standard open-source drivers usually lack the necessary support for hardware buffer sharing.
 
-* **Intel:** Requires `intel-media-va-driver-non-free` (the standard open `intel-media-va-driver` is often insufficient for DMA mode).
+* **Intel:** Requires `intel-media-va-driver-non-free` (the standard `intel-media-va-driver` is often insufficient for DMA mode).
 * **NVIDIA:** Requires **proprietary NVIDIA drivers** (the `nouveau` driver most likely won't provide DMA mode in Pipewire).
 
 *Note: If these drivers are missing, the system will use **File Descriptor (SHM)** mode. It remains functional, but lacks the full performance of zero-copy acceleration.*
