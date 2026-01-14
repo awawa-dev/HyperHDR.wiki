@@ -30,7 +30,7 @@ Just increase re-order mode till you get correct order for multi-display mode in
 
 <a href="https://github.com/user-attachments/assets/b0544064-b83b-4ce5-9cf8-ae26db4b51e3"><img src="https://github.com/user-attachments/assets/b0544064-b83b-4ce5-9cf8-ae26db4b51e3" width="600px" /></a>
 
-# Linux Pipewire/Portal screen capture for Wayland
+# Linux Pipewire Portal screen capture for Wayland
 
 **1. Run as Application (Not Daemon)**
 The PipeWire grabber **will not work** if HyperHDR is running as a system service (daemon). Due to Wayland security, the grabber must be launched as a **user application** within an active session to gain screen access.
