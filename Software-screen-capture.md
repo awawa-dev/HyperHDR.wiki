@@ -43,7 +43,16 @@ To use the high-performance **DMA/EGL** mode, vendor-specific drivers are requir
 
 *Note: If these drivers are missing, the system will use **File Descriptor (SHM)** mode. It remains functional, but lacks the full performance of zero-copy acceleration.*
 
+In the **"Software Screen Capture"** tab, ensure that **Pipewire** is listed as the automatically selected grabber. (Note: Pipewire will not be available if HyperHDR is running as a Linux system service). 
+
+Under **"Instance Screen Capture"**, check **"Enable system capture"**. This should trigger a monitor selection window managed by Portal. If the window does not appear, you should analyze both the HyperHDR and system Portal logs to identify why the selection prompt is not being presented.
+
 <a href="https://github.com/user-attachments/assets/14e10e59-6d0b-4c7f-8668-c9c932b8b8ef"><img width="400" src="https://github.com/user-attachments/assets/14e10e59-6d0b-4c7f-8668-c9c932b8b8ef" /></a>
 <a href="https://github.com/user-attachments/assets/bf426b40-945f-4c78-8e08-4dc90eeaedac"><img width="400" src="https://github.com/user-attachments/assets/bf426b40-945f-4c78-8e08-4dc90eeaedac" /></a>
+
+Once successful, you can verify if the video stream is working correctly in the live preview. Check the HyperHDR logs for more detailed technical information, such as whether DMA mode was activated or if it fell back to file descriptors. Please note: HyperHDR only reports its capability to handle DMA mode; whether Pipewire actually provides it depends on your GFX driver, Pipewire version or the Wayland compositor rather than out application itself.
+
+We strongly recommend enabling the "Disable on OS lock or monitor off" option in the "General" tab. This minimizes the risk of the grabber attempting to resume before the user session or display are fully re-initialized. Such timing issues can cause Pipewire to reject the saved session token, forcing you to manually re-select the monitor.
+
 <a href="https://github.com/user-attachments/assets/affc508e-dfde-4101-8e7e-b9dfbd22404a"><img width="400" src="https://github.com/user-attachments/assets/affc508e-dfde-4101-8e7e-b9dfbd22404a" /></a>
 <a href="https://github.com/user-attachments/assets/61951b3c-ae97-4c52-8194-f21fd2983768"><img width="400" src="https://github.com/user-attachments/assets/61951b3c-ae97-4c52-8194-f21fd2983768" /></a>
