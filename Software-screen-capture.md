@@ -1,11 +1,11 @@
-## Introduction
+## Topics
 
 1. [Windows DirectX11 screen capture](#windows-directx11-screen-capture)
 2. [Linux Pipewire Portal screen capture for Wayland](#linux-pipewire-portal-screen-capture-for-wayland)
 
 ---
 
-# Windows DirectX11 screen capture
+## Windows DirectX11 screen capture
 
 The previous version of HyperHDR introduced screen capture on Windows systems, fully utilizing the hardware acceleration of the graphics card. Thanks to it, automatic color space conversion occurs there, but that's not all.
 
@@ -15,7 +15,7 @@ HyperHDR v21 brings another solution that may interest gamers equipped with mult
 
 The DirectX grabber's performance is very good and allows you to save buying a USB grabber and HDMI splitter: everything is done in software. There is one case you need to remember though: it will not capture copy-protected streams such as commercial streaming services.
 
-## Configuration of Windows DirectX11 screen capture
+### Configuration of Windows DirectX11 screen capture
 
 Open the `Video capturing` tab and scroll down the page. Now if you want, you can select a video device from the list or enable multi-screen capture. Once you have finished configuring DirectX Grabber and saved it, set `enable system capture` and save the changes again.
 
@@ -39,7 +39,7 @@ Just increase re-order mode till you get correct order for multi-display mode in
 
 ---
 
-# Linux Pipewire Portal screen capture for Wayland
+## Linux Pipewire Portal screen capture for Wayland
 
 ### 1. Run as Application (Not Daemon)
 The PipeWire grabber **will not work** if HyperHDR is running as a system service (daemon). Due to Wayland security, the grabber must be launched as a **user application** within an active session to gain screen access.
