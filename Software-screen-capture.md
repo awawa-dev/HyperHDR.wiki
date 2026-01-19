@@ -43,6 +43,8 @@ To use the high-performance **DMA/EGL** mode, vendor-specific drivers are requir
 
 *Note: If these drivers are missing, the system will use **File Descriptor (SHM)** mode. It remains functional, but lacks the full performance of zero-copy acceleration.*
 
+---
+
 In the **"Software Screen Capture"** tab, ensure that **Pipewire** is listed as the automatically selected grabber. (Note: Pipewire will not be available if HyperHDR is running as a Linux system service). 
 
 Under **"Instance Screen Capture"**, check **"Enable system capture"**. This should trigger a monitor selection window managed by Portal. If the window does not appear, you should analyze both the HyperHDR and system Portal logs to identify why the selection prompt is not being presented.
