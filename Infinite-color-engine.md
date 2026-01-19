@@ -67,7 +67,7 @@ In addition to the transition to floating-point numbers, the focus was on adding
 
 ## Infinite Color Engine: 24-bit Anti-Flickering Filter (v22beta2)
 
-- New smoothing architecture rewritten from scratch to leverage a high-precision float pipeline.
+- New smoothing architecture rewritten from scratch to leverage a high-precision float pipeline. Disabled by default. It can be enabled in the smoothing settings.
 
 - Replaces legacy integer-based delta blocking, which often "froze" slow transitions because it couldn't perceive sub-integer movement between steps.
 
@@ -77,7 +77,7 @@ In addition to the transition to floating-point numbers, the focus was on adding
 
 - Exceptionally effective when paired with inertia-based smoothing, such as the Hybrid Physics Infinite Interpolator RGB, where it stabilizes high-precision physical motion on standard LED hardware.
 
-- Automatically bypassed for deep-color drivers (e.g., Philips Hue) that don't suffer from 8-bit quantization limits.
+- Automatically bypassed for deep-color or high-precision drivers (e.g., HD108, LIFX, or Philips Hue in Entertainment Mode) that don't suffer from 8-bit quantization limits.
 
 ---
 
