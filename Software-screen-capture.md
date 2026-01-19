@@ -1,3 +1,10 @@
+## Introduction
+
+1. [Windows DirectX11 screen capture](#performance-pro-tips)
+2. [Linux Pipewire Portal screen capture for Wayland](#first-steps)
+
+---
+
 # Windows DirectX11 screen capture
 
 The previous version of HyperHDR introduced screen capture on Windows systems, fully utilizing the hardware acceleration of the graphics card. Thanks to it, automatic color space conversion occurs there, but that's not all.
@@ -29,6 +36,8 @@ The example below shows an active multi-monitor configuration where the displays
 Just increase re-order mode till you get correct order for multi-display mode in the video live preview
 
 <a href="https://github.com/user-attachments/assets/b0544064-b83b-4ce5-9cf8-ae26db4b51e3"><img src="https://github.com/user-attachments/assets/b0544064-b83b-4ce5-9cf8-ae26db4b51e3" width="600px" /></a>
+
+---
 
 # Linux Pipewire Portal screen capture for Wayland
 
