@@ -43,7 +43,7 @@ To use the high-performance **DMA/EGL** mode, vendor-specific drivers are requir
 
 *Note: If these drivers are missing, the system will use **File Descriptor (SHM)** mode. It remains functional, but lacks the full performance of zero-copy acceleration.*
 
-### Configuration Steps
+### 3. Configuration Steps
 
 In the **"Software Screen Capture"** tab, ensure that **Pipewire** is listed as the automatically selected grabber. (Note: Pipewire will not be available if HyperHDR is running as a Linux system service). 
 
@@ -52,9 +52,9 @@ Under **"Instance Screen Capture"**, check **"Enable system capture"**. This sho
 <a href="https://github.com/user-attachments/assets/14e10e59-6d0b-4c7f-8668-c9c932b8b8ef"><img width="400" src="https://github.com/user-attachments/assets/14e10e59-6d0b-4c7f-8668-c9c932b8b8ef" /></a>
 <a href="https://github.com/user-attachments/assets/bf426b40-945f-4c78-8e08-4dc90eeaedac"><img width="400" src="https://github.com/user-attachments/assets/bf426b40-945f-4c78-8e08-4dc90eeaedac" /></a>
 
-### Verification and Stability
+### 4. Verification and Stability
 
-Once successful, you can verify if the video stream is working correctly in the live preview. Check the HyperHDR logs for more detailed technical information, such as whether DMA mode was activated or if it fell back to file descriptors. Please note: HyperHDR only reports its capability to handle DMA mode; whether Pipewire actually provides it depends on your GFX driver, Pipewire version or the Wayland compositor rather than out application itself.
+Once successful, you can verify if the video stream is working correctly in the live preview. Check the HyperHDR logs for more detailed technical information, such as whether DMA mode was activated or if it fell back to file descriptors. Please note: HyperHDR only reports its capability to handle DMA mode; whether Pipewire actually provides it depends on your GFX driver, Pipewire version or the Wayland compositor rather than our application itself.
 
 We strongly recommend enabling the "Disable on OS lock or monitor off" option in the "General" tab. This minimizes the risk of the grabber attempting to resume before the user session or display are fully re-initialized. Such timing issues can cause Pipewire to reject the saved session token, forcing you to manually re-select the monitor.
 
