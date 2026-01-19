@@ -1,7 +1,7 @@
 ## Introduction
 
 1. [Windows DirectX11 screen capture](#windows-directx11-screen-capture)
-2. [Linux Pipewire Portal screen capture for Wayland](#first-steps)
+2. [Linux Pipewire Portal screen capture for Wayland](#linux-pipewire-portal-screen-capture-for-wayland)
 
 ---
 
