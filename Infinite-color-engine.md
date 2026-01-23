@@ -67,7 +67,7 @@ In addition to the transition to floating-point numbers, the focus was on adding
 
 ## Infinite Color Engine: 24-bit Anti-Flickering Filter (v22beta2)
 
-- New smoothing architecture rewritten from scratch to leverage a high-precision float pipeline. Disabled by default. It can be enabled in the smoothing settings.
+- New smoothing architecture rewritten from scratch to leverage a high-precision float pipeline. 
 
 - Replaces legacy integer-based delta blocking, which often "froze" slow transitions because it couldn't perceive sub-integer movement between steps.
 
