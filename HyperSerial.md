@@ -31,6 +31,8 @@ that allows:
   
 --------------------------------------------------------------------------------------------------------------  
 
-Also please check out other new feature added in the previous commit, that shows how many frames were dropped due to slow LED device or too high refresh rate set in the smoothing:
+If you have the 'Continuous output' option disabled, you may see dropped frames in the statistics (trash‑can icon). With this option off, HyperHDR saves resources by skipping RGB frame updates to the LED device more often than once per second if the frames are identical. Otherwise, these statistics may indicate that the LED rendering queue is becoming clogged:
 
 ![obraz](https://user-images.githubusercontent.com/69086569/205317630-78013485-1f92-45a8-8fbc-160bb8b5211b.png)
+
+
