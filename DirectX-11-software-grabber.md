@@ -1,0 +1,1 @@
+https://github.com/awawa-dev/HyperHDR/wiki/DirectX-11-software-grabber
