@@ -42,6 +42,23 @@ You may also be greeted with an error warning. Don't panic and go to the logs. I
 
   ![obraz](https://github.com/awawa-dev/HyperHDR/assets/69086569/b006ea1d-8097-437a-a9fa-3aa1943a5b81)
 
+### Configuration location
+
+Starting with version **22beta2**, HyperHDR has updated the logic for determining the user data storage directory to better align with modern operating system standards.
+
+* **Backward Compatibility:** Upon startup, HyperHDR checks for the existence of the legacy `~/.hyperhdr` directory. If it is found, the application will continue to use it as the primary storage location.
+* **Standard Path Migration:** If the legacy directory does not exist, HyperHDR will automatically create and use the standard application data location provided by the operating system.
+
+Default OS Locations examples:
+
+| Platform | Path |
+| :--- | :--- |
+| **Linux** | `~/.config/HyperHDR` |
+| **macOS** | `~/Library/Preferences/HyperHDR` |
+| **Windows** | `C:\Users\<User>\AppData\Local\HyperHDR` |
+
+Run `hyperhdr --help` or check the first few lines of the startup logs to see the active storage path for your system.
+
 ----
   
 ## Configuring the LED strip
