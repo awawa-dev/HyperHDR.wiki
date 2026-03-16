@@ -1,7 +1,7 @@
 # The New RGB to RGBW Algorithm with Temporal Dithering - powered by Infinite Color Engine
 
 ## The Inspiration: Eliminating the "Pumping" Effect
-The development of this new RGB to RGBW algorithm was sparked by a frustrating visual glitch: the "pumping" effect. This phenomenon was highly visible during rapid transitions from near-full brightness (white screen) to near-black scenes in a short time - something you can observe, for example, around the 10-12 second mark in the anime *"Lord of the Mysteries"*, which irritated me immensely.
+The development of this new RGB to RGBW algorithm was sparked by a frustrating visual glitch: the "pumping" effect. This phenomenon was highly visible during rapid transitions from near-full brightness (white screen) to near-black scenes in a short time - something you can observe, for example, at around 12 seconds in the intro of anime *"Lord of the Mysteries"*, which irritated me immensely.
 
 The issue didn't lie within standard smoothing algorithms or color temperature calibration via my HyperSerial. The real problem was the way the dedicated white diode was managed - specifically its power output, not just color calibration, which classic algorithms simply didn't take into account.
 
