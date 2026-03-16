@@ -9,8 +9,8 @@ After many experiments lasting since the beginning of 2026, I think I have final
 
 ---
 
-## TL;DR: The 3 Core Differences
-If you are short on time, here is exactly what changed to fix this issue:
+## The 3 strategic pillars of the algorithm's success
+Here is exactly what changed to fix this issue:
 
 * **1. Float-Based Infinite Color Engine (ICE):** First, the ideas of classic calibration from my HyperSerial were translated into the extended spectrum world of the Infinite Color Engine. The core difference is that while HyperSerial worked on 24-bit integer colors, ICE operates entirely on high-precision floats.
 * **2. Soft Mixer for the White Channel:** Second, a soft mixer was added to the white channel. The logic is simple: in darker scenes, we want to rely less on the W diode, whereas in bright scenes, we want to use it much more.
