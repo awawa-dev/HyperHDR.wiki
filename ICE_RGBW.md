@@ -46,7 +46,7 @@ This is necessary because such advanced calibration must now be performed direct
 <b>ICE white mixer threshold:</b><br>
 Defines the activation point for the soft-mixer. 
 It triggers a linear transition of the common RGB component to the white channel based on color brightness. 
-A value of 1.0 completely disables the white LED, while lower values determine the starting point for the gradual ramp-up e.g. 0% transfer at the threshold, 50% halfway to maximum.<br>
+A value of 1.0 completely disables the mixer taking all the common RGB into account, while lower values determine the starting point for the gradual ramp-up e.g. 0% transfer at the threshold, 50% halfway to maximum.<br>
 <hr>
 <b>ICE white led intensity:</b><br>
 Defines the physical brightness of the white LED relative to the combined RGB channels.
