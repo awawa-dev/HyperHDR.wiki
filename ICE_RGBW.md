@@ -24,6 +24,14 @@ All of this combined effectively minimizes the aforementioned pumping effect.
 We have added support for this new algorithm across all drivers: HyperSerial, HyperSPI, ArtNet, DDP, Hyperk, and RPI5 GPIO.
 
 **Important Note for Updating:**
-Network drivers (like Hyperk, ArtNet or DDP) will handle this new protocol automatically. However, for HyperSerial and HyperSPI, we had to add a new protocol version that supports sending "direct-32-bit" (RGBW rendered straight to the LED strip). **You will need to update your device firmware if you want to take advantage of this new feature.**
+Network drivers (like Hyperk, ArtNet or DDP) will handle this new protocol automatically. However, for HyperSerial and HyperSPI, we had to add a new protocol version that supports sending "direct-32-bit" (RGBW rendered straight to the LED strip). **You will need to update your device firmware to version v11 if you want to take advantage of this new feature.**
 
 This is necessary because such advanced calibration must now be performed directly on the HyperHDR unit, which then sends the ready-to-render RGBW frame to the device. Naturally, sending a 4-channel RGBW stream will cause a 33% overhead in data transfer. However, if you are using the long-recommended Raspberry Pi Pico - which realistically achieves speeds of several Mbps thanks to its CDC (USB) connection - you probably won't even feel it. It's even less of an issue with HyperSPI which uses over 20Mb speed.
+
+---
+
+## Setup
+
+| Configuration panel | Options |
+|--------------------------------|:------------------:|
+| <img width="500" alt="ice-rgbw" src="https://github.com/user-attachments/assets/5195f6f9-ec8c-4760-86a8-cba8d4476ca9" /> | |
