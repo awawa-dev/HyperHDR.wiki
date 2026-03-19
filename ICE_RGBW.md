@@ -54,7 +54,7 @@ Setting this value higher than your hardware's actual output will cause the engi
 <hr>
 <b>ICE white temperature:</b><br>
 Defines the color temperature (white point) of the dedicated white LED. Default values are empirically calibrated for SK6812 Cold White.
-If using warmer variants, such as SK6812 Neutral White, you may need to lower the Blue channel value to protect the physically weaker blue diode present in those models.
+If using warmer variants, such as SK6812 Neutral White, you may need to lower the Blue channel value to protect the light of physically weaker blue diode present in those models.
       </td>
     </tr>
   </tbody>
