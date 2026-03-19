@@ -21,7 +21,7 @@
     - [Hue gradient light strips](Hue-Entertainment-API-v2)
     - [HyperSerialPico and others](HyperSerial)
 - [Infinite Color Engine 🆕](Infinite-color-engine)
-- [RGB to RGBW with dithering (by iCE) 🆕](ICE_RGBW)
+- [RGB to RGBW with dithering (by iCE) 🆕](ICE-RGBW)
 - [Compiling HyperHDR](Compiling-HyperHDR)
 - [FAQ](FAQ)
 - [3.3V to 5V level shifter](Level-Shifter)
