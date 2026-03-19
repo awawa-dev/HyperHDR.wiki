@@ -32,31 +32,15 @@ This is necessary because such advanced calibration must now be performed direct
 
 ## Setup
 
-<table>
-  <thead>
-    <tr>
-      <th>Configuration panel</th>
-      <th>Options</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><img width="600" alt="ice-rgbw" src="https://github.com/user-attachments/assets/5195f6f9-ec8c-4760-86a8-cba8d4476ca9" /></td>
-      <td>
-<b>ICE white mixer threshold:</b><br>
+- **ICE white mixer threshold:**  
 Defines the activation point for the soft-mixer. 
 It triggers a linear transition of the common RGB component to the white channel based on color brightness. 
 A value of 1.0 completely disables the mixer taking all the common RGB into account, while lower values determine the starting point for the gradual ramp-up e.g. 0% transfer at the threshold, 50% halfway to maximum.<br>
-<hr>
-<b>ICE white led intensity:</b><br>
+- **ICE white led intensity:**  
 Defines the physical brightness of the white LED relative to the combined RGB channels.
 Setting this value higher than your hardware's actual output will cause the engine to underdrive the white channel, resulting in lower overall utilization of the white LED.<br>
-<hr>
-<b>ICE white temperature:</b><br>
+- **ICE white temperature:** 
 Defines the color temperature (white point) of the dedicated white LED. Default values are empirically calibrated for SK6812 Cold White.
 If using warmer variants, such as SK6812 Neutral White, you may need to lower the Blue channel value to protect the light of physically weaker blue diode present in those models.
-      </td>
-    </tr>
-  </tbody>
-</table>
 
+<img width="400" alt="ice-rgbw" src="https://github.com/user-attachments/assets/5195f6f9-ec8c-4760-86a8-cba8d4476ca9" />
