@@ -44,7 +44,7 @@ Defines the color temperature (white point) of the dedicated white LED. Default 
 If using warmer variants, such as SK6812 Neutral White, you may need to lower the Blue channel value to protect the light of physically weaker blue diode present in those models.
 
 > [!TIP]
-> For testing: to enable the white diode for the full common RGB component, set the mixer to 0.0 and temperature to (1.0, 1.0, 1.0).  
+> For testing: to enable the white diode for the full common RGB part, set the mixer to 0.0 and temperature to (1.0, 1.0, 1.0).  
 > To disable the white diode and produce white color from RGB diodes, set the temperature to (0.0, 0.0, 0.0).
 
 <img width="400" alt="ice-rgbw" src="https://github.com/user-attachments/assets/5195f6f9-ec8c-4760-86a8-cba8d4476ca9" />
