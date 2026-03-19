@@ -37,8 +37,8 @@ Defines the activation point for the soft-mixer.
 It triggers a linear transition of the common RGB component to the white channel based on color brightness. 
 A value of 1.0 completely disables the mixer taking all the common RGB into account, while lower values determine the starting point for the gradual ramp-up e.g. 0% transfer at the threshold, 50% halfway to maximum.<br>
 - **ICE white led intensity:**  
-Defines the physical brightness of the white LED relative to the combined RGB channels.
-Setting this value higher than your hardware's actual output will cause the engine to underdrive the white channel, resulting in lower overall utilization of the white LED.<br>
+Defines the physical brightness of the typically higher-intensity white diode relative to the combined RGB diodes.
+Setting this value higher than your hardware's actual output will cause the engine to underdrive the white channel, resulting in lower overall utilization of the white diode.<br>
 - **ICE white temperature:** 
 Defines the color temperature (white point) of the dedicated white LED. Default values are empirically calibrated for SK6812 Cold White.
 If using warmer variants, such as SK6812 Neutral White, you may need to lower the Blue channel value to protect the light of physically weaker blue diode present in those models.
