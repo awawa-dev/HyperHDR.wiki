@@ -27,7 +27,7 @@ Users utilizing hardware with low update frequencies—such as large LEDs withou
 
 ---
 
-## Hardware Support & Network Requirements
+## Firmware and Driver Requirements
 We have added support for this new algorithm across all drivers: HyperSerial, HyperSPI, ArtNet, DDP, Hyperk, and RPI5 GPIO.
 
 **Important Note for Updating:**
