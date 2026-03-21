@@ -1,7 +1,7 @@
 # Advanced RGB to RGBW Conversion with Temporal Dithering (ICE)
 
 ## Problem Statement: Eliminating Luminance "Pumping"
-The development of this algorithm was driven by the need to eliminate the "pumping" effect—a visible luminance instability occurring during rapid transitions between high-brightness and near-black scenes. This artifact is particularly noticeable in high-contrast content (e.g., the 21-second mark in each of the *Lord of the Mysteries* episode intro), where standard smoothing and color temperature calibration fail to maintain consistent output.
+The development of this algorithm was driven by the need to eliminate the "pumping" effect—a visible luminance instability occurring during rapid transitions between high-brightness and near-black scenes. This artifact is particularly noticeable in high-contrast content (e.g., the 21-second mark in each of the *Lord of the Mysteries* episodes intro), where standard smoothing and color temperature calibration fail to maintain consistent output.
 
 The root cause was identified as the management of the dedicated white diode's power output. Conventional algorithms typically do not account for the non-linear relationship between the white channel and overall scene luminance during these sharp transitions.
 
