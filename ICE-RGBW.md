@@ -1,22 +1,29 @@
-# The New RGB to RGBW Algorithm with Temporal Dithering - powered by Infinite Color Engine
+# Advanced RGB to RGBW Conversion with Temporal Dithering (ICE)
 
-## The Inspiration: Eliminating the "Pumping" Effect
-The development of this new RGB to RGBW algorithm was sparked by a frustrating visual glitch: the "pumping" effect. This phenomenon was highly visible during rapid transitions from near-full brightness (white screen) to near-black scenes in a short time - something you can observe, for example, at around 21 seconds in the intro of anime *"Lord of the Mysteries"*, which irritated me immensely.
+## Problem Statement: Eliminating Luminance "Pumping"
+The development of this algorithm was driven by the need to eliminate the "pumping" effect—a visible luminance instability occurring during rapid transitions between high-brightness and near-black scenes. This artifact is particularly noticeable in high-contrast content (e.g., the 21-second mark in the *Lord of the Mysteries* intro), where standard smoothing and color temperature calibration fail to maintain consistent output.
 
-The issue didn't lie within standard smoothing algorithms or color temperature calibration via my HyperSerial. The real problem was the way the dedicated white diode was managed - specifically its power output, not just color calibration, which classic algorithms simply didn't take into account.
-
-After many experiments lasting since the beginning of 2026, I think I have finally found the solution.
+The root cause was identified as the management of the dedicated white diode's power output. Conventional algorithms typically do not account for the non-linear relationship between the white channel and overall scene luminance during these sharp transitions.
 
 ---
 
-## The 3 strategic pillars of the algorithm's success
-Here is exactly what changed to fix this issue:
+## Technical Implementation
 
-* **1. Float-Based Infinite Color Engine (ICE):** First, the ideas of classic calibration from my HyperSerial were translated into the extended spectrum world of the Infinite Color Engine. The core difference is that while HyperSerial worked on 24-bit integer colors, ICE operates entirely on high-precision floats.
-* **2. Soft Mixer for the White Channel:** Second, a soft mixer was added to the white channel. The logic is simple: in darker scenes, we want to rely less on the W diode, whereas in bright scenes, we want to use it much more.
-* **3. Temporal Dithering:** The third element is dithering, which allows the algorithm to remember the accumulated quantization error from previous frames. 
+### High-Precision Floating-Point Processing (ICE)
+The Infinite Color Engine (ICE) replaces standard 24-bit integer workflows with a high-precision floating-point pipeline. While previous iterations (such as HyperSerial) operated within integer constraints, ICE performs all internal color calculations using floats to preserve data integrity across the extended spectrum.
 
-All of this combined effectively minimizes the aforementioned pumping effect.
+### Dynamic White Channel Scaling
+A "Soft Mixer" has been implemented for the white channel. The algorithm dynamically adjust the white diode's weighting based on the scene's brightness. In low-light environments, the reliance on the W diode is minimized to preserve black levels; in high-brightness scenes, its utilization is increased to maximize output efficiency.
+
+### Temporal Dithering and Error Accumulation
+To mitigate quantization artifacts, the algorithm employs temporal dithering. This process tracks and carries over quantization errors from previous frames, distributing the error across the time domain to ensure smoother gradients and transitions.
+
+---
+
+## Hardware Requirements and Constraints
+**Important:** The effectiveness of Temporal Dithering is strictly dependent on the LED refresh rate. 
+
+Users utilizing hardware with low update frequencies—such as large LEDs without multi-segment optimization, limited or unstable WiFi connection in case of wireless LED drivers or Arduino-based setups limited to ~25Hz —should not expect significant visual improvements. For the dithering to function as intended and eliminate visible flickering, a high-frequency refresh rate is mandatory.
 
 ---
 
