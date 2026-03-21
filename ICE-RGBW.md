@@ -25,6 +25,10 @@ To mitigate quantization artifacts, the algorithm employs temporal dithering. Th
 
 Users utilizing hardware with low update frequencies—such as large Neopixel LEDs setups without multi-segment optimization, limited or unstable WiFi connection in case of wireless LED controllers or Arduino-based setups limited to ~25Hz —should not expect significant visual improvements. For the dithering to function as intended and eliminate visible flickering, a high-frequency refresh rate is mandatory.
 
+
+> [!WARNING]
+> Due to the nature of dithering, the minimum required FPS when rendering to LEDs is around 50Hz, with 80Hz being recommended. And we're talking about the actual refresh rate — not just you setting the smoothing refresh rate to that value, only for your controller to fail at displaying it because of a NeoPixel bottleneck or controller's slow communication. However, since we've been recommending an optimal build with fast communication thanks to HyperSerial & HyperSPI and the possible use of multi-segmenting for years, if you've followed those guidelines, you'll be reaping the rewards right now
+
 ---
 
 ## Firmware and Driver Requirements
