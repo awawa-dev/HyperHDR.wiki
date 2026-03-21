@@ -27,7 +27,7 @@ Users utilizing hardware with low update frequencies—such as large Neopixel LE
 
 
 > [!WARNING]
-> Due to the nature of dithering, the minimum required FPS when rendering to LEDs is around 50Hz, with 80Hz being recommended. And we're talking about the actual refresh rate — not just you setting the smoothing refresh rate to that value, only for your controller to fail at displaying it because of a NeoPixel bottleneck or controller's slow communication. However, since we've been recommending an optimal build with fast communication thanks to HyperSerial & HyperSPI and the possible use of multi-segmenting for years, if you've followed those guidelines, you'll be reaping the rewards right now
+> Due to the nature of dithering, the minimum required FPS when rendering to LEDs is around 50Hz, with 60-80Hz being recommended. And we're talking about the actual refresh rate — not just you setting the smoothing refresh rate to that value, only for your controller to fail at displaying it because of a NeoPixel bottleneck or controller's slow communication. However, since we've been recommending an optimal build with fast communication thanks to HyperSerial & HyperSPI and the possible use of multi-segmenting for years, if you've followed those guidelines, you'll be reaping the rewards right now
 
 ---
 
