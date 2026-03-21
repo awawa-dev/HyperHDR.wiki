@@ -23,7 +23,7 @@ To mitigate quantization artifacts, the algorithm employs temporal dithering. Th
 ## Hardware Requirements and Constraints
 **Important:** The effectiveness of Temporal Dithering is strictly dependent on the LED refresh rate. 
 
-Users utilizing hardware with low update frequencies—such as large Neopixel LEDs setups without multi-segment optimization, limited or unstable WiFi connection in case of wireless LED controllers or Arduino-based setups limited to ~25Hz —should not expect significant visual improvements. For the dithering to function as intended and eliminate visible flickering, a high-frequency refresh rate is mandatory.
+Users utilizing hardware with low update frequencies—such as large Neopixel LEDs setups without multi-segment optimization, limited or unstable WiFi connection in case of wireless LED controllers or Arduino-based setups limited to ~25Hz —should not expect significant visual improvements. For the dithering to function as intended and eliminate visible flickering, a high-frequency refresh rate is mandatory. **Otherwise, dithering might actually make things worse by introducing its own visible flickering on low-frequency setups.**
 
 
 > [!WARNING]
