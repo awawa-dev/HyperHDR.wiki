@@ -42,11 +42,13 @@ This is necessary because such advanced calibration must now be performed direct
 ---
 
 ## Setup
+  
+<img width="440" alt="ice" src="https://github.com/user-attachments/assets/f962c4a2-f531-4bab-a99c-cf85ac7ddbe1" /><br/>
 
 - **ICE white mixer threshold:**  
 Defines the activation point for the soft-mixer. 
 It triggers a linear transition of the common RGB component to the white channel based on color brightness. 
-A value of 1.0 completely disables the mixer taking all the common RGB into account, while lower values determine the starting point for the gradual ramp-up e.g. 0% transfer at the threshold, 50% halfway to maximum.<br>
+A value of 1.0 completely disables the mixer taking all the common RGB into account **(significantly increases the white diode's contribution)**, while lower values determine the starting point for the gradual ramp-up e.g. 0% transfer at the threshold, 50% halfway to maximum.<br>
 - **ICE white led intensity:**  
 Defines the physical brightness of the typically higher-intensity white diode relative to the combined RGB diodes.
 Setting this value higher than your hardware's actual output will cause the engine to underdrive the white channel, resulting in lower overall utilization of the white diode.<br>
@@ -57,5 +59,3 @@ If using warmer variants, such as SK6812 Neutral White, you may need to lower th
 > [!TIP]
 > For testing: to enable the white diode for the full common RGB part, set the mixer to 1.0 and temperature to (1.0, 1.0, 1.0).  
 > To disable the white diode and produce white color from RGB diodes, set the temperature to (0.0, 0.0, 0.0).
-
-<img width="400" alt="ice-rgbw" src="https://github.com/user-attachments/assets/5195f6f9-ec8c-4760-86a8-cba8d4476ca9" />
