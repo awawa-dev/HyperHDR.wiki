@@ -43,7 +43,7 @@ This is necessary because such advanced calibration must now be performed direct
 
 ## Setup
   
-<img width="440" alt="ice" src="https://github.com/user-attachments/assets/f962c4a2-f531-4bab-a99c-cf85ac7ddbe1" /><br/>
+<img width="440" alt="ice" src="https://github.com/user-attachments/assets/b58a85b2-6b5b-4074-9bfc-b87e0523f349" /><br/>
 
 - **ICE white mixer threshold:**  
 Defines the activation point for the soft-mixer. 
