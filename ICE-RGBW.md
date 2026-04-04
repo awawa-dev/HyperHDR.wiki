@@ -16,7 +16,7 @@ The Infinite Color Engine (ICE) replaces standard 24-bit integer workflows with 
 A "Soft Mixer" has been implemented for the white channel. The algorithm dynamically adjust the white diode's weighting based on the scene's brightness. In low-light environments, the reliance on the W diode is minimized to preserve black levels; in high-brightness scenes, its utilization is increased to maximize output efficiency.
 
 ### Temporal Dithering and Error Accumulation
-To mitigate quantization artifacts, the algorithm employs temporal dithering. This process tracks and carries over quantization errors from previous frames, distributing the error across the time domain to ensure smoother gradients and transitions.
+To mitigate quantization artifacts, the algorithm employs temporal dithering. This process tracks and carries over quantization errors from previous frames, distributing the error across the time domain to ensure smoother gradients and transitions. To avoid the risk of unnecessary flickering, we disable temporal dithering when the LED color remains unchanged. Thus, temporal dithering is used exclusively to ensure maximum smoothness in animation transitions, accounting for 8-bit quantization errors from previous frames.
 
 ---
 
