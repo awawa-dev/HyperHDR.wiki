@@ -20,3 +20,7 @@ As an interesting side note: this setup also allows you to use **ESP32** or **Ra
 
 * **Linux:** HyperHDR utilizes the open-source **libftdi** library.
 * **Windows:** Due to the complexity of installing `libftdi` on Windows, the official **manufacturer drivers** are used instead. The driver should be automatically installed by Windows upon connecting the FT232H to the computer. Ensure the FT232H is correctly configured and recognized in the **Device Manager** before proceeding.
+
+
+<a href="https://github.com/user-attachments/assets/736ae425-c00b-4952-b1f7-70bcb0e20b8a"><img width="320px" src="https://github.com/user-attachments/assets/736ae425-c00b-4952-b1f7-70bcb0e20b8a"></img></a>
+
