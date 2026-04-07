@@ -14,7 +14,7 @@
     - [Software screen capture](Software-screen-capture)
     - [Audio-reactive lighting effects](Audio-reactive)
     - [Raspberry Pi 5 GPIO PWM 🆕](Raspberry-Pi-5-PWM)
-    - [FTDI 🆕](ftdi)
+    - [FTDI 🆕](FTDI)
     - [Zigbee2MQTT lights](Zigbee2MQTT-lights)
     - [Home Assistant lights](Home-Assistant-lights)
     - [JSON API](JSON-API)
