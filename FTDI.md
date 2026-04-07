@@ -14,8 +14,7 @@ As an interesting side note: this setup also allows you to use **ESP32** or **Ra
 ### Voltage and Logic Levels
 
 * **3.3V Logic:** Since the device operates at 3.3V, it is natively compatible with **HyperSPI** controllers.
-* **Direct LED Connection:** For stable operation when driving 5V LED strips directly, you will need a **common ground** and a **3.3V to 5V level shifter**.  
-Neopixel LED strips (e.g., WS2812B, SK6812) utilize a single **DATA** line for data transmission, SPI LEDs (e.g., APA102) require both **DATA** and **CLOCK** lines for communication.
+* **Direct LED Connection:** For stable operation when driving 5V LED strips directly, you will need a **common ground** and a **3.3V to 5V level shifter**. Neopixel LED strips (e.g., WS2812B, SK6812) utilize a single **DATA** line for data transmission, SPI LEDs (e.g., APA102) require both **DATA** and **CLOCK** lines for communication.
 
 ### Driver Installation
 
