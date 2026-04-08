@@ -30,12 +30,12 @@ For Pico boards, the process uses Mass Storage Mode rather than direct Web Seria
 
 ### 1.4 Flashing ESP32 / ESP8266
 
-These chips can be flashed directly from the web installer if you are using a compatible browser. If the board is not detected automatically, you may need to enter the bootloader manually e.g., ESP32-S2:** Press and hold **Rst + 0**, release Rst, then release 0.
+These chips can be flashed directly from the web installer if you are using a compatible browser. If the board is not detected automatically, you may need to enter the DFU mode manually.
 
 **Browser Compatibility:**
 You must use a browser that supports the **Web Serial API** (such as Google Chrome, Microsoft Edge, or Opera). **Firefox is not supported** as it does not allow web-based serial communication.
 
-If you encounter issues, you can flash the firmware manually using `esptool`. If you are unsure of the button combination for your specific board to enter DFU, consult its documentation or use an AI (like Gemini) to find the correct combination.  
+If you encounter issues, you can flash the firmware manually using `esptool`. If you are unsure of the button combination for your specific board to enter DFU, consult its documentation or use an AI (like Gemini) to find the correct combination. E.g. for **ESP32-S2** to enter DFU mode: Press and hold **Rst + 0**, release **Rst**, then release **0**.
 
 Example usage of esptool for ESP32-S2 board in DFU mode:  
 `esptool.py write_flash 0x0 Hyperk_0.0.2-beta_esp32s2_factory.bin`.  
