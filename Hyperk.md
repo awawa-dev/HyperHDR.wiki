@@ -16,7 +16,7 @@ The following chips are currently supported:
 ### 1.2 Web Installer
 
 The easiest way to flash your device is via the official web installer:
-👉 [https://awawa-dev.github.io/hyperk/installer.html](https://awawa-dev.github.io/hyperk/installer.html)
+👉 [https://hyperk.hyperhdr.org](https://hyperk.hyperhdr.org)
 
 ### 1.3 Flashing Raspberry Pi Pico W
 
