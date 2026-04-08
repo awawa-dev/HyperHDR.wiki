@@ -18,7 +18,7 @@ The following chips are currently supported:
 The easiest way to flash your device is via the official web installer:
 👉 [https://hyperk.hyperhdr.org](https://hyperk.hyperhdr.org)
 
-<img width="884" alt="installer" src="https://github.com/user-attachments/assets/5afe37fd-5626-4299-8c11-023653388924" />
+<img width="774" height="678" alt="installer" src="https://github.com/user-attachments/assets/71188dd0-2d5b-4f07-b29c-7efeef20260c" />
 
 ### 1.3 Flashing Raspberry Pi Pico W
 
