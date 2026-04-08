@@ -27,8 +27,8 @@ For Pico boards, the process uses Mass Storage Mode rather than direct Web Seria
 1.  **Enter DFU Mode:**
     * If your Pico has **one button (BOOT)**: Press and hold it while connecting the board to your USB port. Release the button once connected.
     * If your Pico has **two buttons (BOOT and RESET)**: Connect it to the USB port. Press and hold both buttons, release RESET, then release BOOT.
-2.  **Copy Firmware:** The board will appear on your computer as a removable drive.
-3.  Download the appropriate firmware file from the installer page and copy it directly onto the Pico drive. The device will automatically update and reboot.
+2.  The Pico board will appear on your computer as a removable drive.
+3.  **Copy Firmware:** Download the appropriate firmware file from the installer page and copy it directly onto the Pico drive. The device will automatically update and reboot.
 
 ### 1.4 Flashing ESP32 / ESP8266
 
