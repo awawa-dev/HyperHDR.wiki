@@ -59,7 +59,7 @@ All the settings will be erased and the bootloader will be restored.
 |--------------------|--------------------|--------------------|--------------------|
 | ![1](https://github.com/user-attachments/assets/994a2b1e-f6a7-4a9d-a034-3f62788a8051) | ![2](https://github.com/user-attachments/assets/bf0ae90c-f1f5-4142-a016-9bf0091fb118) | ![3](https://github.com/user-attachments/assets/c9ece6b1-a055-4d68-8e93-21a00d0cec54) | ![4](https://github.com/user-attachments/assets/83640dd1-c84b-49c1-820b-c4db11adc678) |
 
-## Chapter 4: Integration with HyperHDR, HomeAssistant etc.
+## Chapter 4: Integration with HyperHDR, Home Assistant, and others
 
 |                    |                    |
 |--------------------|--------------------|
