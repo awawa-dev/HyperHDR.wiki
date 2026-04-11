@@ -4,7 +4,7 @@
     - [LibreELEC](LibreELEC)
     - [Linux/Debian&Ubuntu repository](Installation#debian-and-ubuntu-apt-repository)
     - [Linux/RaspberryPi SD card](Installation#hyperhdr-custom-raspberry-pi-os-distribution)
-    - [Linux/general](Installation#linux)
+    - [Linux CLI:Debian/RPM/ArchLinux](Installation#linux-debianrpmarchlinux)
     - [macOS](Installation#macos)    
 - Configurations
     - [Quick start](Quick-start)
