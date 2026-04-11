@@ -123,13 +123,25 @@ SSH and SPI are enabled on default.
     - Raspberry Pi OS 64bits choose ````aarch64```` suffix. For example:  
       ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v22.0.0/HyperHDR-22.0.0-Linux-aarch64.deb````
 
-    - Generic x86 Linux: choose ````amd64```` suffix. For example:  
+    - Generic x86 Debian/Ubuntu Linux: choose ````amd64```` suffix. For example:  
       ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v22.0.0/HyperHDR-22.0.0-Linux-amd64.deb````
-  
-- Install the package that you have downloaded from the current directory. For example:  
-  ````sudo apt install ./HyperHDR-22.0.0-Linux-aarch64.deb````
 
-- HyperHDR should be up and running on the 8090 (HTTP) or 8092 (HTTPS) port.
+    - RPM based system choose ````RPM```` extension. For example:
+      ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v22.0.0/HyperHDR-22.0.0.43.beta1-x86_64.rpm````
+
+    - Arch Linux based system choose ````pkg.tar.zst```` extension. For example:
+      ````wget https://github.com/awawa-dev/HyperHDR/releases/download/v22.0.0/HyperHDR-22.0.0beta1-1-x86_64.pkg.tar.zst````
+  
+- Install the package that you have downloaded from the current directory. For example:    
+    - Generic Debian/Ubuntu Linux for ex.: ````sudo apt install ./HyperHDR-22.0.0-Linux-aarch64.deb````
+
+    - RPM based system for ex.: ````sudo apt install ./HyperHDR-22.0.0.43.beta1-x86_64.rpm````
+
+    - Arch Linux based system for ex.: ````sudo apt install ./HyperHDR-22.0.0.43.beta1-x86_64.rpm````
+
+- HyperHDR service is only installed when no GUI is detected. This is because system services cannot access software screen grabbers (such as Pipewire) when a graphical session is active. However, you can still install it manually: ````sudo systemctl enable --now hyperhdr@pi.service````
+
+- If the service is active or you ran the application manually, HyperHDR should be up and running on the 8090 (HTTP) or 8092 (HTTPS) port.
 
 - If the WWW panel is out of reach then run the following command to check what's happening: ````/usr/bin/hyperhdr -d````  
 
