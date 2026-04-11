@@ -135,11 +135,12 @@ SSH and SPI are enabled on default.
 - Install the package that you have downloaded from the current directory. For example:    
     - Generic Debian/Ubuntu Linux for ex.: ````sudo apt install ./HyperHDR-22.0.0-Linux-aarch64.deb````
 
-    - RPM based system for ex.: ````sudo apt install ./HyperHDR-22.0.0.43.beta1-x86_64.rpm````
+    - RPM based system for ex.: ````sudo dnf install ./HyperHDR-22.0.0.43.beta1-x86_64.rpm````
 
-    - Arch Linux based system for ex.: ````sudo apt install ./HyperHDR-22.0.0.43.beta1-x86_64.rpm````
+    - Arch Linux based system for ex.: ````sudo pacman -U ./HyperHDR-22.0.0beta1-1-x86_64.pkg.tar.zst````
 
-- HyperHDR service is only installed when no GUI is detected. This is because system services cannot access software screen grabbers (such as Pipewire) when a graphical session is active. However, you can still install it manually: ````sudo systemctl enable --now hyperhdr@pi.service````
+- HyperHDR service is only installed when no GUI is detected. This is because system services cannot access software screen grabbers (such as Pipewire) when a graphical session is active. However, you can still install it manually (replace `pi` with your user name):  
+````sudo systemctl enable --now hyperhdr@pi.service````
 
 - If the service is active or you ran the application manually, HyperHDR should be up and running on the 8090 (HTTP) or 8092 (HTTPS) port.
 
