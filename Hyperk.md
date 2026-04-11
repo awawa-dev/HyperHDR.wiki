@@ -53,8 +53,14 @@ All the settings will be erased and the bootloader will be restored.
 | ![1](https://github.com/user-attachments/assets/98038883-523b-4c42-a309-7030d14ef4fe) | ![2](https://github.com/user-attachments/assets/f4ef5299-76e4-4dcb-bc1b-af868167c133) | ![3](https://github.com/user-attachments/assets/7f848b07-cddf-4dd2-937b-711de5e76086) | ![4](https://github.com/user-attachments/assets/5d7e19ae-2854-47e2-ab6f-9a72d4bd6b5e) |
 | ![5](https://github.com/user-attachments/assets/62a2ceb0-d735-497b-9174-406ea709f29c) | ![6](https://github.com/user-attachments/assets/aa86ee41-27ba-40a3-ae69-5efab68f36a4) | ![7](https://github.com/user-attachments/assets/429f65e1-45bd-48f8-a0ac-ce82587f9cd6) | ![8](https://github.com/user-attachments/assets/4ce24694-9f59-45ab-8840-9d64be475fd0) |
 
-## Chapter 3: Configuration and integration
+## Chapter 3: Configuration
 
 |                    |                    |                    |                    |
 |--------------------|--------------------|--------------------|--------------------|
 | ![1](https://github.com/user-attachments/assets/994a2b1e-f6a7-4a9d-a034-3f62788a8051) | ![2](https://github.com/user-attachments/assets/bf0ae90c-f1f5-4142-a016-9bf0091fb118) | ![3](https://github.com/user-attachments/assets/c9ece6b1-a055-4d68-8e93-21a00d0cec54) | ![4](https://github.com/user-attachments/assets/83640dd1-c84b-49c1-820b-c4db11adc678) |
+
+## Chapter 4: Integration with HyperHDR, HomeAssistant etc.
+
+|                    |                    |
+|--------------------|--------------------|
+| ![1](https://github.com/user-attachments/assets/bf38fad9-e62a-414f-8a13-1b4e98c42df8) | ![2a](https://github.com/user-attachments/assets/ec5ac2db-dea9-461d-8031-348e80f62d12) |
