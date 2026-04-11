@@ -63,4 +63,4 @@ All the settings will be erased and the bootloader will be restored.
 
 |                    |                    |
 |--------------------|--------------------|
-| ![1](https://github.com/user-attachments/assets/bf38fad9-e62a-414f-8a13-1b4e98c42df8) | ![2a](https://github.com/user-attachments/assets/ec5ac2db-dea9-461d-8031-348e80f62d12) |
+| [![1](https://github.com/user-attachments/assets/bf38fad9-e62a-414f-8a13-1b4e98c42df8)](https://github.com/user-attachments/assets/bf38fad9-e62a-414f-8a13-1b4e98c42df8) | [![2a](https://github.com/user-attachments/assets/ec5ac2db-dea9-461d-8031-348e80f62d12)](https://github.com/user-attachments/assets/ec5ac2db-dea9-461d-8031-348e80f62d12) |
