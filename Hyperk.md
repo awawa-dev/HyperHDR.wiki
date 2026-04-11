@@ -44,3 +44,11 @@ Example usage of `esptool` for **ESP32-S2** board in DFU mode:
 All the settings will be erased and the bootloader will be restored.
 
 **Note:** After the firmware is successfully flashed, a **power cycle (unplug and replug the USB cable)** is highly recommended.
+
+
+## Chapter 2: First boot and WiFi configuration
+
+|                    |                    |                    |                    |
+|--------------------|--------------------|--------------------|--------------------|
+| ![1](https://github.com/user-attachments/assets/98038883-523b-4c42-a309-7030d14ef4fe) | ![2](https://github.com/user-attachments/assets/f4ef5299-76e4-4dcb-bc1b-af868167c133) | ![3](https://github.com/user-attachments/assets/7f848b07-cddf-4dd2-937b-711de5e76086) | ![4](https://github.com/user-attachments/assets/5d7e19ae-2854-47e2-ab6f-9a72d4bd6b5e) |
+| ![5](https://github.com/user-attachments/assets/62a2ceb0-d735-497b-9174-406ea709f29c) | ![6](https://github.com/user-attachments/assets/aa86ee41-27ba-40a3-ae69-5efab68f36a4) | ![7](https://github.com/user-attachments/assets/429f65e1-45bd-48f8-a0ac-ce82587f9cd6) | ![8](https://github.com/user-attachments/assets/4ce24694-9f59-45ab-8840-9d64be475fd0) |
