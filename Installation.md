@@ -108,11 +108,11 @@ SSH and SPI are enabled on default.
 
 ---
 
-## Linux
+## Linux Debian/RPM/ArchLinux
 
 - Connect to your Linux OS using SSH client (putty) or using keyboard/monitor. Log in with your default user.  
 
-- First uninstall the previous version of HyperHDR (if applied):  ````sudo apt remove hyperhdr````
+- First uninstall the previous version of HyperHDR (if applied). For ex. for Debian/Ubuntu:  ````sudo apt remove hyperhdr````
 
 - Go to the tmp directory:  ````cd /tmp````
 
