@@ -139,7 +139,7 @@ SSH and SPI are enabled on default.
 
     - Arch Linux based system for ex.: ````sudo pacman -U ./HyperHDR-22.0.0beta1-1-x86_64.pkg.tar.zst````
 
-- HyperHDR service is only installed when no GUI is detected. This is because system services cannot access software screen grabbers (such as Pipewire) when a graphical session is active. However, you can still install it manually (replace `pi` with your user name):  
+- HyperHDR service is only installed when no GUI is detected. This is because system services cannot access software screen grabbers (such as Pipewire) when a graphical session is active. However, you run HyperHDR from the menu or you can still install the service manually (replace `pi` with your user name):  
 ````sudo systemctl enable --now hyperhdr@pi.service````
 
 - If the service is active or you ran the application manually, HyperHDR should be up and running on the 8090 (HTTP) or 8092 (HTTPS) port.
