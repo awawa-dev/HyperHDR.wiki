@@ -32,7 +32,7 @@ Users utilizing hardware with low update frequencies—such as large Neopixel LE
 ---
 
 ## Firmware and Driver Requirements
-We have added support for this new algorithm across all drivers: HyperSerial, HyperSPI, ArtNet, DDP, Hyperk, and RPi/FTDI GPIO.
+We have added support for this new algorithm across all these drivers: HyperSerial, HyperSPI, ArtNet, DDP, Hyperk, FTDI and Raspberry Pi GPIO.
 
 **Important Note for Updating:**
 GPIO and network drivers (like Hyperk, ArtNet or DDP) will handle this new protocol automatically. However, for HyperSerial and HyperSPI, we had to add a new protocol version that supports sending "direct-32-bit" (RGBW rendered straight to the LED strip). **You will need to update your device firmware to version v11 if you want to take advantage of this new feature.**
