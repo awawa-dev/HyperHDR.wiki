@@ -79,7 +79,26 @@ If the connection is successful, your device is now part of your home network. Y
 | ![1](https://github.com/user-attachments/assets/98038883-523b-4c42-a309-7030d14ef4fe) | ![2](https://github.com/user-attachments/assets/f4ef5299-76e4-4dcb-bc1b-af868167c133) | ![3](https://github.com/user-attachments/assets/7f848b07-cddf-4dd2-937b-711de5e76086) | ![4](https://github.com/user-attachments/assets/5d7e19ae-2854-47e2-ab6f-9a72d4bd6b5e) |
 | ![5](https://github.com/user-attachments/assets/62a2ceb0-d735-497b-9174-406ea709f29c) | ![6](https://github.com/user-attachments/assets/aa86ee41-27ba-40a3-ae69-5efab68f36a4) | ![7](https://github.com/user-attachments/assets/429f65e1-45bd-48f8-a0ac-ce82587f9cd6) | ![8](https://github.com/user-attachments/assets/4ce24694-9f59-45ab-8840-9d64be475fd0) |
 
+----
+
 ## Chapter 3: Configuration
+
+Once the device is successfully connected to your WiFi and you have accessed the configuration page, it’s time to finalize the setup.
+
+### 3.1 Required Settings
+To get your LEDs running, configure the following:
+* **LED Type:** Select the specific protocol/chipset of your LED strip.
+* **LED Count:** Enter the total number of LEDs in your setup.
+* **GPIO Pin:** Specify the data pin on the board where the LEDs are connected.
+
+> [!NOTE]
+> All other settings are optional and can be adjusted later based on your preferences.
+
+### 3.2 Firmware Updates
+
+Under the settings, you will find the **OTA (Over-The-Air) Update** feature. This allows you to effortlessly upgrade to the latest firmware versions wirelessly, without needing to reconnect the device to your computer.
+
+----
 
 |                    |                    |                    |                    |
 |--------------------|--------------------|--------------------|--------------------|
