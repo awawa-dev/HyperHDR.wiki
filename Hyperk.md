@@ -71,6 +71,7 @@ Once the firmware has been successfully flashed, the device will boot into **Acc
 
 ### 2.4 Accessing the Interface
 If the connection is successful, your device is now part of your home network. You can access the Hyperk interface from your PC or smartphone by:
+
 * Navigating to `http://hyperk.local` in your browser (if the default name was kept and is unique).
 * Checking your router's DHCP client list to find the specific **IP address** assigned to the board.
 
