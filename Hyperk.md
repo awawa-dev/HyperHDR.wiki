@@ -34,8 +34,8 @@ For Pico boards, the process uses Mass Storage Mode rather than direct Web Seria
 
 These chips can be flashed directly from the web installer if you are using a compatible browser. If the board is not detected automatically, you may need to enter the DFU mode manually.
 
-**Browser Compatibility:**
-You must use a browser that supports the **Web Serial API** (such as Google Chrome, Microsoft Edge, or Opera). **Firefox is not supported** as it does not allow web-based serial communication.
+> [!IMPORTANT]
+> You must use a browser that supports the **Web Serial API** (such as Google Chrome, Microsoft Edge, or Opera). **Firefox is not supported** as it does not allow web-based serial communication.
 
 If you encounter issues, you can flash the `factory` firmware manually using `esptool`. If you are unsure of the button combination for your specific board to enter DFU, consult its documentation or use an AI (like Gemini) to find the correct combination. E.g. for **ESP32-S2** to enter DFU mode: Press and hold **Rst + 0**, release **Rst**, then release **0**.
 
@@ -47,6 +47,31 @@ All the settings will be erased and the bootloader will be restored.
 
 
 ## Chapter 2: First boot and WiFi configuration
+
+Once the firmware has been successfully flashed, the device will boot into **Access Point (AP) mode**. In this state, it hosts its own WiFi network, allowing you to connect and configure your local network credentials.
+
+### 2.1 Connecting to the Device
+1. On your mobile device, scan for available WiFi networks.
+2. Find and connect to the network named **"Hyperk-Setup"**.
+3. A notification should appear stating that a "Network login" is required. Tap it to automatically open the **Hyperk Configuration Page**.
+
+### 2.2 Configuring WiFi Settings
+1. Navigate to the **Settings** tab.
+2. Under the WiFi section, you will see a list of nearby networks detected by the board. You can select your network from the list or manually enter your **SSID**.
+> [!NOTE]
+> Currently, the ESP32-C5 is the only supported board with WiFi 6. The ESP8266 may struggle with modern routers: to ensure stability, disable **Airtime Fairness** and **Band Steering** (combined 2.4/5GHz) in your router settings. Using a dedicated 2.4GHz SSID is highly recommended.
+
+3. **Optional:** You may change the default **mDNS address** (hostname) to a custom name to make the device easier to identify on your network later.
+4. Finally, select your WiFi network, enter the password, and click **Save Wifi & Restart**.
+
+### 2.3 Connection & Fail-safe
+* After saving, the board will reboot and attempt to join your local WiFi.
+* **Fail-safe:** If the device cannot establish a connection within **12 seconds**, it will automatically revert to Access Point mode so you can re-configure the settings.
+
+### 2.4 Accessing the Interface
+If the connection is successful, your device is now part of your home network. You can access the Hyperk interface from your PC or smartphone by:
+* Navigating to `http://hyperk.local` in your browser (provided it is the only Hyperk device on the network).
+* Checking your router's DHCP client list to find the specific **IP address** assigned to the board.
 
 |                    |                    |                    |                    |
 |--------------------|--------------------|--------------------|--------------------|
