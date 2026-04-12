@@ -107,6 +107,30 @@ Under the settings, you will find the **OTA (Over-The-Air) Update** feature. Thi
 
 ## Chapter 4: Integration with HyperHDR, Home Assistant, and others
 
+
+With the device connected and the hardware configured, you can now integrate it with your smart home ecosystem or bias lighting software, such as **HyperHDR** or **Home Assistant**.
+
+### 4.1 HyperHDR Configuration
+While you can use standard protocols like `DDP` or `rawudp` in HyperHDR, we highly recommend using the **dedicated `hyperk` driver**. 
+
+* **Auto-Discovery:** The driver is designed to automatically locate your Hyperk device on the local network.
+* **Advanced Features:** Selecting this driver unlocks advanced RGBW calibration options and allows you to enable RGBW dithering.
+
+> [!WARNING]
+> LED Count Mismatch: Ensure that the number of LEDs configured in HyperHDR **exactly matches** the LED count you specified in the Hyperk web interface. Discrepancies here will cause display issues.
+
+### 4.2 Home Assistant & WLED API Compatibility
+Hyperk features a custom, lightweight implementation of the core **WLED API**. Because it speaks the same "language," any third-party software that supports WLED (like Home Assistant) should automatically discover and control your device without requiring additional plugins (as seen in the screenshot).
+
+In addition to basic JSON commands for toggling power and setting static colors, the device exposes several UDP services tailored for high-speed, real-time color streaming:
+
+| Service | Port | Protocol / Description |
+| :--- | :--- | :--- |
+| **Web GUI** | `80` | Device configuration interface |
+| **UDP DDP** | `4048` | DDP stream listener |
+| **UDP Raw RGB** | `5568` | Raw color stream listener |
+| **UDP RealTime** | `21324` | WLED real-time UDP stream listener |
+
 |                    |                    |
 |--------------------|--------------------|
 | [![1](https://github.com/user-attachments/assets/bf38fad9-e62a-414f-8a13-1b4e98c42df8)](https://github.com/user-attachments/assets/bf38fad9-e62a-414f-8a13-1b4e98c42df8) | [![2a](https://github.com/user-attachments/assets/ec5ac2db-dea9-461d-8031-348e80f62d12)](https://github.com/user-attachments/assets/ec5ac2db-dea9-461d-8031-348e80f62d12) |
