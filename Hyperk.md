@@ -90,6 +90,7 @@ To get your LEDs running, configure the following:
 * **LED Type:** Select the specific protocol/chipset of your LED strip.
 * **LED Count:** Enter the total number of LEDs in your setup.
 * **GPIO Pin:** Specify the data pin on the board where the LEDs are connected.
+Make sure you saved these settings.
 
 > [!NOTE]
 > All other settings are optional and can be adjusted later based on your preferences.
@@ -98,11 +99,11 @@ To get your LEDs running, configure the following:
 
 Under the settings, you will find the **OTA (Over-The-Air) Update** feature. This allows you to effortlessly upgrade to the latest firmware versions wirelessly, without needing to reconnect the device to your computer.
 
-----
-
 |                    |                    |                    |                    |
 |--------------------|--------------------|--------------------|--------------------|
 | ![1](https://github.com/user-attachments/assets/994a2b1e-f6a7-4a9d-a034-3f62788a8051) | ![2](https://github.com/user-attachments/assets/bf0ae90c-f1f5-4142-a016-9bf0091fb118) | ![3](https://github.com/user-attachments/assets/c9ece6b1-a055-4d68-8e93-21a00d0cec54) | ![4](https://github.com/user-attachments/assets/83640dd1-c84b-49c1-820b-c4db11adc678) |
+
+----
 
 ## Chapter 4: Integration with HyperHDR, Home Assistant, and others
 
