@@ -9,7 +9,7 @@ Before starting, ensure you have a compatible device and a stable USB connection
 The following chips are currently supported:
 
 * **Espressif Systems:** ESP8266, ESP32, ESP32-S2, ESP32-S3, ESP32-C2, ESP32-C3, ESP32-C5, ESP32-C6, and WT32-ETH01.
-    * **Note:** The **ESP32-C5** offers support for both standard 2.4 GHz Wi-Fi and the newer **Wi-Fi6** standard.
+    * **Note:** The **ESP32-C5** offers support for both standard 2.4 GHz Wi-Fi and the newer **Wi&#8209;Fi&nbsp;6** standard.
 * **Raspberry Pi Pico W:** RP2040 and RP2350.
     * **Important:** The **"W"** in "Pico W" is essential. Standard Pico boards without it do not have a Wi-Fi module and are not compatible.
 
@@ -60,7 +60,7 @@ Once the firmware has been successfully flashed, the device will boot into **Acc
 1. Navigate to the **Settings** tab.
 2. Under the WiFi section, you will see a list of nearby networks detected by the board. You can select your network from the list or manually enter your **SSID**.
 > [!NOTE]
-> Currently, the ESP32-C5 is the only supported board with WiFi 6. The ESP8266 may struggle with modern routers: to ensure stability, disable **Airtime Fairness** and **Band Steering** (combined 2.4/5GHz) in your router settings. Using a dedicated 2.4GHz SSID is highly recommended.
+> Currently, the ESP32-C5 is the only supported board with Wi&#8209;Fi&nbsp;6. The ESP8266 may struggle with modern routers: to ensure stability, disable **Airtime Fairness** and **Band Steering** (combined 2.4/5GHz) in your router settings. Using a dedicated 2.4GHz SSID is highly recommended.
 
 3. **Optional:** You may change the default **mDNS address** (hostname) to a custom name to make the device easier to identify on your network later.
 4. Finally, select your WiFi network, enter the password, and click **Save Wifi & Restart**.
