@@ -45,6 +45,7 @@ All the settings will be erased and the bootloader will be restored.
 
 **Note:** After the firmware is successfully flashed, a **power cycle (unplug and replug the USB cable)** is highly recommended.
 
+---
 
 ## Chapter 2: First boot and WiFi configuration
 
