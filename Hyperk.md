@@ -9,7 +9,7 @@ Before starting, ensure you have a compatible device and a stable USB connection
 The following chips are currently supported:
 
 * **Espressif Systems:** ESP8266, ESP32, ESP32-S2, ESP32-S3, ESP32-C2, ESP32-C3, ESP32-C5, ESP32-C6, and WT32-ETH01.
-> [!IMPORTANT]
+> [!TIP]
 > ESP32-C5 features dual-band  **Wi&#8209;Fi&nbsp;6** (2.4GHz and 5GHz), while ESP32-C6 supports **Wi&#8209;Fi&nbsp;6** on the 2.4GHz band only. For LED controlling applications, this standard provides crucial stability and responsiveness in congested wireless environments, rather than just raw throughput.
 * **Raspberry Pi Pico W:** RP2040 and RP2350.
     * **Important:** The **"W"** in "Pico W" is essential. Standard Pico boards without it do not have a Wi-Fi module and are not compatible.
