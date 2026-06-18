@@ -15,7 +15,7 @@ Because no one pays us for continuous hardware testing, and we have no connectio
 
 The cheapest N100 models may be louder than the RPi 5 with active cooling, but HyperHDR itself won't push the system to that level of load. However, the N100 is significantly faster than the RPi5 in our video processing. Although HyperHDR can run even on the RPi Zero, we definitely recommend and focus exclusively on using at a minimum a Raspberry Pi 4 equipped with the crucial USB 3.0 port.  
 
-Important: **HyperHDR does not officially support Raspberry Pi 3 and Raspberry Pi Zero 2 W for USB grabber setups.** These boards use the legacy DWC2 USB controller, which is known to cause issues with some UVC capture devices, resulting in corrupted colors or incorrect V4L2 control values. As the problem originates in the Raspberry Pi USB/kernel stack and remains unresolved, reliable operation cannot be guaranteed.
+**Important ⚠️: HyperHDR does not officially support Raspberry Pi 3 and Raspberry Pi Zero 2 W for USB grabber setups.** These boards use the legacy DWC2 USB controller, which is known to cause issues with some UVC capture devices, resulting in corrupted colors or incorrect V4L2 control values. As the problem originates in the Raspberry Pi USB/kernel stack and remains unresolved, reliable operation cannot be guaranteed.
 
 For Raspberry Pi, use only the original power supply. I have seen too many cases where users got into serious trouble using LED power supplies or cheap phone chargers to power them.
 
