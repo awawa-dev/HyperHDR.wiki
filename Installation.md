@@ -8,8 +8,7 @@ For example: `HyperHDR-22.0.0-Windows-AMD64.exe`
 
 - Uninstall previous version of HyperHDR (if applied). 
 
-- Run the installer. Windows probably will ask are you sure? It's default behavior for the first time usage for files downloaded from the internet without EV certificate which costs a lot.  
-![obraz](https://user-images.githubusercontent.com/69086569/200921434-d279a3be-4fa5-4abb-8480-d642c53212b3.png)
+- Run the installer. Thanks to the generous support of the [SignPath Foundation](https://signpath.org), our Windows installers are now officially digitally signed. This guarantees that our binaries are safe and untampered with. 
 
 - Then proceed with the installer... just click few times 'next' and 'finish'. 
 
