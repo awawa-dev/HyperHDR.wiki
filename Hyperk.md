@@ -26,7 +26,7 @@ The following chips are currently supported:
 | **ESP32-S2, ESP32-S3** | RMT | ✅ (2) | ✅ | ⚠️ IRQ thunderstorm |
 | **ESP32-C2** | SPI bitbang (DMA) | ❌ | — | 🟢 None |
 | **ESP32-C3** | SPI bitbang (DMA) | ❌ | — | 🟢 None |
-| **ESP32-C3** | RMT | ✅ (1) | ❌ | ⚠️ IRQ thunderstorm |
+| **ESP32-C3** | RMT | ❌ | — | ⚠️ IRQ thunderstorm |
 | **ESP32-C5, ESP32-C6** | SPI bitbang (DMA) | ❌ | — | 🟢 None |
 | **ESP32-C5, ESP32-C6** | PARLIO 🏆 | ✅ (8) | ✅ | 🟢 None |
 | **RP2040, RP2350 (Pico W)** | PIO 🏆 | ✅ (8) | ✅ | 🟢 None |
