@@ -16,7 +16,7 @@ The following chips are currently supported:
 
 ### 1.2 Neopixel emulation & multi-segment support
 
-| Platform / Chip | Rendering Method | Multi-segment | Synchronized | Risk of resource conflict |
+| Platform / Chip | Rendering Method | Multi-segment<br>support | Multi-segment<br>synchronized | Risk of resource conflict |
 | :--- | :--- | :--- | :--- | :--- |
 | **ESP8266** | UART | ❌ | — | 🟢 None |
 | **ESP32** | SPI bitbang (DMA) | ✅ (2) | ❌ | 🟢 None |
