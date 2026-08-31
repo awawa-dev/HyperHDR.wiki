@@ -14,14 +14,35 @@ The following chips are currently supported:
 * **Raspberry Pi Pico W:** RP2040 and RP2350.
     * **Important:** The **"W"** in "Pico W" is essential. Standard Pico boards without it do not have a Wi-Fi module and are not compatible.
 
-### 1.2 Web Installer
+### 1.2 Neopixel emulation & multi-segment support
+
+| Platform / Chip | Rendering Method | Multi-segment | Synchronized | Risk of resource conflict |
+| :--- | :--- | :--- | :--- | :--- |
+| **ESP8266** | UART | ❌ | — | 🟢 None |
+| **ESP32** | SPI bitbang (DMA) | ✅ (2) | ❌ | 🟢 None |
+| **ESP32** | I2S 🏆 | ✅ (8) | ✅ | 🟢 None |
+| **ESP32** | RMT | ✅ (4) | ❌ | ⚠️ IRQ thunderstorm |
+| **ESP32-S2, ESP32-S3** | SPI bitbang (DMA) | ✅ (2) | ❌ | 🟢 None |
+| **ESP32-S2, ESP32-S3** | RMT | ✅ (2) | ✅ | ⚠️ IRQ thunderstorm |
+| **ESP32-C2** | SPI bitbang (DMA) | ❌ | — | 🟢 None |
+| **ESP32-C3** | SPI bitbang (DMA) | ❌ | — | 🟢 None |
+| **ESP32-C3** | RMT | ✅ (2) | ❌ | ⚠️ IRQ thunderstorm |
+| **ESP32-C5, ESP32-C6** | SPI bitbang (DMA) | ❌ | — | 🟢 None |
+| **ESP32-C5, ESP32-C6** | PARLIO 🏆 | ✅ (8) | ✅ | 🟢 None |
+| **RP2040, RP2350 (Pico W)** | PIO 🏆 | ✅ (8) | ✅ | 🟢 None |
+
+> [!NOTE]
+> ESP32 boards allow selecting the rendering method via UI options: *"Disable Neopixel over SPI"* and *"Min segments number to force I2S"*. 
+> The currently active rendering method is displayed in the statistics section. Hyperk also supports reversed segments.
+
+### 1.3 Web Installer
 
 The easiest way to flash your device is via the official web installer:
 👉 [https://hyperk.hyperhdr.org](https://hyperk.hyperhdr.org)
 
 <img width="512" alt="installer" src="https://github.com/user-attachments/assets/71188dd0-2d5b-4f07-b29c-7efeef20260c" />
 
-### 1.3 Flashing Raspberry Pi Pico W
+### 1.4 Flashing Raspberry Pi Pico W
 
 For Pico boards, the process uses Mass Storage Mode rather than direct Web Serial flashing:
 
@@ -31,7 +52,7 @@ For Pico boards, the process uses Mass Storage Mode rather than direct Web Seria
 2.  The Pico board will appear on your computer as a removable drive.
 3.  **Copy Firmware:** Download the appropriate firmware file from the installer page and copy it directly onto the Pico drive. The device will automatically update and reboot.
 
-### 1.4 Flashing ESP32 / ESP8266
+### 1.5 Flashing ESP32 / ESP8266
 
 These chips can be flashed directly from the web installer if you are using a compatible browser. If the board is not detected automatically, you may need to enter the DFU mode manually.
 
