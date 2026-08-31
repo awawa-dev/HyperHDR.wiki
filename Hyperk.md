@@ -32,7 +32,8 @@ The following chips are currently supported:
 | **RP2040, RP2350 (Pico W)** | PIO 🏆 | ✅ (8) | ✅ | 🟢 None |
 
 > [!NOTE]
-> ESP32 boards allow selecting the rendering method via UI options: *"Disable Neopixel over SPI"* and *"Min segments number to force I2S"*.  
+> ESP32 boards allow selecting the rendering method via UI options:  
+> *"Disable Neopixel over SPI"* and *"Min segments number to force I2S"*.  
 > The currently active rendering method is displayed in the statistics section. Hyperk also supports reversed segments.
 
 ### 1.3 Web Installer
