@@ -135,16 +135,23 @@ Under the settings, you will find the **OTA (Over-The-Air) Update** feature. Thi
 
 With the device connected and the hardware configured, you can now integrate it with your smart home ecosystem or bias lighting software, such as **HyperHDR** or **Home Assistant**.
 
-### 4.1 HyperHDR Configuration
+> [!WARNING]
+> LED Count Mismatch: Ensure that the number of LEDs configured in HyperHDR **exactly matches** the LED count you specified in the Hyperk web interface. Discrepancies here may cause display issues.
+
+### 4.1 HyperHDR WiFi Configuration
 While you can use standard protocols like `DDP` or `rawudp` in HyperHDR, we highly recommend using the **dedicated `hyperk` driver**. 
 
 * **Auto-Discovery:** The driver is designed to automatically locate your Hyperk device on the local network.
 * **Advanced Features:** Selecting this driver unlocks advanced RGBW calibration options and allows you to enable RGBW dithering.
 
-> [!WARNING]
-> LED Count Mismatch: Ensure that the number of LEDs configured in HyperHDR **exactly matches** the LED count you specified in the Hyperk web interface. Discrepancies here will cause display issues.
+### 4.2 HyperHDR USB Serial Port Configuration
+For HyperSerial (enable first in Hyperk) to work, make sure to select the Adalight driver in HyperHDR:
+ - High speed serial AWA protocol with data integrity check
+ - Correct baudrate and serial port
+ - Esp8266/ESP32/RP2040/RP2350 handshake
+ - Force HyperSerial detection
 
-### 4.2 Home Assistant & WLED API Compatibility
+### 4.3 Home Assistant & WLED API Compatibility
 Hyperk features a custom, lightweight implementation of the core **WLED API**. Because it speaks the same "language," any third-party software that supports WLED (like Home Assistant) should automatically discover and control your device without requiring additional plugins (as seen in the screenshot).
 
 In addition to basic JSON commands for toggling power and setting static colors, the device exposes several UDP services tailored for high-speed, real-time color streaming:
