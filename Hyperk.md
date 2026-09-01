@@ -145,11 +145,11 @@ While you can use standard protocols like `DDP` or `rawudp` in HyperHDR, we high
 * **Advanced Features:** Selecting this driver unlocks advanced RGBW calibration options and allows you to enable RGBW dithering.
 
 ### 4.2 HyperHDR USB Serial Port Configuration
-For HyperSerial (enable first in Hyperk) to work, make sure to select the Adalight driver in HyperHDR:
- - High speed serial AWA protocol with data integrity check
- - Correct baudrate and serial port
- - Esp8266/ESP32/RP2040/RP2350 handshake
- - Force HyperSerial detection
+For HyperSerial (enable first in Hyperk) to work, make sure to select the Adalight driver in HyperHDR:  
+  - High speed serial AWA protocol with data integrity check
+  - Correct baudrate and serial port
+  - Esp8266/ESP32/RP2040/RP2350 handshake
+  - Force HyperSerial detection
 
 ### 4.3 Home Assistant & WLED API Compatibility
 Hyperk features a custom, lightweight implementation of the core **WLED API**. Because it speaks the same "language," any third-party software that supports WLED (like Home Assistant) should automatically discover and control your device without requiring additional plugins (as seen in the screenshot).
