@@ -8,6 +8,8 @@ Usage of WS281x/sk6812 LED strip with Rpi directly (PWM mode) requires _root_ pr
 
 [Example of Docker installation](https://github.com/awawa-dev/HyperHDR/discussions/594#discussioncomment-6397109)
 
+[How good is PicCap on webOS instead of a USB capture device?](https://github.com/awawa-dev/HyperHDR/discussions/1614)
+
 [You have a Raspberry Pi 3 or Zero and your USB grabber is producing a video stream with incorrect/inverted/swapped colors?](https://github.com/awawa-dev/HyperHDR/discussions/848)
 
 [How can i install HyperHDR under Libreelec?](https://github.com/awawa-dev/HyperHDR/wiki/LibreELEC)
