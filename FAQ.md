@@ -26,4 +26,6 @@ Usage of WS281x/sk6812 LED strip with Rpi directly (PWM mode) requires _root_ pr
 
 [Cannot open '/dev/video0' error code 13, Permission denied](https://github.com/awawa-dev/HyperHDR/discussions/555)
 
+[DirectX11 capturing and Chrome browser freeze workaround](https://github.com/awawa-dev/HyperHDR/issues/1645)
+
 Linux Pipewire grabber does not work? First make sure you run HyperHDR as an application (for example: from the menu shortcut) not as a service. 
